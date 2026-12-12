@@ -48,6 +48,8 @@ def prompt_cell(item: dict) -> str:
         return "提示詞未收錄（帖文標為公開）"
     if flag == "部分公開":
         return "提示詞未收錄（帖文標為部分公開）"
+    if flag == "未取得":
+        return "提示詞未取得"
     return "提示詞未公開"
 
 
@@ -160,7 +162,9 @@ def link_line() -> str:
         f"blocked={summary.get('blocked', 0)} "
         f"dead={summary.get('dead', 0)} "
         f"error={summary.get('error', 0)}"
-        f"（{data['checked_at']}）。標成 dead 的原帖仍留在清單裡"
+        f"（{data['checked_at']}）。"
+        "新增網址已補查，先前查過的網址沿用原結果。"
+        "標成 dead 的原帖仍留在清單裡"
     )
 
 
@@ -201,11 +205,18 @@ def render(data: dict) -> str:
             "</details>"
         )
     official_url = meta["official_announce_url"]
+    prior_snapshot = meta.get("prior_snapshot_label")
+    prior_sentence = ""
+    if prior_snapshot:
+        prior_sentence = (
+            f"首批原本已在畫廊或脈絡的條目，id 與內文保留，互動數字仍是上一快照（{prior_snapshot}），"
+            "而且與第三批裡同一條的數字一致。"
+        )
     body = f"""# Awesome GPT-6.3 Astra
 
-**整理中。** 這是首批已確認案例，不是最終全集。之後還會補上尚未確認的案例。
+**整理中。** 這份清單保留首批已確認案例，並補上第三批已確認案例，不是最終全集。之後還會補上尚未確認的案例。
 
-**English.** {meta['gallery_count']} gallery entries, {meta['prompt_file_count']} public prompts, {meta['seed_post_count']} seed posts. This page is still being compiled. GPT-6.3 Astra (also called Astra 6.3) was announced on 2026-12-12 03:11:38 HKT (UTC+8) by [@OpenAI]({official_url}). Gallery entries are visual demos whose authors say they made them with GPT-6.3 Astra. The launch post stays under Official, not in the gallery. Nothing here was independently reproduced. A prompt file exists only when the author published wording that can be checked against the post; this batch does not include that wording, so every prompt is null. Comparison labels keep the version the author wrote, including Opus 5.6.
+**English.** {meta['gallery_count']} gallery entries, {meta['prompt_file_count']} public prompts, {meta['seed_post_count']} seed posts. This page is still being compiled and is not a final collection. It keeps the first confirmed batch and adds the third confirmed batch. GPT-6.3 Astra (also called Astra 6.3) was announced on 2026-12-12 03:11:38 HKT (UTC+8) by [@OpenAI]({official_url}). Gallery entries are visual demos whose authors say they made them with GPT-6.3 Astra. The launch post stays under Official, not in the gallery. Nothing here was independently reproduced. A prompt file exists only when the author published wording that can be checked against the post; this batch does not include that wording, so every prompt is null. Comparison labels keep the version the author wrote, including Opus 5.6.
 
 <!-- {sentinel} -->
 
@@ -213,15 +224,15 @@ def render(data: dict) -> str:
 
 OpenAI 已在 2026-12-12 03:11:38（香港時間，Asia/Hong_Kong，UTC+8）宣布這個模型。官宣主帖是 [@OpenAI]({official_url})。本庫沒有重跑任何一條。預覽圖是原帖頁的公開縮圖，完整影片不下載、不轉存。縮圖失效時，以原帖為準。這一版**沒有逐張審過預覽幀**，`preview_frame_reviewed` 都是 false。
 
-作者若把提示詞原文貼了出來，且能逐字核對，才會收進 [`prompts/`](prompts/)。這一批快照只標了公開、部分公開或未公開，沒有附上可核對的原文，所以 prompt 維持 null。畫廊上寫「提示詞未公開」或「提示詞未收錄」。
+作者若把提示詞原文貼了出來，且能逐字核對，才會收進 [`prompts/`](prompts/)。第三批快照只標了公開、部分公開、未公開或未取得，沒有附上可逐字核對的原文，所以 prompt 維持 null。畫廊上寫「提示詞未公開」、「提示詞未取得」或「提示詞未收錄」。
 
-- 狀態：整理中。首批，不是最終全集
+- 狀態：整理中。含首批與第三批已確認案例，不是最終全集
 - 種子帖：{meta['seed_post_count']}（快照 {meta['snapshot_label']}；視窗 {meta['window']}）
 - 畫廊：{meta['gallery_count']}（種子內原帖：{meta['gallery_in_seed_count']}；轉載還原：{meta['gallery_resolved_original_count']}）
 - 公開提示詞：{meta['prompt_file_count']}（部分提示詞：{meta['prompt_partial_count']}；其餘畫廊條目的 prompt 為 null）
 - 脈絡：{meta['context_count']}（其中官方分區 {meta['source_counts']['official_partition']} 則，其餘來自 context 分區 {meta['source_counts']['context_partition']} 則）。已排除：{meta['excluded_count']}
 - 官宣前宣稱：畫廊與脈絡共 {meta['prelaunch_claim_count']} 則，標記維持 prelaunch
-- 資料快照：{meta['snapshot_label']}（UTC+8）。互動數字不是即時
+- 資料快照：{meta['snapshot_label']}（UTC+8）。{prior_sentence}互動數字不是即時
 - {link_line()}
 
 官方帖的摘要寫：Plus／Pro／Business 用量相對 GPT-6.2 提升到 3 倍，API 名稱 `gpt-6.3-astra`，標準定價與 GPT-6.2 Astra 相同。這些是原帖摘要裡的說法，不是本庫復測。作者寫 Opus 5.6 的對照，保留 5.6，不改成 5.5。
