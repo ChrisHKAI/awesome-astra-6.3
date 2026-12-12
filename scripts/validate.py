@@ -175,13 +175,14 @@ def check(data: dict) -> list[str]:
     if any(item["section"] != "official" for item in official_source):
         fail(errors, "an official partition row is not in section official")
 
-    if len(gallery) != meta["gallery_count"] or meta["gallery_count"] != 746:
+    # Third confirmed snapshot: gallery 952, context 965 + official 21, excluded 1558.
+    if len(gallery) != meta["gallery_count"] or meta["gallery_count"] != 952:
         fail(errors, "gallery_count mismatch")
-    if len(context) != meta["context_count"] or meta["context_count"] != 845:
+    if len(context) != meta["context_count"] or meta["context_count"] != 986:
         fail(errors, "context_count mismatch")
-    if len(excluded) != meta["excluded_count"] or meta["excluded_count"] != 1400:
+    if len(excluded) != meta["excluded_count"] or meta["excluded_count"] != 1558:
         fail(errors, "excluded_count mismatch")
-    if len(ids) != meta["seed_post_count"] or meta["seed_post_count"] != 2991:
+    if len(ids) != meta["seed_post_count"] or meta["seed_post_count"] != 3496:
         fail(errors, "seed_post_count mismatch")
     in_seed = [item for item in gallery if item["in_seed"]]
     resolved = [item for item in gallery if not item["in_seed"]]
@@ -308,6 +309,7 @@ def check(data: dict) -> list[str]:
         "尚未確認",
         "不是最終全集",
         "首批",
+        "第三批",
         f"畫廊：{meta['gallery_count']}",
         f"脈絡：{meta['context_count']}",
         f"已排除：{meta['excluded_count']}",
@@ -547,6 +549,86 @@ def refresh_links(data: dict) -> None:
     print("previews", dict(preview_counts))
 
 
+def refresh_missing_links(data: dict) -> None:
+    """Check status URLs that are not already in data/link-check.json.
+
+    Previously checked rows stay as they are, including gallery preview URLs
+    filled on the first pass. A dead status is recorded and the catalog row
+    is kept.
+    """
+    if not LINKS.exists():
+        raise SystemExit("data/link-check.json missing; run python3 scripts/validate.py --links")
+    link_data = json.loads(LINKS.read_text(encoding="utf-8"))
+    by_url = {row["url"]: row for row in link_data["results"]}
+
+    def needs_preview(item: dict) -> bool:
+        # Only rows added by the third-batch merge. First-batch gallery
+        # previews stay as recorded on the earlier pass.
+        snapshot = (item.get("metrics") or {}).get("snapshot") or ""
+        return item.get("preview_url") is None and snapshot.startswith("2026-12-12 19:20:00")
+
+    jobs: list[tuple[dict, bool]] = []
+    for item in data["gallery"]:
+        post_missing = item["post_url"] not in by_url
+        preview_missing = needs_preview(item)
+        if post_missing or preview_missing:
+            jobs.append((item, preview_missing))
+    for item in data["context"] + data["excluded"]:
+        if item["post_url"] not in by_url:
+            jobs.append((item, False))
+    print(f"new urls {len(jobs)}", flush=True)
+
+    fresh: list[dict] = []
+    previews: dict[str, str | None] = {}
+
+    def run(item: dict, want_preview: bool) -> tuple[dict, str | None, dict | None]:
+        return check_post(item, want_preview)
+
+    done = 0
+    with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+        futures = [pool.submit(run, item, want_preview) for item, want_preview in jobs]
+        for future in as_completed(futures):
+            row, preview_url, preview_row = future.result()
+            fresh.append(row)
+            if preview_row:
+                fresh.append(preview_row)
+            item_id = row["url"].rstrip("/").split("/")[-1]
+            if any(item["id"] == item_id and item["post_url"] == row["url"] for item, want in jobs if want):
+                previews[item_id] = preview_url
+            done += 1
+            if done % 50 == 0 or done == len(jobs):
+                print(f"progress {done}/{len(jobs)}", flush=True)
+
+    for item in data["gallery"]:
+        if item["id"] not in previews:
+            continue
+        item["preview_url"] = previews[item["id"]]
+        item["preview_frame_reviewed"] = False
+    save(data)
+
+    seen_urls = set(by_url)
+    for row in fresh:
+        if row["url"] in seen_urls:
+            continue
+        seen_urls.add(row["url"])
+        link_data["results"].append(row)
+    summary = dict(Counter(row["class"] for row in link_data["results"]))
+    for key in ("ok", "blocked", "dead", "error"):
+        summary.setdefault(key, 0)
+    link_data["checked_at"] = datetime.now(HKT).strftime("%Y-%m-%d %H:%M:%S Asia/Hong_Kong(UTC+8)")
+    previous = link_data.get("method") or ""
+    link_data["method"] = (
+        previous
+        + " Newly added status URLs were checked the same way"
+        + " (GET the status page; gallery previews are the public og:image on pbs.twimg.com)."
+        + " Previously checked URLs were kept. Dead statuses stay in the catalog."
+    )
+    link_data["summary"] = summary
+    LINKS.write_text(json.dumps(link_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print("wrote", LINKS, summary)
+    print("new posts", dict(Counter(row["class"] for row in fresh if row["kind"] == "post")))
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument(
@@ -554,10 +636,18 @@ def main() -> int:
         action="store_true",
         help="recheck URLs, fill preview URLs, and rewrite data/link-check.json",
     )
+    parser.add_argument(
+        "--links-missing",
+        action="store_true",
+        help="check only status URLs missing from data/link-check.json and keep prior rows",
+    )
     args = parser.parse_args()
     data = load()
     if args.links:
         refresh_links(data)
+        data = load()
+    elif args.links_missing:
+        refresh_missing_links(data)
         data = load()
     errors = check(data)
     if errors:
