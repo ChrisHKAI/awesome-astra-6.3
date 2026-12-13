@@ -6,7 +6,8 @@ mark 公開 / 部分公開 / 未公開 / 未取得, but they do not include word
 can be checked against the post. Opus 5.6 is copied through unchanged.
 
 ``build`` reproduces the first confirmed catalog. ``merge_snapshot`` keeps
-every id already in a catalog and appends a later confirmed snapshot.
+every id already in a catalog and appends the third confirmed snapshot.
+``merge_fourth`` does the same for the fourth confirmed snapshot.
 """
 
 from __future__ import annotations
@@ -541,6 +542,10 @@ def build(posts_path: Path, excluded_path: Path) -> dict:
 BATCH3_SNAPSHOT = f"2026-12-12 19:20:00 {TZ_SUFFIX}"
 BATCH3_POSTS_SHA256 = "654c9b4456369b4548c49cd48307641d0c80b94e36c04cf1578df98c16647c77"
 BATCH3_EXCLUDED_SHA256 = "23fe8ca1557d6317378b22895293ed90483d5b64eb57b52826504a1bd395b702"
+BATCH4_SNAPSHOT = f"2026-12-13 18:40:00 {TZ_SUFFIX}"
+BATCH4_POSTS_SHA256 = "1717798ec60382a9a627375f0c315e865ded17ac1f3af0121003a477de7cc1b5"
+BATCH4_EXCLUDED_SHA256 = "cb3b90ff88a1594b89b8847ed5406fb18299baa64b56aa9c5315e445ab396d93"
+BATCH4_ADDED = {"gallery": 775, "context": 200, "official": 1, "excluded": 852}
 
 
 def sha256_file(path: Path) -> str:
@@ -800,6 +805,296 @@ def merge_snapshot(base_path: Path, posts_path: Path, excluded_path: Path) -> di
     return {"meta": meta, "gallery": gallery, "context": context, "excluded": excluded}
 
 
+def merge_fourth(base_path: Path, posts_path: Path, excluded_path: Path) -> dict:
+    """Keep every third-batch row and id. Append the fourth-batch snapshot.
+
+    Rows already in gallery, context, or excluded stay as they are, including
+    preview URLs and the snapshot their metrics were taken from. Nothing is
+    dropped to hit a target count. The fourth batch does not move an excluded
+    id back into the gallery or context.
+    """
+    posts_sha = sha256_file(posts_path)
+    excluded_sha = sha256_file(excluded_path)
+    if posts_sha != BATCH4_POSTS_SHA256:
+        raise SystemExit(f"posts.json sha256 {posts_sha} != locked fourth batch")
+    if excluded_sha != BATCH4_EXCLUDED_SHA256:
+        raise SystemExit(f"excluded.json sha256 {excluded_sha} != locked fourth batch")
+
+    base = json.loads(base_path.read_text(encoding="utf-8"))
+    posts_doc = json.loads(posts_path.read_text(encoding="utf-8"))
+    excluded_doc = json.loads(excluded_path.read_text(encoding="utf-8"))
+    if posts_doc.get("generated_at_hkt") != "2026-12-13 18:40:00 香港時間":
+        raise SystemExit(f"unexpected posts generated_at {posts_doc.get('generated_at_hkt')}")
+    if excluded_doc.get("generated_at_hkt") != "2026-12-13 18:40:00 香港時間":
+        raise SystemExit(f"unexpected excluded generated_at {excluded_doc.get('generated_at_hkt')}")
+    if base.get("meta", {}).get("batch") != "third_confirmed":
+        raise SystemExit("fourth batch must merge onto the third confirmed catalog")
+
+    posts = posts_doc["posts"]
+    excluded_items = excluded_doc["items"]
+    partitions = Counter(post["partition"] for post in posts)
+    if partitions != Counter({"gallery": 1727, "context": 1165, "official": 22}):
+        raise SystemExit(f"partition counts changed: {dict(partitions)}")
+    if excluded_doc.get("count") != 2410 or len(excluded_items) != 2410:
+        raise SystemExit("excluded snapshot is not 2410 rows")
+    if len(posts) != 2914:
+        raise SystemExit(f"posts.json has {len(posts)} rows, expected 2914")
+    if len({str(post["id"]) for post in posts}) != len(posts):
+        raise SystemExit("posts.json ids are not unique")
+    if len({str(item["id"]) for item in excluded_items}) != len(excluded_items):
+        raise SystemExit("excluded.json ids are not unique")
+    post_by_id = {str(post["id"]): post for post in posts}
+    excluded_by_id = {str(item["id"]): item for item in excluded_items}
+    if post_by_id.keys() & excluded_by_id.keys():
+        raise SystemExit("excluded ids also appear in posts")
+
+    baseline = {
+        bucket: {item["id"]: copy.deepcopy(item) for item in base[bucket]}
+        for bucket in ("gallery", "context", "excluded")
+    }
+    live = {
+        bucket: {item["id"]: item for item in base[bucket]}
+        for bucket in ("gallery", "context", "excluded")
+    }
+    old_ids = set(baseline["gallery"]) | set(baseline["context"]) | set(baseline["excluded"])
+    if len(old_ids) != sum(len(rows) for rows in baseline.values()):
+        raise SystemExit("base catalog has duplicate ids")
+    kept_before = set(baseline["gallery"]) | set(baseline["context"])
+    if len(kept_before) != 1938 or len(baseline["excluded"]) != 1558:
+        raise SystemExit(
+            f"base catalog is not the third batch "
+            f"(kept={len(kept_before)} excluded={len(baseline['excluded'])})"
+        )
+
+    for post_id, post in post_by_id.items():
+        if post_id in baseline["gallery"] and post["partition"] != "gallery":
+            raise SystemExit(f"existing gallery id {post_id} changed partition")
+        if post_id in baseline["context"]:
+            source = baseline["context"][post_id]["partition_source"]
+            if source == "official" and post["partition"] != "official":
+                raise SystemExit(f"official id {post_id} left the official partition")
+            if source != "official" and post["partition"] != "context":
+                raise SystemExit(f"existing context id {post_id} changed partition")
+        if post_id in baseline["gallery"] or post_id in baseline["context"]:
+            item = live["gallery"].get(post_id) or live["context"][post_id]
+            if item["author"] != post["handle"] or item["post_url"] != post["url"]:
+                raise SystemExit(f"existing id {post_id} changed handle or url")
+            continue
+        if post_id not in baseline["excluded"] and post_id not in old_ids:
+            continue
+        if post_id in baseline["excluded"]:
+            raise SystemExit(f"fourth batch keeps an id that was excluded: {post_id}")
+    missing = sorted(old_ids - (set(post_by_id) | set(excluded_by_id)))
+    if missing:
+        raise SystemExit(
+            f"{len(missing)} existing ids are absent from the fourth batch, "
+            f"for example {missing[:8]}. They were not dropped."
+        )
+
+    used = {item["slug"] for rows in baseline.values() for item in rows.values()}
+    if len(used) != len(old_ids):
+        raise SystemExit("base catalog has duplicate slugs")
+
+    def blank_prompt_flag(post: dict) -> dict:
+        if post.get("public_prompt"):
+            return post
+        copied = dict(post)
+        copied["public_prompt"] = "未取得"
+        return copied
+
+    def fresh(post: dict, kind: str, section: str | None = None, preserved_slug: str | None = None) -> dict:
+        local = set(used)
+        if preserved_slug:
+            local.discard(preserved_slug)
+        row = blank_prompt_flag(post)
+        if kind == "gallery":
+            record = to_gallery(row, local, BATCH4_SNAPSHOT, normalize_metrics=True)
+        elif kind == "context":
+            record = to_context(row, local, section or "official", BATCH4_SNAPSHOT, normalize_metrics=True)
+        else:
+            if not row.get("partition"):
+                row = dict(row)
+                row["partition"] = "excluded"
+            record = to_excluded(row, local, BATCH4_SNAPSHOT, normalize_metrics=True)
+        if preserved_slug:
+            record["slug"] = preserved_slug
+        elif record["slug"] in used:
+            raise SystemExit(f"slug collision {record['slug']} for {record['id']}")
+        else:
+            used.add(record["slug"])
+        if record.get("prompt") not in (None,):
+            raise SystemExit(f"refusing a prompt that is not verbatim on {record['id']}")
+        return record
+
+    gallery: list[dict] = []
+    context: list[dict] = []
+    excluded: list[dict] = []
+    added = Counter()
+    rescued = Counter()
+    for post in posts:
+        post_id = str(post["id"])
+        partition = post["partition"]
+        if partition == "gallery" and post_id in live["gallery"]:
+            gallery.append(live["gallery"][post_id])
+        elif partition == "gallery":
+            preserved = live["excluded"][post_id]["slug"] if post_id in live["excluded"] else None
+            gallery.append(fresh(post, "gallery", preserved_slug=preserved))
+            if preserved:
+                rescued["gallery"] += 1
+            else:
+                added["gallery"] += 1
+        elif partition == "official" and post_id in live["context"]:
+            context.append(live["context"][post_id])
+        elif partition == "official":
+            context.append(fresh(post, "context", "official"))
+            added["official"] += 1
+        elif partition == "context" and post_id in live["context"]:
+            context.append(live["context"][post_id])
+        elif partition == "context":
+            preserved = live["excluded"][post_id]["slug"] if post_id in live["excluded"] else None
+            context.append(fresh(post, "context", context_section(post["summary_zh"]), preserved))
+            if preserved:
+                rescued["context"] += 1
+            else:
+                added["context"] += 1
+        else:
+            raise SystemExit(f"unexpected partition {partition}")
+
+    for item in excluded_items:
+        post_id = str(item["id"])
+        if post_id in live["excluded"]:
+            existing = live["excluded"][post_id]
+            if existing["author"] != item["handle"] or existing["post_url"] != item["url"]:
+                raise SystemExit(f"existing excluded id {post_id} changed handle or url")
+            excluded.append(existing)
+        elif post_id in old_ids:
+            raise SystemExit(f"fourth batch excludes an id that was already kept: {post_id}")
+        else:
+            excluded.append(fresh(item, "excluded"))
+            added["excluded"] += 1
+
+    for bucket, rows in (("gallery", gallery), ("context", context)):
+        for item in rows:
+            if item["id"] not in baseline[bucket]:
+                continue
+            if item is not live[bucket][item["id"]] or item != baseline[bucket][item["id"]]:
+                raise SystemExit(f"existing {bucket} row changed: {item['id']}")
+    for item in excluded:
+        if item["id"] not in baseline["excluded"]:
+            continue
+        if item is not live["excluded"][item["id"]] or item != baseline["excluded"][item["id"]]:
+            raise SystemExit(f"existing excluded row changed: {item['id']}")
+
+    kept_ids = {item["id"] for item in gallery + context + excluded}
+    if not old_ids <= kept_ids:
+        raise SystemExit(f"dropped existing ids: {sorted(old_ids - kept_ids)[:8]}")
+    if len(gallery) != 1727 or len(context) != 1187 or len(excluded) != 2410:
+        raise SystemExit(
+            "mapped counts "
+            f"gallery={len(gallery)} context={len(context)} excluded={len(excluded)} "
+            f"added={dict(added)} rescued={dict(rescued)}. "
+            "Expected 1727/1187/2410 from the locked snapshot. Rows were not added or removed to force that."
+        )
+    if dict(added) != BATCH4_ADDED or dict(rescued):
+        raise SystemExit(f"fourth-batch delta changed added={dict(added)} rescued={dict(rescued)}")
+
+    identity: dict[str, tuple[str, dict]] = {}
+    for item in gallery:
+        identity[item["id"]] = ("gallery", item)
+    for item in context:
+        source = item.get("partition_source")
+        identity[item["id"]] = ("official" if source == "official" else "context", item)
+    if set(identity) != set(post_by_id):
+        raise SystemExit("catalog kept ids do not match posts.json")
+    for post_id, post in post_by_id.items():
+        partition, item = identity[post_id]
+        if partition != post["partition"] or item["author"] != post["handle"] or item["post_url"] != post["url"]:
+            raise SystemExit(f"id, handle, url, or partition drifted for {post_id}")
+    if {item["id"] for item in excluded} != set(excluded_by_id):
+        raise SystemExit("excluded ids do not match excluded.json")
+
+    records = gallery + context + excluded
+    category_counts = {key: 0 for key in CATEGORY_LABELS}
+    category_counts.update(Counter(item["category"] for item in gallery))
+    section_counts = {key: 0 for key in SECTION_LABELS}
+    section_counts.update(Counter(item["section"] for item in context))
+    prelaunch_kept = sum(1 for item in gallery + context if item["prelaunch_claim"])
+    if prelaunch_kept != 22:
+        raise SystemExit(
+            f"prelaunch kept {prelaunch_kept} != 22. "
+            "The count was not edited to match; check which rows flipped."
+        )
+    official_rows = [item for item in context if item["partition_source"] == "official"]
+    if len(official_rows) != 22:
+        raise SystemExit(f"official partition in context is {len(official_rows)} != 22")
+    if any(item.get("prompt") not in (None,) for item in gallery):
+        raise SystemExit("a gallery prompt was filled without verbatim post text")
+
+    meta = {
+        "model_name": "GPT-6.3 Astra",
+        "also_known_as": ["Astra 6.3"],
+        "model_status": "officially_announced",
+        "official_release_confirmed": True,
+        "official_announce_hkt": f"2026-12-12 03:11:38 {TZ_SUFFIX}",
+        "official_announce_url": f"https://x.com/OpenAI/status/{OFFICIAL_ID}",
+        "official_post_id": OFFICIAL_ID,
+        "collection_status": "in_progress",
+        "collection_status_zh": "整理中",
+        "batch": "fourth_confirmed",
+        "batch_note": (
+            "已併入首批、第三批與第四批已確認案例，不是最終全集。"
+            "之後還會補上尚未確認的案例。先前已收錄條目的 id 與內文保留，沒有刪除。"
+        ),
+        "generated_at_hkt": BATCH4_SNAPSHOT,
+        "window": posts_doc.get("window"),
+        "timezone": TZ_SUFFIX,
+        "snapshot_label": "2026-12-13 18:40:00 香港時間",
+        "prior_snapshot_label": "2026-12-12 19:20:00 香港時間",
+        "earliest_snapshot_label": "2026-12-12 14:24:37 香港時間",
+        "snapshot_sha256": {"posts": posts_sha, "excluded": excluded_sha},
+        "independently_reproduced": False,
+        "source_counts": {
+            "kept": len(gallery) + len(context),
+            "gallery_partition": partitions["gallery"],
+            "context_partition": partitions["context"],
+            "official_partition": partitions["official"],
+            "excluded": len(excluded),
+        },
+        "seed_post_count": len(records),
+        "gallery_count": len(gallery),
+        "gallery_in_seed_count": sum(1 for item in gallery if item["in_seed"]),
+        "gallery_resolved_original_count": sum(1 for item in gallery if not item["in_seed"]),
+        "context_count": len(context),
+        "excluded_count": len(excluded),
+        "prompt_file_count": sum(1 for item in gallery if item["prompt"] is not None),
+        "prompt_partial_count": sum(1 for item in gallery if item["prompt"] is not None and item["prompt_partial"]),
+        "prelaunch_claim_count": prelaunch_kept,
+        "excluded_prelaunch_claim_count": sum(1 for item in excluded if item["prelaunch_claim"]),
+        "category_counts": category_counts,
+        "category_labels": CATEGORY_LABELS,
+        "section_counts": section_counts,
+        "section_labels": SECTION_LABELS,
+        "preserve_strings": preserve_strings(records),
+        "merge_counts": {
+            "added": dict(added),
+            "rescued_from_excluded": dict(rescued),
+        },
+        "classification": (
+            "gallery：先對照（點名其他模型且有 vs／對比／same prompt／並排等），"
+            "再遊戲，再代碼場景，其餘為影片、地圖與聲音。"
+            "posts.json 的 official 全部進 context.official。"
+            "context：先基準整理，再實測與基準，再額度速度價格，再對照，其餘歸官方發布脈絡。"
+            "excluded.json 只進 excluded。"
+            "第四批沿用同一分區。先前 id 保留；本批只追加新 id，沒有從排除收回，也沒有改分區。"
+        ),
+    }
+    print(
+        f"merge preserved_ids={len(old_ids)} kept_before={len(kept_before)} "
+        f"added={dict(added)} rescued_from_excluded={dict(rescued)}"
+    )
+    return {"meta": meta, "gallery": gallery, "context": context, "excluded": excluded}
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("posts")
@@ -812,7 +1107,11 @@ def main() -> int:
     )
     args = parser.parse_args()
     if args.base:
-        data = merge_snapshot(args.base, Path(args.posts), Path(args.excluded))
+        posts_sha = sha256_file(Path(args.posts))
+        if posts_sha == BATCH4_POSTS_SHA256:
+            data = merge_fourth(args.base, Path(args.posts), Path(args.excluded))
+        else:
+            data = merge_snapshot(args.base, Path(args.posts), Path(args.excluded))
     else:
         data = build(Path(args.posts), Path(args.excluded))
     args.out.parent.mkdir(parents=True, exist_ok=True)
