@@ -175,14 +175,14 @@ def check(data: dict) -> list[str]:
     if any(item["section"] != "official" for item in official_source):
         fail(errors, "an official partition row is not in section official")
 
-    # Fifth confirmed snapshot: gallery 3328, context 1731 + official 22, excluded 5424.
-    if len(gallery) != meta["gallery_count"] or meta["gallery_count"] != 3328:
+    # Sixth confirmed snapshot: gallery 4770, context 2097 + official 23, excluded 7653.
+    if len(gallery) != meta["gallery_count"] or meta["gallery_count"] != 4770:
         fail(errors, "gallery_count mismatch")
-    if len(context) != meta["context_count"] or meta["context_count"] != 1753:
+    if len(context) != meta["context_count"] or meta["context_count"] != 2120:
         fail(errors, "context_count mismatch")
-    if len(excluded) != meta["excluded_count"] or meta["excluded_count"] != 5424:
+    if len(excluded) != meta["excluded_count"] or meta["excluded_count"] != 7653:
         fail(errors, "excluded_count mismatch")
-    if len(ids) != meta["seed_post_count"] or meta["seed_post_count"] != 10505:
+    if len(ids) != meta["seed_post_count"] or meta["seed_post_count"] != 14543:
         fail(errors, "seed_post_count mismatch")
     in_seed = [item for item in gallery if item["in_seed"]]
     resolved = [item for item in gallery if not item["in_seed"]]
@@ -312,6 +312,7 @@ def check(data: dict) -> list[str]:
         "第三批",
         "第四批",
         "第五批",
+        "第六批",
         f"畫廊：{meta['gallery_count']}",
         f"脈絡：{meta['context_count']}",
         f"已排除：{meta['excluded_count']}",
@@ -564,10 +565,10 @@ def refresh_missing_links(data: dict) -> None:
     by_url = {row["url"]: row for row in link_data["results"]}
 
     def needs_preview(item: dict) -> bool:
-        # Only rows added by this fifth-batch merge. Earlier gallery
+        # Only rows added by this sixth-batch merge. Earlier gallery
         # previews stay as recorded, including rows whose preview stayed null.
         snapshot = (item.get("metrics") or {}).get("snapshot") or ""
-        return item.get("preview_url") is None and snapshot.startswith("2026-12-14 18:45")
+        return item.get("preview_url") is None and snapshot.startswith("2026-12-15 18:42")
 
     jobs: list[tuple[dict, bool]] = []
     for item in data["gallery"]:
