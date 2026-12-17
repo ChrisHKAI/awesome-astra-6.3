@@ -175,14 +175,14 @@ def check(data: dict) -> list[str]:
     if any(item["section"] != "official" for item in official_source):
         fail(errors, "an official partition row is not in section official")
 
-    # Seventh confirmed snapshot: gallery 6259, context 2366 + official 23, excluded 9819.
-    if len(gallery) != meta["gallery_count"] or meta["gallery_count"] != 6259:
+    # Eighth confirmed snapshot: gallery 7336, context 2937 + official 24, excluded 12069.
+    if len(gallery) != meta["gallery_count"] or meta["gallery_count"] != 7336:
         fail(errors, "gallery_count mismatch")
-    if len(context) != meta["context_count"] or meta["context_count"] != 2389:
+    if len(context) != meta["context_count"] or meta["context_count"] != 2961:
         fail(errors, "context_count mismatch")
-    if len(excluded) != meta["excluded_count"] or meta["excluded_count"] != 9819:
+    if len(excluded) != meta["excluded_count"] or meta["excluded_count"] != 12069:
         fail(errors, "excluded_count mismatch")
-    if len(ids) != meta["seed_post_count"] or meta["seed_post_count"] != 18467:
+    if len(ids) != meta["seed_post_count"] or meta["seed_post_count"] != 22366:
         fail(errors, "seed_post_count mismatch")
     in_seed = [item for item in gallery if item["in_seed"]]
     resolved = [item for item in gallery if not item["in_seed"]]
@@ -314,6 +314,7 @@ def check(data: dict) -> list[str]:
         "第五批",
         "第六批",
         "第七批",
+        "第八批",
         f"畫廊：{meta['gallery_count']}",
         f"脈絡：{meta['context_count']}",
         f"已排除：{meta['excluded_count']}",
