@@ -12,6 +12,7 @@ every id already in a catalog and appends the third confirmed snapshot.
 ``merge_sixth`` does the same for the sixth confirmed snapshot.
 ``merge_seventh`` does the same for the seventh confirmed snapshot.
 ``merge_eighth`` does the same for the eighth confirmed snapshot.
+``merge_ninth`` appends the ninth-batch delta onto the eighth confirmed catalog.
 """
 
 from __future__ import annotations
@@ -566,10 +567,26 @@ BATCH8_SNAPSHOT = f"2026-12-17 18:38:41 {TZ_SUFFIX}"
 BATCH8_POSTS_SHA256 = "7dde08d6d4c8c685efa91f77c8972782ab10a3b5cd32eb16ec3fc5b052f332da"
 BATCH8_EXCLUDED_SHA256 = "0dbb777128e44f684fb623c8488fd658bda1f2694efc048dbe7e290da597fb06"
 BATCH8_ADDED = {"gallery": 1077, "context": 571, "official": 1, "excluded": 2250}
+BATCH9_SNAPSHOT = f"2026-12-18 18:29:58 {TZ_SUFFIX}"
+BATCH9_POSTS_SHA256 = "ffed845bbaae5a78987be7a488ebdca3b6c064d674db89b662252d90cb496cda"
+BATCH9_EXCLUDED_SHA256 = "769b40b956fbe37426a5f4dac2afa280142de223a27e63df62080bd28904e467"
+BATCH9_ADDED = {"gallery": 552, "context": 365, "official": 0, "excluded": 1690}
+BATCH9_WINDOW = (
+    "第七批（至 2026-12-16 18:17:04 香港時間）＋ 2026-12-16 18:17:04 之後至 2026-12-17 18:17:40 香港時間；"
+    "另依老闆指定加入 @Elleelledu 原帖 2133133951069983210（2026-12-16 17:35:40 香港時間）"
+    "＋ 2026-12-17 18:17:40 之後至 2026-12-18 18:11:34 香港時間"
+)
 
 
 def sha256_file(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def dump_catalog(data: dict) -> str:
+    """Serialize catalog JSON without rewriting U+2028 already stored as ``\\u2028``."""
+    text = json.dumps(data, ensure_ascii=False, indent=2)
+    text = text.replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
+    return text + "\n"
 
 
 def merge_snapshot(base_path: Path, posts_path: Path, excluded_path: Path) -> dict:
@@ -2337,6 +2354,232 @@ def merge_eighth(base_path: Path, posts_path: Path, excluded_path: Path) -> dict
     return {"meta": meta, "gallery": gallery, "context": context, "excluded": excluded}
 
 
+def merge_ninth(base_path: Path, posts_path: Path, excluded_path: Path) -> dict:
+    """Keep every eighth-batch row and id. Append the ninth-batch delta.
+
+    ``posts_path`` is the added-versus-eighth-batch file, not the full
+    posts.json. ``excluded_path`` is only the newly excluded rows. Rows already
+    in gallery, context, or excluded stay as they are, including preview URLs
+    and the snapshot their metrics were taken from. Nothing is dropped, no
+    partition changes, and no excluded id is brought back.
+
+    The locked full-snapshot hashes are the ninth-batch manifest values. This
+    function does not rehash a full posts.json, because the input is the delta.
+    """
+    base = json.loads(base_path.read_text(encoding="utf-8"))
+    posts_doc = json.loads(posts_path.read_text(encoding="utf-8"))
+    excluded_doc = json.loads(excluded_path.read_text(encoding="utf-8"))
+    if posts_doc.get("generated_at_hkt") != "2026-12-18 18:29:58 香港時間":
+        raise SystemExit(f"unexpected posts generated_at {posts_doc.get('generated_at_hkt')}")
+    if posts_doc.get("added_vs_batch8") != 917:
+        raise SystemExit(f"added_vs_batch8 is {posts_doc.get('added_vs_batch8')} != 917")
+    if posts_doc.get("partitions") != {"official": 0, "gallery": 552, "context": 365}:
+        raise SystemExit(f"delta partition header changed: {posts_doc.get('partitions')}")
+    if base.get("meta", {}).get("batch") != "eighth_confirmed":
+        raise SystemExit("ninth batch must merge onto the eighth confirmed catalog")
+    eighth_label = base["meta"].get("snapshot_label")
+    if eighth_label != "2026-12-17 18:38:41 香港時間":
+        raise SystemExit("base snapshot label is not the eighth confirmed catalog")
+    if (
+        base["meta"].get("gallery_count") != 7336
+        or base["meta"].get("context_count") != 2961
+        or base["meta"].get("excluded_count") != 12069
+        or base["meta"].get("seed_post_count") != 22366
+    ):
+        raise SystemExit("base catalog counts are not the eighth confirmed catalog")
+
+    posts = posts_doc["posts"]
+    if isinstance(excluded_doc, dict):
+        excluded_items = excluded_doc["items"]
+    elif isinstance(excluded_doc, list):
+        excluded_items = excluded_doc
+    else:
+        raise SystemExit("excluded delta is neither a list nor an object")
+    partitions = Counter(post["partition"] for post in posts)
+    if partitions != Counter({"gallery": 552, "context": 365}):
+        raise SystemExit(f"delta partition counts changed: {dict(partitions)}")
+    if len(posts) != 917:
+        raise SystemExit(f"delta posts has {len(posts)} rows, expected 917")
+    if len(excluded_items) != 1690:
+        raise SystemExit(f"excluded delta has {len(excluded_items)} rows, expected 1690")
+    if len({str(post["id"]) for post in posts}) != len(posts):
+        raise SystemExit("delta post ids are not unique")
+    if len({str(item["id"]) for item in excluded_items}) != len(excluded_items):
+        raise SystemExit("excluded delta ids are not unique")
+    post_by_id = {str(post["id"]): post for post in posts}
+    excluded_by_id = {str(item["id"]): item for item in excluded_items}
+    if post_by_id.keys() & excluded_by_id.keys():
+        raise SystemExit("excluded delta ids also appear in the kept delta")
+
+    baseline = {
+        bucket: [copy.deepcopy(item) for item in base[bucket]]
+        for bucket in ("gallery", "context", "excluded")
+    }
+    old_ids = {item["id"] for rows in baseline.values() for item in rows}
+    if len(old_ids) != sum(len(rows) for rows in baseline.values()):
+        raise SystemExit("base catalog has duplicate ids")
+    if len(baseline["gallery"]) != 7336 or len(baseline["context"]) != 2961 or len(baseline["excluded"]) != 12069:
+        raise SystemExit("base row counts are not the eighth confirmed catalog")
+    overlap = (set(post_by_id) | set(excluded_by_id)) & old_ids
+    if overlap:
+        raise SystemExit(
+            f"{len(overlap)} ninth-batch ids are already in the catalog, for example {sorted(overlap)[:8]}"
+        )
+
+    used = {item["slug"] for rows in baseline.values() for item in rows}
+    if len(used) != len(old_ids):
+        raise SystemExit("base catalog has duplicate slugs")
+
+    def blank_prompt_flag(post: dict) -> dict:
+        if post.get("public_prompt"):
+            return post
+        copied = dict(post)
+        copied["public_prompt"] = "未取得"
+        return copied
+
+    def fresh(post: dict, kind: str, section: str | None = None) -> dict:
+        local = set(used)
+        row = blank_prompt_flag(post)
+        if kind == "gallery":
+            record = to_gallery(row, local, BATCH9_SNAPSHOT, normalize_metrics=True)
+        elif kind == "context":
+            record = to_context(row, local, section or "official", BATCH9_SNAPSHOT, normalize_metrics=True)
+        else:
+            if not row.get("partition"):
+                row = dict(row)
+                row["partition"] = "excluded"
+            record = to_excluded(row, local, BATCH9_SNAPSHOT, normalize_metrics=True)
+        if record["slug"] in used:
+            raise SystemExit(f"slug collision {record['slug']} for {record['id']}")
+        used.add(record["slug"])
+        if record.get("prompt") not in (None,):
+            raise SystemExit(f"refusing a prompt that is not verbatim on {record['id']}")
+        return record
+
+    gallery = list(base["gallery"])
+    context = list(base["context"])
+    excluded = list(base["excluded"])
+    added = Counter()
+    for post in posts:
+        partition = post["partition"]
+        if partition == "gallery":
+            gallery.append(fresh(post, "gallery"))
+            added["gallery"] += 1
+        elif partition == "context":
+            context.append(fresh(post, "context", context_section(post["summary_zh"])))
+            added["context"] += 1
+        elif partition == "official":
+            context.append(fresh(post, "context", "official"))
+            added["official"] += 1
+        else:
+            raise SystemExit(f"unexpected partition {partition}")
+    for item in excluded_items:
+        excluded.append(fresh(item, "excluded"))
+        added["excluded"] += 1
+
+    if gallery[: len(baseline["gallery"])] != baseline["gallery"]:
+        raise SystemExit("an existing gallery row changed")
+    if context[: len(baseline["context"])] != baseline["context"]:
+        raise SystemExit("an existing context row changed")
+    if excluded[: len(baseline["excluded"])] != baseline["excluded"]:
+        raise SystemExit("an existing excluded row changed")
+    if len(gallery) != 7888 or len(context) != 3326 or len(excluded) != 13759:
+        raise SystemExit(
+            "mapped counts "
+            f"gallery={len(gallery)} context={len(context)} excluded={len(excluded)} "
+            f"added={dict(added)}. "
+            "Expected 7888/3326/13759. Rows were not added or removed to force that."
+        )
+    for key in ("gallery", "context", "official", "excluded"):
+        added.setdefault(key, 0)
+    if dict(added) != BATCH9_ADDED:
+        raise SystemExit(f"ninth-batch delta changed added={dict(added)}")
+    kept_ids = [item["id"] for item in gallery + context + excluded]
+    if len(kept_ids) != len(set(kept_ids)) or len(kept_ids) != 24973:
+        raise SystemExit("merged catalog ids are not unique")
+    if not old_ids <= set(kept_ids):
+        raise SystemExit("dropped existing ids")
+
+    records = gallery + context + excluded
+    category_counts = Counter(item["category"] for item in gallery)
+    section_counts = Counter(item["section"] for item in context)
+    prelaunch_kept = sum(1 for item in gallery + context if item["prelaunch_claim"])
+    if prelaunch_kept != 22:
+        raise SystemExit(
+            f"prelaunch kept {prelaunch_kept} != 22. "
+            "The count was not edited to match; check which rows flipped."
+        )
+    official_rows = [item for item in context if item["partition_source"] == "official"]
+    if len(official_rows) != 24:
+        raise SystemExit(f"official partition in context is {len(official_rows)} != 24")
+    if any(item.get("prompt") not in (None,) for item in gallery):
+        raise SystemExit("a gallery prompt was filled without verbatim post text")
+    if any(not item["in_seed"] for item in gallery):
+        raise SystemExit("a gallery row is no longer in the seed")
+
+    meta = base["meta"]
+    meta["batch"] = "ninth_confirmed"
+    meta["batch_note"] = (
+        "已併入首批、第三批、第四批、第五批、第六批、第七批、第八批與第九批已確認案例，不是最終全集。"
+        "之後還會補上尚未確認的案例。先前已收錄條目的 id 與內文保留，沒有刪除。"
+    )
+    meta["generated_at_hkt"] = BATCH9_SNAPSHOT
+    meta["window"] = BATCH9_WINDOW
+    meta["snapshot_label"] = "2026-12-18 18:29:58 香港時間"
+    meta["prior_snapshot_label"] = eighth_label
+    meta["snapshot_sha256"] = {"posts": BATCH9_POSTS_SHA256, "excluded": BATCH9_EXCLUDED_SHA256}
+    meta["source_counts"]["kept"] = len(gallery) + len(context)
+    meta["source_counts"]["gallery_partition"] = 7888
+    meta["source_counts"]["context_partition"] = 3302
+    meta["source_counts"]["official_partition"] = 24
+    meta["source_counts"]["excluded"] = len(excluded)
+    meta["seed_post_count"] = len(records)
+    meta["gallery_count"] = len(gallery)
+    meta["gallery_in_seed_count"] = sum(1 for item in gallery if item["in_seed"])
+    meta["gallery_resolved_original_count"] = sum(1 for item in gallery if not item["in_seed"])
+    meta["context_count"] = len(context)
+    meta["excluded_count"] = len(excluded)
+    meta["prompt_file_count"] = sum(1 for item in gallery if item["prompt"] is not None)
+    meta["prompt_partial_count"] = sum(
+        1 for item in gallery if item["prompt"] is not None and item["prompt_partial"]
+    )
+    meta["prelaunch_claim_count"] = prelaunch_kept
+    meta["excluded_prelaunch_claim_count"] = sum(1 for item in excluded if item["prelaunch_claim"])
+    for key in meta["category_counts"]:
+        meta["category_counts"][key] = category_counts[key]
+    for key in meta["section_counts"]:
+        meta["section_counts"][key] = section_counts[key]
+    new_rows = gallery[len(baseline["gallery"]) :] + context[len(baseline["context"]) :] + excluded[len(baseline["excluded"]) :]
+    meta["preserve_strings"] = list(meta["preserve_strings"]) + preserve_strings(new_rows)
+    meta["merge_counts"] = {
+        "added": {
+            "gallery": added["gallery"],
+            "context": added["context"],
+            "official": added["official"],
+            "excluded": added["excluded"],
+        },
+        "rescued_from_excluded": {},
+    }
+    meta["classification"] = (
+        "gallery：先對照（點名其他模型且有 vs／對比／same prompt／並排等），"
+        "再遊戲，再代碼場景，其餘為影片、地圖與聲音。"
+        "posts.json 的 official 全部進 context.official。"
+        "context：先基準整理，再實測與基準，再額度速度價格，再對照，其餘歸官方發布脈絡。"
+        "excluded.json 只進 excluded。"
+        "第六批、第七批、第八批、第九批沿用同一分區。先前 id 保留；本批只追加新 id，沒有從排除收回，也沒有改分區。"
+    )
+    base["gallery"] = gallery
+    base["context"] = context
+    base["excluded"] = excluded
+    print(
+        f"merge preserved_ids={len(old_ids)} "
+        f"added={dict(added)} rescued_from_excluded={{}}"
+    )
+    print("categories", dict(meta["category_counts"]))
+    print("sections", dict(meta["section_counts"]))
+    return base
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("posts")
@@ -2347,8 +2590,17 @@ def main() -> int:
         type=Path,
         help="existing videos.json; keep its rows and ids, then add this snapshot",
     )
+    parser.add_argument(
+        "--ninth",
+        action="store_true",
+        help="posts is the ninth-batch added-vs-batch8 delta; excluded is only the new excluded rows",
+    )
     args = parser.parse_args()
-    if args.base:
+    if args.ninth:
+        if not args.base:
+            raise SystemExit("--ninth requires --base")
+        data = merge_ninth(args.base, Path(args.posts), Path(args.excluded))
+    elif args.base:
         posts_sha = sha256_file(Path(args.posts))
         if posts_sha == BATCH8_POSTS_SHA256:
             data = merge_eighth(args.base, Path(args.posts), Path(args.excluded))
@@ -2365,7 +2617,7 @@ def main() -> int:
     else:
         data = build(Path(args.posts), Path(args.excluded))
     args.out.parent.mkdir(parents=True, exist_ok=True)
-    args.out.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    args.out.write_text(dump_catalog(data), encoding="utf-8")
     meta = data["meta"]
     print(
         f"wrote {args.out} gallery={meta['gallery_count']} "

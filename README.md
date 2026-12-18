@@ -1,33 +1,33 @@
 # Awesome GPT-6.3 Astra
 
-**整理中。** 這份清單保留首批、第三批、第四批、第五批、第六批與第七批已確認案例，並補上第八批已確認案例，不是最終全集。之後還會補上尚未確認的案例。
+**整理中。** 這份清單保留首批、第三批、第四批、第五批、第六批、第七批與第八批已確認案例，並補上第九批已確認案例，不是最終全集。之後還會補上尚未確認的案例。
 
-**English.** 7336 gallery entries, 0 public prompts, 22366 seed posts. This page is still being compiled and is not a final collection. It keeps the first, third, fourth, fifth, sixth, and seventh confirmed batches and adds the eighth confirmed batch. GPT-6.3 Astra (also called Astra 6.3) was announced on 2026-12-12 03:11:38 HKT (UTC+8) by [@OpenAI](https://x.com/OpenAI/status/2131466959531442389). Gallery entries are visual demos whose authors say they made them with GPT-6.3 Astra. The launch post stays under Official, not in the gallery. Nothing here was independently reproduced. A prompt file exists only when the author published wording that can be checked against the post; this batch does not include that wording, so every prompt is null. Comparison labels keep the version the author wrote, including Opus 5.6.
+**English.** 7888 gallery entries, 0 public prompts, 24973 seed posts. This page is still being compiled and is not a final collection. It keeps the first, third, fourth, fifth, sixth, seventh, and eighth confirmed batches and adds the ninth confirmed batch. GPT-6.3 Astra (also called Astra 6.3) was announced on 2026-12-12 03:11:38 HKT (UTC+8) by [@OpenAI](https://x.com/OpenAI/status/2131466959531442389). Gallery entries are visual demos whose authors say they made them with GPT-6.3 Astra. The launch post stays under Official, not in the gallery. Nothing here was independently reproduced. A prompt file exists only when the author published wording that can be checked against the post; this batch does not include that wording, so every prompt is null. Comparison labels keep the version the author wrote, including Opus 5.6.
 
-<!-- batch=eighth_confirmed gallery=7336 context=2961 excluded=12069 prompts=0 prompts_partial=0 seed=22366 -->
+<!-- batch=ninth_confirmed gallery=7888 context=3326 excluded=13759 prompts=0 prompts_partial=0 seed=24973 -->
 
 這份清單收集 **GPT-6.3 Astra**（Astra 6.3）官宣前後的公開帖。畫面畫廊只放**作者自己說用 GPT-6.3 Astra 做出來的畫面**。官方宣傳片、基準整理、轉述和純額度帖，都不算進畫廊。
 
 OpenAI 已在 2026-12-12 03:11:38（香港時間，Asia/Hong_Kong，UTC+8）宣布這個模型。官宣主帖是 [@OpenAI](https://x.com/OpenAI/status/2131466959531442389)。本庫沒有重跑任何一條。預覽圖是原帖頁的公開縮圖，完整影片不下載、不轉存。縮圖失效時，以原帖為準。這一版**沒有逐張審過預覽幀**，`preview_frame_reviewed` 都是 false。
 
-作者若把提示詞原文貼了出來，且能逐字核對，才會收進 [`prompts/`](prompts/)。第八批快照只標了公開、部分公開、未公開或未取得，沒有附上可逐字核對的原文，所以 prompt 維持 null。畫廊上寫「提示詞未公開」、「提示詞未取得」或「提示詞未收錄」。
+作者若把提示詞原文貼了出來，且能逐字核對，才會收進 [`prompts/`](prompts/)。第九批快照只標了公開、部分公開、未公開或未取得，沒有附上可逐字核對的原文，所以 prompt 維持 null。畫廊上寫「提示詞未公開」、「提示詞未取得」或「提示詞未收錄」。
 
-- 狀態：整理中。含首批、第三批、第四批、第五批、第六批、第七批與第八批已確認案例，不是最終全集
-- 種子帖：22366（快照 2026-12-17 18:38:41 香港時間；視窗 第七批（至 2026-12-16 18:17:04 香港時間）＋ 2026-12-16 18:17:04 之後至 2026-12-17 18:17:40 香港時間；另依老闆指定加入 @Elleelledu 原帖 2133133951069983210（2026-12-16 17:35:40 香港時間））
-- 畫廊：7336（種子內原帖：7336；轉載還原：0）
+- 狀態：整理中。含首批、第三批、第四批、第五批、第六批、第七批、第八批與第九批已確認案例，不是最終全集
+- 種子帖：24973（快照 2026-12-18 18:29:58 香港時間；視窗 第七批（至 2026-12-16 18:17:04 香港時間）＋ 2026-12-16 18:17:04 之後至 2026-12-17 18:17:40 香港時間；另依老闆指定加入 @Elleelledu 原帖 2133133951069983210（2026-12-16 17:35:40 香港時間）＋ 2026-12-17 18:17:40 之後至 2026-12-18 18:11:34 香港時間）
+- 畫廊：7888（種子內原帖：7888；轉載還原：0）
 - 公開提示詞：0（部分提示詞：0；其餘畫廊條目的 prompt 為 null）
-- 脈絡：2961（其中官方分區 24 則，其餘來自 context 分區 2937 則）。已排除：12069
+- 脈絡：3326（其中官方分區 24 則，其餘來自 context 分區 3302 則）。已排除：13759
 - 官宣前宣稱：畫廊與脈絡共 22 則，標記維持 prelaunch
-- 資料快照：2026-12-17 18:38:41 香港時間（UTC+8）。首批、第三批、第四批、第五批、第六批與第七批已在清單裡的條目，id 與內文保留，沒有刪除。首批互動數字仍是 2026-12-12 14:24:37 香港時間 的快照，第三批新增條目仍是 2026-12-12 19:20:00 香港時間 的快照，第四批新增條目仍是 2026-12-13 18:40:00 香港時間 的快照，第五批新增條目仍是 2026-12-14 18:45 香港時間 的快照，第六批新增條目仍是 2026-12-15 18:42 香港時間 的快照，第七批新增條目仍是上一快照（2026-12-16 18:46 香港時間）。互動數字不是即時
-- 連結檢查：ok=29131 blocked=377 dead=44 error=0（2026-12-17 18:53:42 Asia/Hong_Kong(UTC+8)）。新增網址已補查，先前查過的網址沿用原結果。標成 dead 的原帖仍留在清單裡
+- 資料快照：2026-12-18 18:29:58 香港時間（UTC+8）。首批、第三批、第四批、第五批、第六批、第七批與第八批已在清單裡的條目，id 與內文保留，沒有刪除。首批互動數字仍是 2026-12-12 14:24:37 香港時間 的快照，第三批新增條目仍是 2026-12-12 19:20:00 香港時間 的快照，第四批新增條目仍是 2026-12-13 18:40:00 香港時間 的快照，第五批新增條目仍是 2026-12-14 18:45 香港時間 的快照，第六批新增條目仍是 2026-12-15 18:42 香港時間 的快照，第七批新增條目仍是 2026-12-16 18:46 香港時間 的快照，第八批新增條目仍是上一快照（2026-12-17 18:38:41 香港時間）。互動數字不是即時
+- 連結檢查：ok=31706 blocked=407 dead=46 error=0（2026-12-18 18:36:34 Asia/Hong_Kong(UTC+8)）。新增網址已補查，先前查過的網址沿用原結果。標成 dead 的原帖仍留在清單裡
 
 官方帖的摘要寫：Plus／Pro／Business 用量相對 GPT-6.2 提升到 3 倍，API 名稱 `gpt-6.3-astra`，標準定價與 GPT-6.2 Astra 相同。這些是原帖摘要裡的說法，不是本庫復測。作者寫 Opus 5.6 的對照，保留 5.6，不改成 5.5。
 
 ## 目錄
 
-- [代碼場景](#cat-code)（1115）
-- [遊戲與互動](#cat-game)（1151）
-- [影片、地圖與聲音](#cat-av)（4858）
+- [代碼場景](#cat-code)（1203）
+- [遊戲與互動](#cat-game)（1270）
+- [影片、地圖與聲音](#cat-av)（5203）
 - [對照](#cat-comparison)（212）
 - [提示詞怎麼用](#how-to-use)
 - [脈絡，不計入畫廊](#context)
@@ -35,7 +35,7 @@ OpenAI 已在 2026-12-12 03:11:38（香港時間，Asia/Hong_Kong，UTC+8）宣�
 - [授權與出處](#credits)
 
 <a id="cat-code"></a>
-## 代碼場景（1115）
+## 代碼場景（1203）
 
 <table>
 <tr><td width="33%" valign="top"><a href="https://x.com/petergostev/status/2131487507871322476"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487348881809411/img/M7SSjOCf_Bk0um6c?format=jpg&amp;name=large" alt="GPT-6.3-Astra 再做 Craig Federighi，这次纯 C++ 代…" width="100%"></a><br><a href="https://x.com/petergostev/status/2131487507871322476"><b>GPT-6.3-Astra 再做 Craig Federighi，这次纯 C++ 代…</b></a><br><a href="https://x.com/petergostev">@petergostev</a> · 提示詞未公開<br><sub>C++ · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/studio_yebisu/status/2131579293029597259"><img src="https://pbs.twimg.com/amplify_video_thumb/2131579184141185025/img/qwXyeJ6WtQ8EdRGQ?format=jpg&amp;name=large" alt="GPT-6.3-Astraで作った、私の全力全開の日本ではまだ誰もやってない驚かせ映…" width="100%"></a><br><a href="https://x.com/studio_yebisu/status/2131579293029597259"><b>GPT-6.3-Astraで作った、私の全力全開の日本ではまだ誰もやってない驚かせ映…</b></a><br><a href="https://x.com/studio_yebisu">@studio_yebisu</a> · 提示詞未公開<br><sub>Three.js · C++ · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/akakuma0219/status/2131561938668945746"><img src="https://pbs.twimg.com/amplify_video_thumb/2131561086994497536/img/zKp-h-R_0_nFpOG4?format=jpg&amp;name=large" alt="GPT 6.3 Astra これはあかんやろ" width="100%"></a><br><a href="https://x.com/akakuma0219/status/2131561938668945746"><b>GPT 6.3 Astra これはあかんやろ</b></a><br><a href="https://x.com/akakuma0219">@akakuma0219</a> · 提示詞未公開<br><sub>Three.js · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
@@ -409,10 +409,39 @@ OpenAI 已在 2026-12-12 03:11:38（香港時間，Asia/Hong_Kong，UTC+8）宣�
 <tr><td width="33%" valign="top"><a href="https://x.com/cherryfawn/status/2133486541095981256"><img src="https://pbs.twimg.com/amplify_video_thumb/2133486229358628864/img/IpX_EhcriirqBGpD.jpg?format=jpg&amp;name=large" alt="本人用 ChatGPT×SUNO 讓愛犬出道，未寫一行代碼" width="100%"></a><br><a href="https://x.com/cherryfawn/status/2133486541095981256"><b>本人用 ChatGPT×SUNO 讓愛犬出道，未寫一行代碼</b></a><br><a href="https://x.com/cherryfawn">@cherryfawn</a> · 提示詞未公開<br><sub>Suno · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/nrdsy110/status/2133489318899630280"><img src="https://pbs.twimg.com/media/HZutN4uagAApPaj.jpg?format=jpg&amp;name=large" alt="本人 GPT6.3 Astra 多代理用 Three.js+WebGPU 自主製作…" width="100%"></a><br><a href="https://x.com/nrdsy110/status/2133489318899630280"><b>本人 GPT6.3 Astra 多代理用 Three.js+WebGPU 自主製作…</b></a><br><a href="https://x.com/nrdsy110">@nrdsy110</a> · 提示詞未公開<br><sub>Three.js · WebGPU · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/shibaben/status/2133489839035252999"><img src="https://pbs.twimg.com/amplify_video_thumb/2133489575934996480/img/GUvnoPdl41r2Tozn.jpg?format=jpg&amp;name=large" alt="本人 HEART.EXE MV，曲與影像在家用 PC 生成，GPT-6.3 astr…" width="100%"></a><br><a href="https://x.com/shibaben/status/2133489839035252999"><b>本人 HEART.EXE MV，曲與影像在家用 PC 生成，GPT-6.3 astr…</b></a><br><a href="https://x.com/shibaben">@shibaben</a> · 提示詞未公開<br><sub>Blender · Python · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
 <tr><td width="33%" valign="top"><a href="https://x.com/dihuang111/status/2133493971506856135"><img src="https://pbs.twimg.com/media/HZutbB2bwAA8VN7.jpg?format=jpg&amp;name=large" alt="GPT-6.3 Astra 用 387 行純 C++ 畫貓，無生圖模型、無 Blen…" width="100%"></a><br><a href="https://x.com/dihuang111/status/2133493971506856135"><b>GPT-6.3 Astra 用 387 行純 C++ 畫貓，無生圖模型、無 Blen…</b></a><br><a href="https://x.com/dihuang111">@dihuang111</a> · 提示詞未公開<br><sub>Blender · C++ · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/x2abhishek/status/2133494023071670724"><img src="https://pbs.twimg.com/amplify_video_thumb/2133493637933932546/img/d9_V2HXji-EqujQy.jpg?format=jpg&amp;name=large" alt="本人 GPT-6.3 Astra + WebGL 約 42 分鐘做 PRISM RU…" width="100%"></a><br><a href="https://x.com/x2abhishek/status/2133494023071670724"><b>本人 GPT-6.3 Astra + WebGL 約 42 分鐘做 PRISM RU…</b></a><br><a href="https://x.com/x2abhishek">@x2abhishek</a> · 提示詞未公開<br><sub>WebGL · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/beyondwudan/status/2133498711678361955"><img src="https://pbs.twimg.com/amplify_video_thumb/2133498520716148737/img/PHcAcW7cn21rqlXn.jpg?format=jpg&amp;name=large" alt="本人檢視 GPT 6.3 Astra 為鯨魚寫的代碼，1,097 個滴水點" width="100%"></a><br><a href="https://x.com/beyondwudan/status/2133498711678361955"><b>本人檢視 GPT 6.3 Astra 為鯨魚寫的代碼，1,097 個滴水點</b></a><br><a href="https://x.com/beyondwudan">@beyondwudan</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
 <tr><td width="33%" valign="top"><a href="https://x.com/MoqingFish/status/2133499209928085929"><img src="https://pbs.twimg.com/amplify_video_thumb/2133495808909803520/img/jIUAWT-15sx1KYAU.jpg?format=jpg&amp;name=large" alt="本人花 27 小時用代碼為洛天依《勾指起誓》做動畫（與 3780/3781 同一作品…" width="100%"></a><br><a href="https://x.com/MoqingFish/status/2133499209928085929"><b>本人花 27 小時用代碼為洛天依《勾指起誓》做動畫（與 3780/3781 同一作品…</b></a><br><a href="https://x.com/MoqingFish">@MoqingFish</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/guojiax3_dev/status/2133501091946086820"><img src="https://pbs.twimg.com/amplify_video_thumb/2133500462817284096/img/tipVzU8kXM3t_8W6.jpg?format=jpg&amp;name=large" alt="本人試用 GPT-6.3 Astra 用 Three.js 做日本商店街，兩次嘗試" width="100%"></a><br><a href="https://x.com/guojiax3_dev/status/2133501091946086820"><b>本人試用 GPT-6.3 Astra 用 Three.js 做日本商店街，兩次嘗試</b></a><br><a href="https://x.com/guojiax3_dev">@guojiax3_dev</a> · 提示詞未公開<br><sub>Three.js · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/jiangsir90/status/2133502053502882142"><img src="https://pbs.twimg.com/amplify_video_thumb/2133501759498903553/img/YT1I_B6R2s4fyXzs.jpg?format=jpg&amp;name=large" alt="本人只想讓 GPT 6.3 Astra 做昆明影片，它自己寫代碼搭三維場景做了一部電…" width="100%"></a><br><a href="https://x.com/jiangsir90/status/2133502053502882142"><b>本人只想讓 GPT 6.3 Astra 做昆明影片，它自己寫代碼搭三維場景做了一部電…</b></a><br><a href="https://x.com/jiangsir90">@jiangsir90</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
-<tr><td width="33%" valign="top"><a href="https://x.com/1taoqi/status/2133505026446250006"><img src="https://pbs.twimg.com/amplify_video_thumb/2133504926345224192/img/OxmMQhwNm3dZUoCT.jpg?format=jpg&amp;name=large" alt="本人用本機 GPT-6.3 Astra 純代碼（95 KB、零貼圖）做 28 秒品牌…" width="100%"></a><br><a href="https://x.com/1taoqi/status/2133505026446250006"><b>本人用本機 GPT-6.3 Astra 純代碼（95 KB、零貼圖）做 28 秒品牌…</b></a><br><a href="https://x.com/1taoqi">@1taoqi</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/T23n_prod/status/2133505353828688321"><img src="https://pbs.twimg.com/media/HZu7kbjbcAA36fV.jpg?format=jpg&amp;name=large" alt="本人與室內設計師合作在 blender 實現構想，Astra 6.3 細節超出預期" width="100%"></a><br><a href="https://x.com/T23n_prod/status/2133505353828688321"><b>本人與室內設計師合作在 blender 實現構想，Astra 6.3 細節超出預期</b></a><br><a href="https://x.com/T23n_prod">@T23n_prod</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/1taoqi/status/2133505026446250006"><img src="https://pbs.twimg.com/amplify_video_thumb/2133504926345224192/img/OxmMQhwNm3dZUoCT.jpg?format=jpg&amp;name=large" alt="本人用本機 GPT-6.3 Astra 純代碼（95 KB、零貼圖）做 28 秒品牌…" width="100%"></a><br><a href="https://x.com/1taoqi/status/2133505026446250006"><b>本人用本機 GPT-6.3 Astra 純代碼（95 KB、零貼圖）做 28 秒品牌…</b></a><br><a href="https://x.com/1taoqi">@1taoqi</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/T23n_prod/status/2133505353828688321"><img src="https://pbs.twimg.com/media/HZu7kbjbcAA36fV.jpg?format=jpg&amp;name=large" alt="本人與室內設計師合作在 blender 實現構想，Astra 6.3 細節超出預期" width="100%"></a><br><a href="https://x.com/T23n_prod/status/2133505353828688321"><b>本人與室內設計師合作在 blender 實現構想，Astra 6.3 細節超出預期</b></a><br><a href="https://x.com/T23n_prod">@T23n_prod</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/NolanGrant556/status/2133507397243277539"><b>本人在 Codex 用 GPT-6.3 Astra 純代碼搭建「無限城」三維影片，C…</b></a><br><a href="https://x.com/NolanGrant556">@NolanGrant556</a> · 提示詞未公開<br><sub>C++ · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/mvkaran/status/2133507735199375684"><b>本人在 Codex 用 GPT-6.3 Astra 純代碼製作動畫短片（粉絲向作品）</b></a><br><a href="https://x.com/mvkaran">@mvkaran</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/maciejkrupowies/status/2133510427094954473"><b>本人展示 GPT 6.3 Astra 單一提示詞做出的 Unreal Engine／…</b></a><br><a href="https://x.com/maciejkrupowies">@maciejkrupowies</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/puyan94195582/status/2133510478987170278"><b>本人用 Astra6.3 與 Blender 完成江戶吉原題材影片</b></a><br><a href="https://x.com/puyan94195582">@puyan94195582</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/kemityoung/status/2133514097379455349"><b>本人團隊用 GPT-6.3 Astra 以代碼打造可重用虛擬片場，並重新設計 F1…</b></a><br><a href="https://x.com/kemityoung">@kemityoung</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/g0t4/status/2133514233996353564"><b>本人與 Astra-6.3 全程氛圍編程協作剪輯影片，約兩天從錄製到發佈</b></a><br><a href="https://x.com/g0t4">@g0t4</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/notjazii/status/2133518040591634764"><b>本人用 Astra 6.3 製作 Solaria City，全部由模型生成並在 Bl…</b></a><br><a href="https://x.com/notjazii">@notjazii</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/sho4771k/status/2133521669624914102"><b>本人用 GPT-6.3 Astra 以 Three.js 製作可賞四季的寫實無人車站…</b></a><br><a href="https://x.com/sho4771k">@sho4771k</a> · 提示詞未收錄（帖文標為公開）<br><sub>Three.js · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub><br><sub>本快照標為公開，但附件沒有可逐字核對的提示詞原文，prompt 留空。</sub></td><td width="33%" valign="top"><a href="https://x.com/belenko44283/status/2133524723460161592"><b>一條提示詞讓 Astra 6.3 Persistent 構思、經 MCP 用 Sun…</b></a><br><a href="https://x.com/belenko44283">@belenko44283</a> · 提示詞未公開<br><sub>Suno · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/2cjxo/status/2133525114654425226"><b>雪景短片：用 GPT-6.3 Astra 以代碼搭建整座雪谷</b></a><br><a href="https://x.com/2cjxo">@2cjxo</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/mr_deoks/status/2133525476815909212"><b>本人用 Astra 6.3、Kotlin、PICO Spatial SDK 與 Bl…</b></a><br><a href="https://x.com/mr_deoks">@mr_deoks</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Decoded08/status/2133527240541348261"><b>本人做了 Astra + Qwen4 的 Three.js 調優工具，實例化把 dr…</b></a><br><a href="https://x.com/Decoded08">@Decoded08</a> · 提示詞未公開<br><sub>Three.js · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/cfenghub/status/2133536452546044316"><b>本人用 GPT 6.3 + Blender 製作廣州塔速度感影片，渲染近 5 小時</b></a><br><a href="https://x.com/cfenghub">@cfenghub</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/HitsuBibi/status/2133536560377430456"><b>本人用 30 億 token、GPT-6.3 與 Blender 重建江戶末期上吉田…</b></a><br><a href="https://x.com/HitsuBibi">@HitsuBibi</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Philipmetax/status/2133547714512064560"><b>本人在 ChatGPT 6.3 Astra 把 Blender 角色模型轉成擬真真人…</b></a><br><a href="https://x.com/Philipmetax">@Philipmetax</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/nkonkin/status/2133551482796646546"><b>本人用 Astra 6.3 在 Blender 10 分鐘內依網路上的藍圖做出 iP…</b></a><br><a href="https://x.com/nkonkin">@nkonkin</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/jaittojeffrey/status/2133551704503132256"><b>本人與 OpenAI Skydive 裡的 GPT-6.3 討論重建網站，24 小時…</b></a><br><a href="https://x.com/jaittojeffrey">@jaittojeffrey</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/0xbyraven/status/2133562860458623368"><b>本人用 GPT-6.3 Astra + Three.js + GLSL + FFmp…</b></a><br><a href="https://x.com/0xbyraven">@0xbyraven</a> · 提示詞未公開<br><sub>Three.js · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Densitylucky/status/2133573191788282332"><b>本人用 GPT 6.3 Astra 以 Three.js／WebGL2 一次生成 9…</b></a><br><a href="https://x.com/Densitylucky">@Densitylucky</a> · 提示詞未公開<br><sub>Three.js · WebGL · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/rokumen_saikoro/status/2133574549681938941"><b>本人用 GPT-6.3 Astra 在 Blender 30 分鐘做出園丁角色模型</b></a><br><a href="https://x.com/rokumen_saikoro">@rokumen_saikoro</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/RuiXiongai/status/2133577976096997664"><b>本人把公寓 SketchUp 模型交給 Codex，做出 Three.js 導覽並渲…</b></a><br><a href="https://x.com/RuiXiongai">@RuiXiongai</a> · 提示詞未公開<br><sub>Three.js · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/0xVibeDino/status/2133581558841823694"><b>本人用 GPT-6.3 Astra + Blender 課程方法重建九龍城寨</b></a><br><a href="https://x.com/0xVibeDino">@0xVibeDino</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/yingjiandaily/status/2133581788161405157"><b>本人用 gpt 6.3 在 Blender 製作角色動畫，模型取自網路</b></a><br><a href="https://x.com/yingjiandaily">@yingjiandaily</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/super_zeka0/status/2133592395761455388"><b>本人讓 GPT-6.3 Astra Ultra 做 40 秒 Three.js 月光…</b></a><br><a href="https://x.com/super_zeka0">@super_zeka0</a> · 提示詞未收錄（帖文標為公開）<br><sub>Three.js · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub><br><sub>本快照標為公開，但附件沒有可逐字核對的提示詞原文，prompt 留空。</sub></td><td width="33%" valign="top"><a href="https://x.com/lucent0x/status/2133596444208591171"><b>本人用 GPT-6.3 Astra + Blender 做灰色網格與真人演員同步表情…</b></a><br><a href="https://x.com/lucent0x">@lucent0x</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/xyvc_12/status/2133596915975516460"><b>本人 100% 用 GPT-6.3 Astra 以代碼製作 God&#x27;s Plan 動…</b></a><br><a href="https://x.com/xyvc_12">@xyvc_12</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/guoluolaep/status/2133600840690901444"><b>本人在 Blender 製作 36 秒恐龍 3D 短片，GPT-6.3 Astra…</b></a><br><a href="https://x.com/guoluolaep">@guoluolaep</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/teovito/status/2133608174968041807"><b>本人用 Three.js 與 Astra 6.3 製作可在太陽系中自由飛行的互動網站</b></a><br><a href="https://x.com/teovito">@teovito</a> · 提示詞未公開<br><sub>Three.js · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/minorstep1/status/2133608247701688518"><b>本人請 GPT-6.3 Astra 執導 7 分鐘亞歷山大大帝紀錄片，以 C++ 與…</b></a><br><a href="https://x.com/minorstep1">@minorstep1</a> · 提示詞未公開<br><sub>C++ · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/super_ai0/status/2133611936784724088"><b>本人請 GPT-6.3 Astra（Ultra）在 Three.js 製作三個場景：…</b></a><br><a href="https://x.com/super_ai0">@super_ai0</a> · 提示詞未公開<br><sub>Three.js · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/rod_rrg/status/2133614779344302305"><b>本人只用 ChatGPT 6.3 Astra、真實截圖與 demo HTML 製作影…</b></a><br><a href="https://x.com/rod_rrg">@rod_rrg</a> · 提示詞未公開<br><sub>HTML · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/0xbyraven/status/2133615711998140522"><b>本人用 GPT-6.3 Astra Ultra + Three.js/WebGL 2…</b></a><br><a href="https://x.com/0xbyraven">@0xbyraven</a> · 提示詞未公開<br><sub>Three.js · WebGL · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/psyhiris/status/2133623269538369842"><b>本人用 Three.js + Astra 6.3 製作復古未來風麥當勞場景</b></a><br><a href="https://x.com/psyhiris">@psyhiris</a> · 提示詞未公開<br><sub>Three.js · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/The_CozyDev/status/2133630352769823105"><b>本人用 Codex + Blender（Astra 6.3）以一個提示在 63 分鐘…</b></a><br><a href="https://x.com/The_CozyDev">@The_CozyDev</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/0xGoldTooth/status/2133633665661874238"><b>本人展示 Astra 6.3 + Blender 的動作參考作品並附提示詞</b></a><br><a href="https://x.com/0xGoldTooth">@0xGoldTooth</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Jason0ynx/status/2133633738399764593"><b>本人零基礎用 6.3 Astra 操控 Blender 做出 7 分鐘《三體》同人動…</b></a><br><a href="https://x.com/Jason0ynx">@Jason0ynx</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/SeanGrindal/status/2133637589823324237"><b>本人用 Astra 6.3 + Blender 等工具製作 Kling 4.5 動漫…</b></a><br><a href="https://x.com/SeanGrindal">@SeanGrindal</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/heypeld/status/2133645194088395084"><b>本人用 Blender + 6.3 Astra 把 Gipsy Danger 拆成…</b></a><br><a href="https://x.com/heypeld">@heypeld</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/0xJeyx/status/2133649581271634249"><b>本人只給多角度照片，讓 GPT-6.3 Astra 在 50 分鐘內用 Blende…</b></a><br><a href="https://x.com/0xJeyx">@0xJeyx</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/NikoRunsIt/status/2133652669168325035"><b>本人用 gpt-6.3 astra 在 Three.js 製作 22 秒纜車恐怖短片</b></a><br><a href="https://x.com/NikoRunsIt">@NikoRunsIt</a> · 提示詞未收錄（帖文標為公開）<br><sub>Three.js · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub><br><sub>本快照標為公開，但附件沒有可逐字核對的提示詞原文，prompt 留空。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/MeherGajula/status/2133652906142224864"><b>本人請 GPT 6.3 Astra 用 Three.js 重建去年造訪的錫安峽谷</b></a><br><a href="https://x.com/MeherGajula">@MeherGajula</a> · 提示詞未公開<br><sub>Three.js · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/palaaassh/status/2133653201706795364"><b>本人只用 Three.js、由 Claude 調度 Astra 6.3 製作互動場景</b></a><br><a href="https://x.com/palaaassh">@palaaassh</a> · 提示詞未公開<br><sub>Three.js · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/wcaianime/status/2133656021084295585"><b>本人用 ChatGPT 6.3 Astra 分別以程式碼與 Blender 重現《咒…</b></a><br><a href="https://x.com/wcaianime">@wcaianime</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/Phatlines_/status/2133657049179505081"><b>本人用 GPT-6.3 Astra + Blender 把滾輪變成影片拖動控制器</b></a><br><a href="https://x.com/Phatlines_">@Phatlines_</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/EliasNuda/status/2133664370710200756"><b>本人用 Astra 6.3 + Blender MCP 製作「鑰匙世界」</b></a><br><a href="https://x.com/EliasNuda">@EliasNuda</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/ofmyslippers/status/2133683277982748846"><b>本人用 astra 6.3 與 3 個子代理以 Three.js 製作瀏覽器內的艾爾…</b></a><br><a href="https://x.com/ofmyslippers">@ofmyslippers</a> · 提示詞未公開<br><sub>Three.js · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/Monetrix1/status/2133683544333390071"><b>本人展示用 GPT-6.3 Astra + Blender + Three.js 純…</b></a><br><a href="https://x.com/Monetrix1">@Monetrix1</a> · 提示詞未公開<br><sub>Three.js · Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/PumpkinJohnT/status/2133686831460069835"><b>本人團隊在 ChatGPT 6.3 Astra 協助下用 Blender 製作《SU…</b></a><br><a href="https://x.com/PumpkinJohnT">@PumpkinJohnT</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/0xRhinoX/status/2133689556893602167"><b>本人展示 ChatGPT-6.3 Astra + Blender 製作、可拖動控制表…</b></a><br><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/VladShumovv/status/2133698038896205972"><b>本人讓 GPT-6.3 Astra 看完《火影忍者》並用 Three.js 重建可遊…</b></a><br><a href="https://x.com/VladShumovv">@VladShumovv</a> · 提示詞未公開<br><sub>Three.js · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/ComplexiaSC/status/2133712193699160215"><b>本人用 Astra 6.3 重新設計 Durango 的前端</b></a><br><a href="https://x.com/ComplexiaSC">@ComplexiaSC</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/alexmmmmichael/status/2133713439436759123"><b>本人用 Astra 6.3、Blender MCP 與 Meshy 製作 5 台可合…</b></a><br><a href="https://x.com/alexmmmmichael">@alexmmmmichael</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/yw_ftc/status/2133724427082993747"><b>本人用 GPT-6.3 Astra + Blender 把 Q 版角色從頭部做到可擺…</b></a><br><a href="https://x.com/yw_ftc">@yw_ftc</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/bahram_banisadr/status/2133724702942306335"><b>本人從空目錄開始，請 Astra 6.3 寫 Python，5 分鐘內讓機械臂揀取珠…</b></a><br><a href="https://x.com/bahram_banisadr">@bahram_banisadr</a> · 提示詞未公開<br><sub>Python · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Simskin3/status/2133727991775613337"><b>本人在一次提示挑戰中讓 Astra 6.3 自由創作 30 秒 Blender 3D…</b></a><br><a href="https://x.com/Simskin3">@Simskin3</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/baku_lab/status/2133728656988246323"><b>本人用 Tripo、Astra 6.3 與 Blender 製作百名聖誕老人奔跑的動…</b></a><br><a href="https://x.com/baku_lab">@baku_lab</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/BuildMotions/status/2133728960068329579"><b>本人展示 GPT-6.3 Astra 製作的捲動式音樂節互動網站，並提供提示詞</b></a><br><a href="https://x.com/BuildMotions">@BuildMotions</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/rccelera/status/2133738529037434936"><b>本人用 GPT-6.3 Astra 與 Blender 建模安德拉邦新首府 Amar…</b></a><br><a href="https://x.com/rccelera">@rccelera</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/hotsalami666/status/2133739908929860060"><b>本人請 Astra 6.3 用 Blender 重製自己爆紅的影片，並在手機上逐鏡圈…</b></a><br><a href="https://x.com/hotsalami666">@hotsalami666</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/0xPepeTerelu/status/2133742770481140022"><b>本人繼續用 Astra 6.3 配合 Hermes 與 Blender，改進角色動畫…</b></a><br><a href="https://x.com/0xPepeTerelu">@0xPepeTerelu</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Quadeflux/status/2133749749300039938"><b>本人用 GPT-6.3 Astra 與 Claude Code 研發火柴人動畫 Sk…</b></a><br><a href="https://x.com/Quadeflux">@Quadeflux</a> · 提示詞未收錄（帖文標為公開）<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub><br><sub>本快照標為公開，但附件沒有可逐字核對的提示詞原文，prompt 留空。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/samiphere/status/2133753911907696818"><b>本人用 Astra 6.3 以純 Python 逐幀繪製 20 秒水墨動畫：法國鬥牛…</b></a><br><a href="https://x.com/samiphere">@samiphere</a> · 提示詞未收錄（帖文標為公開）<br><sub>Python · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub><br><sub>本快照標為公開，但附件沒有可逐字核對的提示詞原文，prompt 留空。</sub></td><td width="33%" valign="top"><a href="https://x.com/woleswoosh/status/2133762461824380933"><b>本人用 GPT 6.3 Astra 以 Three.js + WebGPU 製作 1…</b></a><br><a href="https://x.com/woleswoosh">@woleswoosh</a> · 提示詞未公開<br><sub>Three.js · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/kemityoung/status/2133768515576578071"><b>本人用 GPT-6.3 × Suno × Blender 製作虛擬音樂節影片</b></a><br><a href="https://x.com/kemityoung">@kemityoung</a> · 提示詞未公開<br><sub>Blender · Suno · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/devdogs_/status/2133773055151235523"><b>本人給 GPT 6.3 Astra 一張圖，要求在 Blender 重建並加上體積光…</b></a><br><a href="https://x.com/devdogs_">@devdogs_</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/cle17863157/status/2133779869523955928"><b>本人讓 GPT6.3 Astra 把爵士曲改編為四重奏，並用 Three.js 視覺…</b></a><br><a href="https://x.com/cle17863157">@cle17863157</a> · 提示詞未公開<br><sub>Three.js · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/babyghostuk/status/2133780759316156447"><b>本人用 Three.js 與一個提示做出夜間生物發光海洋</b></a><br><a href="https://x.com/babyghostuk">@babyghostuk</a> · 提示詞未公開<br><sub>Three.js · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/UncleJohnnyMe/status/2133782765539905665"><b>本人用 GPT 6.3 幾分鐘搭好上門喂猫服務的靜態網站</b></a><br><a href="https://x.com/UncleJohnnyMe">@UncleJohnnyMe</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/ashen_one/status/2133783003700551878"><b>本人引用自己的帖，稱 Astra 6.3 用 C++ 做出整個場景</b></a><br><a href="https://x.com/ashen_one">@ashen_one</a> · 提示詞未公開<br><sub>C++ · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/DreamErislia/status/2133784091795558488"><b>本人讓 Dot 調用 GPT-6.3 Astra 子代理，根據概念圖製作 60 秒…</b></a><br><a href="https://x.com/DreamErislia">@DreamErislia</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/buffertse/status/2133809867051970688"><b>本人用 Astra 6.3 + Blender 一天內以 Python 做出完整動畫…</b></a><br><a href="https://x.com/buffertse">@buffertse</a> · 提示詞未公開<br><sub>Blender · Python · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/georgevibing/status/2133822557023617229"><b>本人用 Astra 6.3 繼續開發 C++ 渲染器 RaySynapse 並做人形…</b></a><br><a href="https://x.com/georgevibing">@georgevibing</a> · 提示詞未公開<br><sub>C++ · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/GeekyDamian/status/2133825156082802903"><b>本人用 GPT 6.3 Astra 以自研 C++ 渲染器、一個提示做 30 秒 3…</b></a><br><a href="https://x.com/GeekyDamian">@GeekyDamian</a> · 提示詞未公開<br><sub>C++ · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/KernelAILab/status/2133826101881217070"><b>本人用 GPT-6.3 Astra 接 Blender，在 Gemini 4 指揮下…</b></a><br><a href="https://x.com/KernelAILab">@KernelAILab</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Saxam_/status/2133828668724310223"><b>本人用 Claude Code、Astra 6.3 等一個提示製作多支影片</b></a><br><a href="https://x.com/Saxam_">@Saxam_</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/0xlangeai/status/2133829056781316269"><b>本人用 GPT-6.3 Astra 操作 Blender，從參考照片復刻岳陽樓</b></a><br><a href="https://x.com/0xlangeai">@0xlangeai</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/MerciType/status/2133829092726178082"><b>本人用 GPT-6.3 Astra 分別驅動 Blender 與 Three.js…</b></a><br><a href="https://x.com/MerciType">@MerciType</a> · 提示詞未公開<br><sub>Three.js · Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/cryptoninjanime/status/2133829865728315663"><b>本人把 AITuber 短片剪輯交給 GPT-6.3 Astra，全部由 Codex…</b></a><br><a href="https://x.com/cryptoninjanime">@cryptoninjanime</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/kunal_twts/status/2133832695348384023"><b>本人用 GPT 6.3 Astra + Blender 學習讓場景更真實的技巧</b></a><br><a href="https://x.com/kunal_twts">@kunal_twts</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/suwei18904898/status/2133837520991555815"><b>本人用上 6.3 Astra 做的第一版 Three.js 作品</b></a><br><a href="https://x.com/suwei18904898">@suwei18904898</a> · 提示詞未公開<br><sub>Three.js · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/TsuSincxlb/status/2133839759336431990"><b>本人用 Astra 6.3 + Neon + Blender 把自己畫作中的展廳重建…</b></a><br><a href="https://x.com/TsuSincxlb">@TsuSincxlb</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/aunnieonchain/status/2133845092217540702"><b>本人用 Astra 6.3 配合 Three.js 與 Blender 製作可多人遊…</b></a><br><a href="https://x.com/aunnieonchain">@aunnieonchain</a> · 提示詞未公開<br><sub>Three.js · Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/tironagency/status/2133848980975190427"><b>本人團隊給 GPT-6.3 Astra 一個簡報設計鏤空手錶，由它寫 Blender…</b></a><br><a href="https://x.com/tironagency">@tironagency</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/FreedomAIG/status/2133852031622476286"><b>本人用 3 個 skill 讓 GPT-6.3 做中國風影片，24 秒畫面由代碼生成</b></a><br><a href="https://x.com/FreedomAIG">@FreedomAIG</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/IlyaPion/status/2133859318936027288"><b>本人用 Astra 6.3 在自研 ASHEN 引擎中以純代碼改進人體動作</b></a><br><a href="https://x.com/IlyaPion">@IlyaPion</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/chetanankola/status/2133864895154393451"><b>本人用 GPT 6.3 Astra 製作 Three.js WebGPU 場景</b></a><br><a href="https://x.com/chetanankola">@chetanankola</a> · 提示詞未公開<br><sub>Three.js · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/vuaxviet69/status/2133867033142206559"><b>本人用 gpt astra 6.3 寫代碼繪製並輸出貓咪動畫</b></a><br><a href="https://x.com/vuaxviet69">@vuaxviet69</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Charlotteqozf/status/2133867435904422102"><b>本人用代碼畫紅色雨傘（6.3 Astra + Opus 5.5）</b></a><br><a href="https://x.com/Charlotteqozf">@Charlotteqozf</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
 </table>
 <a id="cat-game"></a>
-## 遊戲與互動（1151）
+## 遊戲與互動（1270）
 
 <table>
 <tr><td width="33%" valign="top"><a href="https://x.com/mattshumer_/status/2131474253505573013"><img src="https://pbs.twimg.com/amplify_video_thumb/2131474037519921152/img/wh2qEhDb9W9OmStM?format=jpg&amp;name=large" alt="Astra one-shot 破壞向遊戲 Aftershock" width="100%"></a><br><a href="https://x.com/mattshumer_/status/2131474253505573013"><b>Astra one-shot 破壞向遊戲 Aftershock</b></a><br><a href="https://x.com/mattshumer_">@mattshumer_</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/theo/status/2131472985521607127"><img src="https://pbs.twimg.com/amplify_video_thumb/2131472570616872960/img/RR8bFsgGu0tM-SBu?format=jpg&amp;name=large" alt="Hands-on: beyond “Fishslop”; built playabl…" width="100%"></a><br><a href="https://x.com/theo/status/2131472985521607127"><b>Hands-on: beyond “Fishslop”; built playabl…</b></a><br><a href="https://x.com/theo">@theo</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/TokenGremlin/status/2131546330287784256"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546136460537856/img/5adVTRQ3ozlDhAUa?format=jpg&amp;name=large" alt="Zombie city browser game: Blender Python→8…" width="100%"></a><br><a href="https://x.com/TokenGremlin/status/2131546330287784256"><b>Zombie city browser game: Blender Python→8…</b></a><br><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 提示詞未公開<br><sub>Three.js · Blender · Python · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
@@ -798,10 +827,50 @@ OpenAI 已在 2026-12-12 03:11:38（香港時間，Asia/Hong_Kong，UTC+8）宣�
 <tr><td width="33%" valign="top"><a href="https://x.com/NymkinGame/status/2133474595181343032"><img src="https://pbs.twimg.com/amplify_video_thumb/2133471009160519680/img/AM2poa3Oz8kvY-45.jpg?format=jpg&amp;name=large" alt="本人 AI 遊戲中村莊外泉水花園導覽，Astra 6.3" width="100%"></a><br><a href="https://x.com/NymkinGame/status/2133474595181343032"><b>本人 AI 遊戲中村莊外泉水花園導覽，Astra 6.3</b></a><br><a href="https://x.com/NymkinGame">@NymkinGame</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Armaros0202/status/2133477266940420280"><b>本人把機器人大戰遊戲交給 Astra6.3 做</b></a><br><a href="https://x.com/Armaros0202">@Armaros0202</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/jl19831113/status/2133477279615336692"><img src="https://pbs.twimg.com/amplify_video_thumb/2133477215111348224/img/jlKhlkQ2MXiYwWZw.jpg?format=jpg&amp;name=large" alt="GPT-6.3 Astra × Skydive UE5 冰球遊戲概念，新增極端降雪" width="100%"></a><br><a href="https://x.com/jl19831113/status/2133477279615336692"><b>GPT-6.3 Astra × Skydive UE5 冰球遊戲概念，新增極端降雪</b></a><br><a href="https://x.com/jl19831113">@jl19831113</a> · 提示詞未公開<br><sub>Unreal · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
 <tr><td width="33%" valign="top"><a href="https://x.com/alvarosabu/status/2133479239001252235"><img src="https://pbs.twimg.com/amplify_video_thumb/2133478918778769408/img/U7iNaw7ujbqj9oV8.jpg?format=jpg&amp;name=large" alt="本人 Astra 6.3 重做童年最愛遊戲" width="100%"></a><br><a href="https://x.com/alvarosabu/status/2133479239001252235"><b>本人 Astra 6.3 重做童年最愛遊戲</b></a><br><a href="https://x.com/alvarosabu">@alvarosabu</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/pey_74/status/2133481475940962611"><img src="https://pbs.twimg.com/media/HZulNJ-W4AAIVom.jpg?format=jpg&amp;name=large" alt="本人用 GPT-6.3 Astra 做 GTA 遊戲，主角是自己" width="100%"></a><br><a href="https://x.com/pey_74/status/2133481475940962611"><b>本人用 GPT-6.3 Astra 做 GTA 遊戲，主角是自己</b></a><br><a href="https://x.com/pey_74">@pey_74</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/amantter/status/2133481720913731845"><img src="https://pbs.twimg.com/amplify_video_thumb/2133477280500662273/img/9HBwK8ww1gG-jDv6.jpg?format=jpg&amp;name=large" alt="本人發表新瀏覽器遊戲「バーチャルファイターズ」，致敬初代 VF" width="100%"></a><br><a href="https://x.com/amantter/status/2133481720913731845"><b>本人發表新瀏覽器遊戲「バーチャルファイターズ」，致敬初代 VF</b></a><br><a href="https://x.com/amantter">@amantter</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
 <tr><td width="33%" valign="top"><a href="https://x.com/Justin1219666/status/2133485718739780015"><img src="https://pbs.twimg.com/media/HZupozOaYAA7wxo.png?format=jpg&amp;name=large" alt="本人用 GPT-6.3 Astra 做疊貓遊戲" width="100%"></a><br><a href="https://x.com/Justin1219666/status/2133485718739780015"><b>本人用 GPT-6.3 Astra 做疊貓遊戲</b></a><br><a href="https://x.com/Justin1219666">@Justin1219666</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/jl19831113/status/2133487162956116097"><img src="https://pbs.twimg.com/amplify_video_thumb/2133487104529412096/img/kZ0a4BO58FjmPy2n.jpg?format=jpg&amp;name=large" alt="GPT-6.3 Astra × Skydive UE5 美式足球遊戲概念，暴風雪中最…" width="100%"></a><br><a href="https://x.com/jl19831113/status/2133487162956116097"><b>GPT-6.3 Astra × Skydive UE5 美式足球遊戲概念，暴風雪中最…</b></a><br><a href="https://x.com/jl19831113">@jl19831113</a> · 提示詞未公開<br><sub>Unreal · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/SirGlitchface/status/2133494392782811200"><img src="https://pbs.twimg.com/amplify_video_thumb/2133490105985937409/img/aYRoccI3SGAsMwgr.jpg?format=jpg&amp;name=large" alt="本人 5 天用 chatgpt astra 6.3 做賽博龐克魂類遊戲" width="100%"></a><br><a href="https://x.com/SirGlitchface/status/2133494392782811200"><b>本人 5 天用 chatgpt astra 6.3 做賽博龐克魂類遊戲</b></a><br><a href="https://x.com/SirGlitchface">@SirGlitchface</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
-<tr><td width="33%" valign="top"><a href="https://x.com/jl19831113/status/2133496216986046684"><img src="https://pbs.twimg.com/amplify_video_thumb/2133496170660184064/img/ZgoQ3azJ_WYFsW4S.jpg?format=jpg&amp;name=large" alt="GPT-6.3 Astra × Skydive UE5 網球遊戲概念，動態暴風雪與真…" width="100%"></a><br><a href="https://x.com/jl19831113/status/2133496216986046684"><b>GPT-6.3 Astra × Skydive UE5 網球遊戲概念，動態暴風雪與真…</b></a><br><a href="https://x.com/jl19831113">@jl19831113</a> · 提示詞未公開<br><sub>Unreal · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/CUZ_GGO/status/2133505783396700632"><img src="https://pbs.twimg.com/amplify_video_thumb/2133505717269409792/img/VcxhJmFDOPJv-wif.jpg?format=jpg&amp;name=large" alt="本人用 Astra6.3 製作遊戲中，美少女版空戰奇兵" width="100%"></a><br><a href="https://x.com/CUZ_GGO/status/2133505783396700632"><b>本人用 Astra6.3 製作遊戲中，美少女版空戰奇兵</b></a><br><a href="https://x.com/CUZ_GGO">@CUZ_GGO</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/jl19831113/status/2133496216986046684"><img src="https://pbs.twimg.com/amplify_video_thumb/2133496170660184064/img/ZgoQ3azJ_WYFsW4S.jpg?format=jpg&amp;name=large" alt="GPT-6.3 Astra × Skydive UE5 網球遊戲概念，動態暴風雪與真…" width="100%"></a><br><a href="https://x.com/jl19831113/status/2133496216986046684"><b>GPT-6.3 Astra × Skydive UE5 網球遊戲概念，動態暴風雪與真…</b></a><br><a href="https://x.com/jl19831113">@jl19831113</a> · 提示詞未公開<br><sub>Unreal · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/CUZ_GGO/status/2133505783396700632"><img src="https://pbs.twimg.com/amplify_video_thumb/2133505717269409792/img/VcxhJmFDOPJv-wif.jpg?format=jpg&amp;name=large" alt="本人用 Astra6.3 製作遊戲中，美少女版空戰奇兵" width="100%"></a><br><a href="https://x.com/CUZ_GGO/status/2133505783396700632"><b>本人用 Astra6.3 製作遊戲中，美少女版空戰奇兵</b></a><br><a href="https://x.com/CUZ_GGO">@CUZ_GGO</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/vib3coded/status/2133508647783145944"><b>本人用 GPT-6.3 Astra 製作廢棄日本醫院第一人稱恐怖遊戲，耗時 47 分…</b></a><br><a href="https://x.com/vib3coded">@vib3coded</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/AieAiillust/status/2133510928973083125"><b>本人用 GPT-6.3 Astra 製作的機器人動作遊戲改進加速器速度感</b></a><br><a href="https://x.com/AieAiillust">@AieAiillust</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Jarods_Journey/status/2133512171388850348"><b>本人用 GPT-6.3 Astra 一天做出可在瀏覽器遊玩的 Three.js 遊戲…</b></a><br><a href="https://x.com/Jarods_Journey">@Jarods_Journey</a> · 提示詞未公開<br><sub>Three.js · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/KKgoodApp/status/2133513247550763279"><b>本人用 GPT-6.3 Astra 製作撈金魚主題打字遊戲《金魚びより》</b></a><br><a href="https://x.com/KKgoodApp">@KKgoodApp</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/joy07joy07/status/2133514097333580201"><b>本人用 6.3 Astra 在 RPG 製作大師 MZ 製作 RPG《ENDING…</b></a><br><a href="https://x.com/joy07joy07">@joy07joy07</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/BubuStd/status/2133514102437998767"><b>本人用 6.3 astra 做的解壓玩具廠模擬器在 TapTap 上線</b></a><br><a href="https://x.com/BubuStd">@BubuStd</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/afterthewinddev/status/2133517565804662911"><b>本人在 11 小時航班上用 Astra 6.3、Tripo、Godot 製作機甲遊戲…</b></a><br><a href="https://x.com/afterthewinddev">@afterthewinddev</a> · 提示詞未公開<br><sub>Godot · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/WoodyWoodys/status/2133517575258603802"><b>本人製作遊戲 Peel Out，Astra 6.3 負責畫面、Gemma 4 負責腳…</b></a><br><a href="https://x.com/WoodyWoodys">@WoodyWoodys</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/raamayababy/status/2133528886923202822"><b>本人更新用 GPT-6.3 Astra 做的重慶賽車遊戲，加入無人機、渡輪、搶車等玩…</b></a><br><a href="https://x.com/raamayababy">@raamayababy</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/geniusvczh/status/2133532571099414611"><b>本人測試自己用 astra63 做的遊戲，展示主角丟東西的除錯過程</b></a><br><a href="https://x.com/geniusvczh">@geniusvczh</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/PlayBlackcode/status/2133532608281935927"><b>本人獨立開發、借助 GPT-6.3 Astra 的 Unity 遊戲 BLACKCO…</b></a><br><a href="https://x.com/PlayBlackcode">@PlayBlackcode</a> · 提示詞未公開<br><sub>Unity · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/iCONiQ_official/status/2133532663323783324"><b>本人用 GPT-6.3 Astra 把 iCONiQ 出道曲做成可在手機玩的音樂遊戲</b></a><br><a href="https://x.com/iCONiQ_official">@iCONiQ_official</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/PrasDevadoss/status/2133543630212329814"><b>本人團隊用 astra 6.3 製作第三款遊戲，港口橋上火車出軌的英雄互換玩法</b></a><br><a href="https://x.com/PrasDevadoss">@PrasDevadoss</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/nicky_tengku/status/2133547939922579758"><b>本人與女兒一起用 GPT 6.3 Astra 製作類符文工廠與原神的遊戲</b></a><br><a href="https://x.com/nicky_tengku">@nicky_tengku</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/AshExplained/status/2133559261095702930"><b>本人用 Astra 6.3 在 Roblox 以少量提示詞、Persistent 模…</b></a><br><a href="https://x.com/AshExplained">@AshExplained</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/yi_tensor/status/2133559514448179272"><b>本人一人指導 Astra 6.3 寫了 30 多小時代碼，做出 158,495 行的…</b></a><br><a href="https://x.com/yi_tensor">@yi_tensor</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/mixase2015/status/2133566255470915750"><b>本人用 GPT-6.3 Astra 製作可在瀏覽器玩的 Jungle Run 跑酷遊…</b></a><br><a href="https://x.com/mixase2015">@mixase2015</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/rorschachinai/status/2133566492180640206"><b>本人用 Astra 6.3 製作火車上的溫馨生存模擬遊戲</b></a><br><a href="https://x.com/rorschachinai">@rorschachinai</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/4lqoui/status/2133566556470911095"><b>本人讓 Astra 6.3 製作搭地鐵的遊戲</b></a><br><a href="https://x.com/4lqoui">@4lqoui</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/royalreplaced/status/2133577980987523238"><b>本人用 GPT 6.3 Astra Persistent 模式做了 3 小時的獨立遊…</b></a><br><a href="https://x.com/royalreplaced">@royalreplaced</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/gregdesciscio/status/2133585194493829271"><b>本人用 GPT 6.3 Astra 升級作品集遊戲 Lightbringer 的前後…</b></a><br><a href="https://x.com/gregdesciscio">@gregdesciscio</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/vijaykodam/status/2133585506646556902"><b>本人用 GPT-6.3 Astra 與 ThreeJS 不到一小時做出 3D 遊戲，…</b></a><br><a href="https://x.com/vijaykodam">@vijaykodam</a> · 提示詞未公開<br><sub>Three.js · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/sundial_dreams/status/2133592849094766998"><b>本人用 GPT6.3 在 UE5 二次開發出《雨之城》開放世界遊戲，含角色、主支線與…</b></a><br><a href="https://x.com/sundial_dreams">@sundial_dreams</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Solaawodiya/status/2133593005718401345"><b>本人用 6.3 Astra 一次成型、1 小時 36 分做出遊戲 Whiteout</b></a><br><a href="https://x.com/Solaawodiya">@Solaawodiya</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/BLCNYY/status/2133596840540942695"><b>本人受 @Dimillian 啟發，用 GPT-6.3 Astra 4.5 小時從零…</b></a><br><a href="https://x.com/BLCNYY">@BLCNYY</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/ouni_project/status/2133597104484552962"><b>本人用 Astra 6.3 持續開發遊戲《同じ星を見ていた》，加入開火車、音遊、太空…</b></a><br><a href="https://x.com/ouni_project">@ouni_project</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/tiantian48714/status/2133600447307128838"><b>本人讓 GPT-6.3 Astra 用 HTML 寫賽車遊戲，從生成圖片到部署全程在…</b></a><br><a href="https://x.com/tiantian48714">@tiantian48714</a> · 提示詞未公開<br><sub>HTML · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Pumpnasterr/status/2133608332422226308"><b>本人用 Astra 6.3 + Spawn 7 為 2D 平台遊戲做美術打磨與後期（…</b></a><br><a href="https://x.com/Pumpnasterr">@Pumpnasterr</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/_mtrx_/status/2133608335660159360"><b>本人展示 GPT 6.3 Astra 程序化生成、作為遊戲物件的特效演示</b></a><br><a href="https://x.com/_mtrx_">@_mtrx_</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/crsolver/status/2133618548761403789"><b>本人請 GPT-6.3 Astra 在 Blender 製作自己城鎮的遊戲地圖</b></a><br><a href="https://x.com/crsolver">@crsolver</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/daniele_forte92/status/2133634595127988612"><b>本人展示用 GPT-6.3 Astra 開發的休閒遊戲 HAVEN 第一座島 Sol…</b></a><br><a href="https://x.com/daniele_forte92">@daniele_forte92</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/Keyeske/status/2133641805157564825"><b>本人展示 GPT-6.3 Astra 遊戲開發進度</b></a><br><a href="https://x.com/Keyeske">@Keyeske</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/nitininit/status/2133649671642096099"><b>本人用 gpt astra 6.3 製作只能攻擊對方影子的小鳥格鬥遊戲</b></a><br><a href="https://x.com/nitininit">@nitininit</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/AdamZiz/status/2133656941067170183"><b>本人把原創角色 wump 做成紙藝風格遊戲，約一小時完成</b></a><br><a href="https://x.com/AdamZiz">@AdamZiz</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/ChippingRoundAI/status/2133659726949061006"><b>本人請 GPT 6.3 把 Blender 頭目與 Unity 淹水音樂廳結合，35…</b></a><br><a href="https://x.com/ChippingRoundAI">@ChippingRoundAI</a> · 提示詞未公開<br><sub>Blender · Unity · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/EasonLu83588662/status/2133659745466880032"><b>本人用 GPT 6.3 Astra 製作「AI BRO Simulator」</b></a><br><a href="https://x.com/EasonLu83588662">@EasonLu83588662</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/ChippingRoundAI/status/2133664524498547152"><b>本人展示 GPT 6.3 做的音樂射擊遊戲，並讓機器人試玩</b></a><br><a href="https://x.com/ChippingRoundAI">@ChippingRoundAI</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/EmrecanGulay/status/2133667990910742730"><b>本人用 GPT-6.3 Astra、Unreal Engine 5.9 製作遊戲《S…</b></a><br><a href="https://x.com/EmrecanGulay">@EmrecanGulay</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/vib3coded/status/2133669351354147004"><b>展示 GPT-6.3 Astra 以純 JavaScript + WebGL 2 做…</b></a><br><a href="https://x.com/vib3coded">@vib3coded</a> · 提示詞未公開<br><sub>WebGL · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/chrissev/status/2133674591805653287"><b>本人請 6.3 Astra 做「Tony Hawk 遇上 SSX Tricky」的單…</b></a><br><a href="https://x.com/chrissev">@chrissev</a> · 提示詞未公開<br><sub>HTML · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/itssotsot/status/2133675545569219041"><b>本人只用 Three.js 與 6.3 Astra 製作扮演蚊子吸血的遊戲</b></a><br><a href="https://x.com/itssotsot">@itssotsot</a> · 提示詞未公開<br><sub>Three.js · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/0xSero/status/2133677965561020589"><b>本人展示用 Astra-6.3 以古典畫作做的瑪利歐 64 類遊戲</b></a><br><a href="https://x.com/0xSero">@0xSero</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/furkancavlakcom/status/2133678897363591235"><b>本人給 GPT 6.3 Astra 一張圖，做出可玩的遊戲</b></a><br><a href="https://x.com/furkancavlakcom">@furkancavlakcom</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/trbunbhnze8/status/2133678904523063801"><b>本人用 Astra 6.3 為孩子製作閱讀練習手機遊戲</b></a><br><a href="https://x.com/trbunbhnze8">@trbunbhnze8</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/keithwhor/status/2133682748296778140"><b>本人展示 GPT Astra 6.3 用自家遊戲引擎為 miniforge 做的作品</b></a><br><a href="https://x.com/keithwhor">@keithwhor</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/PENGYWAN/status/2133682983718793535"><b>本人用 Astra 6.3 與 Rust 遊戲檔案製作 MW2 風格任務簡報</b></a><br><a href="https://x.com/PENGYWAN">@PENGYWAN</a> · 提示詞未公開<br><sub>Rust · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/jdpeterson/status/2133683049783333289"><b>本人用 Astra 6.3 製作 DOS 格鬥遊戲 Budokan 的精神續作 Ku…</b></a><br><a href="https://x.com/jdpeterson">@jdpeterson</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/seanmccrdy/status/2133686502324580523"><b>本人用 Astra 6.3 為遊戲製作小頭目</b></a><br><a href="https://x.com/seanmccrdy">@seanmccrdy</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Across3Horizons/status/2133686590522405070"><b>本人用 GPT Astra-6.3 改進遊戲中外星單位的血腥與肢解效果</b></a><br><a href="https://x.com/Across3Horizons">@Across3Horizons</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/N1njaCodex/status/2133688336246251807"><b>本人請 Astra 6.3 用 JavaScript + Three.js 製作迷你…</b></a><br><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 提示詞未公開<br><sub>Three.js · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Dzoni_exe/status/2133689915619569852"><b>本人用 GPT-6.3 Astra 製作以油漆噴牆開啟海底世界的遊戲</b></a><br><a href="https://x.com/Dzoni_exe">@Dzoni_exe</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/rcrdrr/status/2133690867307401247"><b>本人展示用 Astra 6.3 開發的最新遊戲專案預覽</b></a><br><a href="https://x.com/rcrdrr">@rcrdrr</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/KBezbailis/status/2133693553305956745"><b>本人花數小時用 Astra 6.3 重新設計自己的遊戲，展示前後對比</b></a><br><a href="https://x.com/KBezbailis">@KBezbailis</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/OmedVibeCodes/status/2133696966798582085"><b>本人用 Three.js、Opus 5.5 與 Astra 6.3 製作恐怖 FPS</b></a><br><a href="https://x.com/OmedVibeCodes">@OmedVibeCodes</a> · 提示詞未公開<br><sub>Three.js · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/PlayLarkhaven/status/2133697076366106731"><b>本人在 GPT-6.3 Astra 協助下改進 Godot 遊戲 Larkhaven…</b></a><br><a href="https://x.com/PlayLarkhaven">@PlayLarkhaven</a> · 提示詞未公開<br><sub>Godot · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/soidasoidakenvx/status/2133700743807004939"><b>本人用 GPT-6.3 Astra + Three.js 在 32 分鐘做出火山救援…</b></a><br><a href="https://x.com/soidasoidakenvx">@soidasoidakenvx</a> · 提示詞未公開<br><sub>Three.js · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/jl19831113/status/2133700842054357098"><b>本人展示 GPT-6.3 Astra × Skydive 製作的 UE5 格鬥遊戲概…</b></a><br><a href="https://x.com/jl19831113">@jl19831113</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/InfinityScrollX/status/2133701130144371087"><b>本人展示與 ChatGPT 合作、由 ASTRA 6.3 製作的遊戲地圖</b></a><br><a href="https://x.com/InfinityScrollX">@InfinityScrollX</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/EnvolDev/status/2133701272863903963"><b>本人用 GPT-6.3 Astra 製作單一 1.42 MB HTML 的生存恐怖遊…</b></a><br><a href="https://x.com/EnvolDev">@EnvolDev</a> · 提示詞未公開<br><sub>HTML · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/InfinityScrollX/status/2133701764192862686"><b>本人展示 ASTRA 6.3 為自家遊戲製作的室內要塞新地圖</b></a><br><a href="https://x.com/InfinityScrollX">@InfinityScrollX</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/HoristicSP/status/2133705577037799709"><b>本人用 Astra 6.3 為製作中的遊戲做 PV</b></a><br><a href="https://x.com/HoristicSP">@HoristicSP</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/fdx5555/status/2133705775164129726"><b>本人用 Astra 6.3 開發可在 PC 與手機遊玩的生存競速遊戲</b></a><br><a href="https://x.com/fdx5555">@fdx5555</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/sam240043/status/2133705986766442964"><b>本人用手機傳提示，讓 GPT 6.3 Astra 做出完整 3D 殭屍遊戲</b></a><br><a href="https://x.com/sam240043">@sam240043</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/jl19831113/status/2133708909236109477"><b>本人展示 GPT-6.3 Astra × Skydive 製作的 UE5 足球遊戲概…</b></a><br><a href="https://x.com/jl19831113">@jl19831113</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/KapoorAviral/status/2133712328554401864"><b>本人在 ChatGPT Astra 6.3 協助下製作地鐵小遊戲</b></a><br><a href="https://x.com/KapoorAviral">@KapoorAviral</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/lobanovskiy/status/2133712756188578046"><b>本人用 Astra 6.3 製作可在比特幣走勢圖上奔跑的遊戲 SaylorRun</b></a><br><a href="https://x.com/lobanovskiy">@lobanovskiy</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/pajama_studio/status/2133713043192426875"><b>本人用 GPT Astra 6.3 與 Gemini Neo 製作《Storm Fo…</b></a><br><a href="https://x.com/pajama_studio">@pajama_studio</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/jl19831113/status/2133713121709785250"><b>本人展示 GPT-6.3 Astra × Skydive 製作的 UE5 美式足球遊…</b></a><br><a href="https://x.com/jl19831113">@jl19831113</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/jackaviation69/status/2133713184926130375"><b>本人展示 GPT-6.3 Astra 約 35 分鐘做的飛機觀察模擬器</b></a><br><a href="https://x.com/jackaviation69">@jackaviation69</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/KadriJibraan/status/2133717197000417585"><b>本人用 Astra 6.3 製作沙威瑪殭屍病毒席捲多倫多的遊戲</b></a><br><a href="https://x.com/KadriJibraan">@KadriJibraan</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/zapodlitso/status/2133719550117978173"><b>本人用 GPT 6.3 Astra 在 3 小時內做了一款遊戲</b></a><br><a href="https://x.com/zapodlitso">@zapodlitso</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/adonis_singh/status/2133719919795864021"><b>本人展示用 Astra 6.3 開發中的夢想遊戲</b></a><br><a href="https://x.com/adonis_singh">@adonis_singh</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Howaboua/status/2133720376702034138"><b>本人主要用 Astra 6.3 low 製作程序化遊戲引擎與環境</b></a><br><a href="https://x.com/Howaboua">@Howaboua</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/iamnuckz/status/2133723799900262429"><b>本人用 Astra 6.3 以自製引擎製作 Quake 風格競技場 FPS 首張地圖</b></a><br><a href="https://x.com/iamnuckz">@iamnuckz</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/cfenghub/status/2133724424834802065"><b>本人用 GPT 6.3 Astra + Canvas 以單頁 HTML 在 25 分…</b></a><br><a href="https://x.com/cfenghub">@cfenghub</a> · 提示詞未公開<br><sub>HTML · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/jl19831113/status/2133727700355530964"><b>本人展示 GPT-6.3 Astra × Skydive 製作的 UE5 冰球遊戲概…</b></a><br><a href="https://x.com/jl19831113">@jl19831113</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/Johnathanchenco/status/2133732143566365125"><b>展示 Astra 6.3 製作的遊戲及其宣傳影片</b></a><br><a href="https://x.com/Johnathanchenco">@Johnathanchenco</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/p91953100/status/2133732380200349908"><b>本人展示用 Astra 6.3 製作的 Driver Larry 遊戲更新</b></a><br><a href="https://x.com/p91953100">@p91953100</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/ramonable/status/2133735012931612753"><b>本人用 Codex Astra 6.3 製作 Costco 購物遊戲</b></a><br><a href="https://x.com/ramonable">@ramonable</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/DeryaTR_/status/2133738658809229687"><b>本人用 Astra GPT-6.3 製作可玩的 GTA-V 風格瀏覽器遊戲</b></a><br><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/jl19831113/status/2133742126169198883"><b>本人展示 GPT-6.3 Astra × Skydive 製作的 UE5 單板滑雪競…</b></a><br><a href="https://x.com/jl19831113">@jl19831113</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Laytajor/status/2133746207868813407"><b>本人用 GPT-6.3 Astra 在 Remix 上製作數字益智遊戲 Sum Se…</b></a><br><a href="https://x.com/Laytajor">@Laytajor</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/marilawang/status/2133746895558455460"><b>本人用 AI 重製真正的《決勝時刻》遊戲並展示</b></a><br><a href="https://x.com/marilawang">@marilawang</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/RafaCrackYT/status/2133747003519652063"><b>本人讓 GPT 6.3 Astra 持續模式運行 8 小時，做出一款開源短遊戲</b></a><br><a href="https://x.com/RafaCrackYT">@RafaCrackYT</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/ryma_jp/status/2133750320874623179"><b>本人用 GPT-6.3 Astra 調整瀏覽器遊戲「VELNSHORE 138」的凍…</b></a><br><a href="https://x.com/ryma_jp">@ryma_jp</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/AIOnlyDeveloper/status/2133757277803069735"><b>本人請 Astra 製作像素遊戲的角色、敵人、動畫、UI 與預告片</b></a><br><a href="https://x.com/AIOnlyDeveloper">@AIOnlyDeveloper</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/RyanSael/status/2133757704909004912"><b>本人給 Astra 6.3 幾張參考圖，37 分鐘內在遊戲原型中生成可行走關卡</b></a><br><a href="https://x.com/RyanSael">@RyanSael</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/VibeCreAI/status/2133758441692815780"><b>本人用 GPT-6.3 Astra 花 18 小時 26 分製作可玩的仿 GTA 6…</b></a><br><a href="https://x.com/VibeCreAI">@VibeCreAI</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/jl19831113/status/2133761283074003152"><b>本人展示 GPT-6.3 Astra × Skydive 的 UE5 美式足球遊戲概…</b></a><br><a href="https://x.com/jl19831113">@jl19831113</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/HuaAnDev/status/2133762516073480488"><b>本人用 gpt-6.3 astra 為武俠像素遊戲設計人物動作</b></a><br><a href="https://x.com/HuaAnDev">@HuaAnDev</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/jl19831113/status/2133764737834078651"><b>本人展示 GPT-6.3 Astra × Skydive 的 UE5 射擊遊戲概念</b></a><br><a href="https://x.com/jl19831113">@jl19831113</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/ahmedtorkyy99/status/2133765139736240202"><b>本人（視障）用 ChatGPT 製作瞄準大炮的遊戲 Retro Wreck</b></a><br><a href="https://x.com/ahmedtorkyy99">@ahmedtorkyy99</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/bootsies_97/status/2133769316378296499"><b>本人一天內用 Astra 6.3 製作魔獸世界風格的 RPG 原型</b></a><br><a href="https://x.com/bootsies_97">@bootsies_97</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/jhoch1263/status/2133772685780115591"><b>本人給 GPT 6.3 Astra 5 天，在 UE 5.9 中重製 Varsapu…</b></a><br><a href="https://x.com/jhoch1263">@jhoch1263</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/ajankelo/status/2133772908656820690"><b>本人用 AmpCode 與 Astra 6.3 製作經營遊戲，展示預告</b></a><br><a href="https://x.com/ajankelo">@ajankelo</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/LinMI7362/status/2133775815594881453"><b>GPT-6.3 Astra 用 22 分鐘、$8.58 做出可玩的 3D 太空射擊遊…</b></a><br><a href="https://x.com/LinMI7362">@LinMI7362</a> · 提示詞未公開<br><sub>HTML · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/jl19831113/status/2133780078148690324"><b>本人展示 GPT-6.3 Astra × Skydive 的 UE5 摔角遊戲概念</b></a><br><a href="https://x.com/jl19831113">@jl19831113</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/dnyanpipasu/status/2133788534960259464"><b>本人用 GPT 6.3 Astra 與 Blender 製作浦那版《權力的遊戲》式片…</b></a><br><a href="https://x.com/dnyanpipasu">@dnyanpipasu</a> · 提示詞未公開<br><sub>Blender · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/alfred_lua/status/2133788709854273755"><b>本人用 Astra 6.3 製作急診室遊戲</b></a><br><a href="https://x.com/alfred_lua">@alfred_lua</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/BratDotAI/status/2133795121799868903"><b>本人請 GPT-6.3 Astra 做 3D 彈珠台遊戲，得到單一 HTML 檔</b></a><br><a href="https://x.com/BratDotAI">@BratDotAI</a> · 提示詞未公開<br><sub>HTML · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/Pink_Slip_Pete/status/2133795320190378239"><b>本人嘗試用 GPT-6.3 Astra 做遊戲開發</b></a><br><a href="https://x.com/Pink_Slip_Pete">@Pink_Slip_Pete</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Jackson77li/status/2133799028538347922"><b>本人受他人微縮賽車啟發，用 GPT-6.3 Astra 花 25 分鐘做出懷錶賽車遊…</b></a><br><a href="https://x.com/Jackson77li">@Jackson77li</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/gt_eros/status/2133803022765678695"><b>本人用 6.3 Astra 製作遊戲地圖並調整近戰</b></a><br><a href="https://x.com/gt_eros">@gt_eros</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/yZDSXgIB7vO2cLV/status/2133809895623577900"><b>本人用 GPT-6.3 製作遊戲用的輕量植物 3D 模型</b></a><br><a href="https://x.com/yZDSXgIB7vO2cLV">@yZDSXgIB7vO2cLV</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/opdgame/status/2133814015738707976"><b>本人請 Astra 6.3 重做自己的遊戲預告片</b></a><br><a href="https://x.com/opdgame">@opdgame</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/BlendiByl/status/2133817220274991531"><b>本人花 5 天用 6.3 Astra 製作 1930 年代裝飾藝術風格開放世界遊戲</b></a><br><a href="https://x.com/BlendiByl">@BlendiByl</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/nagarekawa_/status/2133818770141651168"><b>本人用 GPT-6.3-Astra 讓遊戲主角的頭髮、羽織、褲子能分別換色</b></a><br><a href="https://x.com/nagarekawa_">@nagarekawa_</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Polarislnfinite/status/2133828700856565976"><b>本人用 6.3 Astra 為自己的益智遊戲製作載入畫面</b></a><br><a href="https://x.com/Polarislnfinite">@Polarislnfinite</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/samisadev/status/2133829232107073736"><b>本週本人試用 GPT 6.3 Astra 製作模擬遊戲</b></a><br><a href="https://x.com/samisadev">@samisadev</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/minghui2021/status/2133839937447616917"><b>本人用 GPT 6.3 Astra 製作深夜便利店恐怖遊戲</b></a><br><a href="https://x.com/minghui2021">@minghui2021</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/goodboykan/status/2133840181270831565"><b>本人花費大量 token 用 6.3 Astra 製作香港開放世界遊戲</b></a><br><a href="https://x.com/goodboykan">@goodboykan</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/JaviMGomez/status/2133844632714838124"><b>本人錄下自己走路的路線，請 GPT-6.3 Astra 重建成開放世界遊戲風格</b></a><br><a href="https://x.com/JaviMGomez">@JaviMGomez</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/nicosgameart/status/2133844825560830115"><b>本人用 Astra 6.3 與 Tripo 製作聖誕遊戲</b></a><br><a href="https://x.com/nicosgameart">@nicosgameart</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/marcelfahle/status/2133852388226433193"><b>本人用 GPT-6.3 Astra、Godot 重建童年遊戲世界</b></a><br><a href="https://x.com/marcelfahle">@marcelfahle</a> · 提示詞未公開<br><sub>Godot · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Tomoto1234567/status/2133852669013885302"><b>本人綜合使用 Opus 5.5、Gemini 4 Neon 與 GPT-6.3 As…</b></a><br><a href="https://x.com/Tomoto1234567">@Tomoto1234567</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/bigdickjujack/status/2133855612798673165"><b>本人用 6.3 Astra 花 2 分鐘做 Flappy Bird 仿製遊戲</b></a><br><a href="https://x.com/bigdickjujack">@bigdickjujack</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/ryo_vibecoding/status/2133856192862826975"><b>本人用 6.3 Astra 在自製體素編輯器中製作戰棋風格遊戲</b></a><br><a href="https://x.com/ryo_vibecoding">@ryo_vibecoding</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Zesee/status/2133859510963847348"><b>本人用 GPT-6.3 Astra 製作深海探險遊戲《深淵回響》</b></a><br><a href="https://x.com/Zesee">@Zesee</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/zone__online/status/2133860150956236805"><b>本人讓 GPT Astra 6.3 讀完像素遊戲指南後做像素遊戲 DEMO</b></a><br><a href="https://x.com/zone__online">@zone__online</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
 </table>
 <a id="cat-av"></a>
-## 影片、地圖與聲音（4858）
+## 影片、地圖與聲音（5203）
 
 <table>
 <tr><td width="33%" valign="top"><a href="https://x.com/TheMoustafa_/status/2131471102853722370"><img src="https://pbs.twimg.com/amplify_video_thumb/2131468514510901248/img/SsBqMYfjz5F1Xj1O?format=jpg&amp;name=large" alt="给 Astra Messi vs Egypt 进球视频，30 分钟后输出带箭头/配音…" width="100%"></a><br><a href="https://x.com/TheMoustafa_/status/2131471102853722370"><b>给 Astra Messi vs Egypt 进球视频，30 分钟后输出带箭头/配音…</b></a><br><a href="https://x.com/TheMoustafa_">@TheMoustafa_</a> · 提示詞未收錄（帖文標為公開）<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub><br><sub>本快照標為公開，但附件沒有可逐字核對的提示詞原文，prompt 留空。</sub></td><td width="33%" valign="top"><a href="https://x.com/davis7/status/2131482130106773628"><img src="https://pbs.twimg.com/amplify_video_thumb/2131474850430803968/img/xU4ScYseW2Dnz86M?format=jpg&amp;name=large" alt="Ben Davis thread 1/7：GPT-6.3 Astra 多项目实测（概…" width="100%"></a><br><a href="https://x.com/davis7/status/2131482130106773628"><b>Ben Davis thread 1/7：GPT-6.3 Astra 多项目实测（概…</b></a><br><a href="https://x.com/davis7">@davis7</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/nayuengin/status/2131508644986679510"><img src="https://pbs.twimg.com/amplify_video_thumb/2131508607036583936/img/P6KkDKbqbYxd6NGa?format=jpg&amp;name=large" alt="生成二次元角色→正確順序手繪 timelapse" width="100%"></a><br><a href="https://x.com/nayuengin/status/2131508644986679510"><b>生成二次元角色→正確順序手繪 timelapse</b></a><br><a href="https://x.com/nayuengin">@nayuengin</a> · 提示詞未收錄（帖文標為公開）<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub><br><sub>本快照標為公開，但附件沒有可逐字核對的提示詞原文，prompt 留空。</sub></td></tr>
@@ -2423,7 +2492,122 @@ OpenAI 已在 2026-12-12 03:11:38（香港時間，Asia/Hong_Kong，UTC+8）宣�
 <tr><td width="33%" valign="top"><a href="https://x.com/norah_ai406/status/2133504152756158880"><img src="https://pbs.twimg.com/amplify_video_thumb/2133503905967505408/img/tubGdUMQ_ysEEr4D.jpg?format=jpg&amp;name=large" alt="本人請 Astra 6.3 用 C++ 做 MV，4 分 29 秒，渲染驗證約 8…" width="100%"></a><br><a href="https://x.com/norah_ai406/status/2133504152756158880"><b>本人請 Astra 6.3 用 C++ 做 MV，4 分 29 秒，渲染驗證約 8…</b></a><br><a href="https://x.com/norah_ai406">@norah_ai406</a> · 提示詞未公開<br><sub>C++ · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Kiithverse/status/2133504253885128772"><img src="https://pbs.twimg.com/amplify_video_thumb/2133504005603287040/img/7fV4emx2b43wTAVt.jpg?format=jpg&amp;name=large" alt="本人花翼戰鬥天使 x 星之彩，Kling 4.5 Astra 6.3" width="100%"></a><br><a href="https://x.com/Kiithverse/status/2133504253885128772"><b>本人花翼戰鬥天使 x 星之彩，Kling 4.5 Astra 6.3</b></a><br><a href="https://x.com/Kiithverse">@Kiithverse</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/kinoyexx/status/2133504288815247635"><img src="https://pbs.twimg.com/amplify_video_thumb/2133504239880335360/img/tbc8TAaXdGLNAvTJ.jpg?format=jpg&amp;name=large" alt="本人試生成，結果不錯" width="100%"></a><br><a href="https://x.com/kinoyexx/status/2133504288815247635"><b>本人試生成，結果不錯</b></a><br><a href="https://x.com/kinoyexx">@kinoyexx</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
 <tr><td width="33%" valign="top"><a href="https://x.com/ru_bu_bu/status/2133504539299078378"><img src="https://pbs.twimg.com/media/HZu7EUzawAA6PeE.jpg?format=jpg&amp;name=large" alt="本人讓話題中的 Astra6.3 做霍爾的移動城堡" width="100%"></a><br><a href="https://x.com/ru_bu_bu/status/2133504539299078378"><b>本人讓話題中的 Astra6.3 做霍爾的移動城堡</b></a><br><a href="https://x.com/ru_bu_bu">@ru_bu_bu</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/hone_sns/status/2133505072839733521"><img src="https://pbs.twimg.com/amplify_video_thumb/2133504494998876160/img/ackeL5sYz7dCdpHQ.jpg?format=jpg&amp;name=large" alt="本人 Tripo × GPT-6.3 Astra（高）× After Effects…" width="100%"></a><br><a href="https://x.com/hone_sns/status/2133505072839733521"><b>本人 Tripo × GPT-6.3 Astra（高）× After Effects…</b></a><br><a href="https://x.com/hone_sns">@hone_sns</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/megabull1000/status/2133505139306897408"><img src="https://pbs.twimg.com/media/HZu7eBVWYAAnTOm.jpg?format=jpg&amp;name=large" alt="本人完成 gpt-6.3 astra + robotics 原型" width="100%"></a><br><a href="https://x.com/megabull1000/status/2133505139306897408"><b>本人完成 gpt-6.3 astra + robotics 原型</b></a><br><a href="https://x.com/megabull1000">@megabull1000</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
 <tr><td width="33%" valign="top"><a href="https://x.com/sanrinkla/status/2133505191915974811"><b>本人原創 MV，GPT-6.3 Astra 做映像</b></a><br><a href="https://x.com/sanrinkla">@sanrinkla</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/AynahhX/status/2133505736990716285"><img src="https://pbs.twimg.com/amplify_video_thumb/2133505494228561920/img/YF_8Uer-wN4j6ZSh.jpg?format=jpg&amp;name=large" alt="本人看到他人用 GPT-6.3 Astra 把動漫角色做成 3D 模型，自己也試了" width="100%"></a><br><a href="https://x.com/AynahhX/status/2133505736990716285"><b>本人看到他人用 GPT-6.3 Astra 把動漫角色做成 3D 模型，自己也試了</b></a><br><a href="https://x.com/AynahhX">@AynahhX</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/UnrealRafael/status/2133505780557267044"><img src="https://pbs.twimg.com/media/HZu8Hh1XoAA0-mY.jpg?format=jpg&amp;name=large" alt="本人從模糊照片得到 BTG 自由能發電機，GPT 6.3 ASTRA max" width="100%"></a><br><a href="https://x.com/UnrealRafael/status/2133505780557267044"><b>本人從模糊照片得到 BTG 自由能發電機，GPT 6.3 ASTRA max</b></a><br><a href="https://x.com/UnrealRafael">@UnrealRafael</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
-<tr><td width="33%" valign="top"><a href="https://x.com/nekonabeCG/status/2133505871535890856"><img src="https://pbs.twimg.com/amplify_video_thumb/2133505840862908416/img/ZnbKbZDhbaa4QQMr.jpg?format=jpg&amp;name=large" alt="本人用 GPT6.3 Astra Pro 做影片" width="100%"></a><br><a href="https://x.com/nekonabeCG/status/2133505871535890856"><b>本人用 GPT6.3 Astra Pro 做影片</b></a><br><a href="https://x.com/nekonabeCG">@nekonabeCG</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/nekonabeCG/status/2133505871535890856"><img src="https://pbs.twimg.com/amplify_video_thumb/2133505840862908416/img/ZnbKbZDhbaa4QQMr.jpg?format=jpg&amp;name=large" alt="本人用 GPT6.3 Astra Pro 做影片" width="100%"></a><br><a href="https://x.com/nekonabeCG/status/2133505871535890856"><b>本人用 GPT6.3 Astra Pro 做影片</b></a><br><a href="https://x.com/nekonabeCG">@nekonabeCG</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/SeoNo1coth/status/2133508262666633447"><b>本人用 Claude Fable 5.2、GPT 6.3 Astra 與 Kling…</b></a><br><a href="https://x.com/SeoNo1coth">@SeoNo1coth</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/ImaStudio_ai/status/2133508619559903697"><b>本人（ImaStudio）以 GPT-6.3 Astra、Seedance 2.5、…</b></a><br><a href="https://x.com/ImaStudio_ai">@ImaStudio_ai</a> · 提示詞未公開<br><sub>Suno · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/crazyflameee/status/2133509644148691345"><b>本人讓 Codex（Astra 6.3）為自家軟體製作宣傳影片，只需告知點擊位置</b></a><br><a href="https://x.com/crazyflameee">@crazyflameee</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/evanpunk2077/status/2133510014899986846"><b>本人讓 GPT-6.3 Astra 在瀏覽器做免費 3D 捏臉換裝工坊，可調比例、表…</b></a><br><a href="https://x.com/evanpunk2077">@evanpunk2077</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/O56tykcUHj81622/status/2133510018053865975"><b>本人把比賽影片與文章交給 GPT 6.3 Astra，生成帶箭頭與旁白的日本防守分析…</b></a><br><a href="https://x.com/O56tykcUHj81622">@O56tykcUHj81622</a> · 提示詞未收錄（帖文標為公開）<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub><br><sub>本快照標為公開，但附件沒有可逐字核對的提示詞原文，prompt 留空。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/YuChenDusty/status/2133510222341918985"><b>本人用 GPT6.3 Astra 復原《紅樓夢》黛玉的瀟湘館三維場景</b></a><br><a href="https://x.com/YuChenDusty">@YuChenDusty</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/jl19831113/status/2133510304302817509"><b>本人用 GPT-6.3 Astra × Skydive 製作 UE5 雷雨霓虹城市賽…</b></a><br><a href="https://x.com/jl19831113">@jl19831113</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/dilemma017/status/2133513679304015946"><b>本人讓 GPT 6.3 Astra 用沙子搭建建築物的動畫</b></a><br><a href="https://x.com/dilemma017">@dilemma017</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/brorhjalmar/status/2133513729689915868"><b>本人試用 6.3 Astra 做 3D 模型，經 13 輪迭代的結果</b></a><br><a href="https://x.com/brorhjalmar">@brorhjalmar</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/itzyhime/status/2133513748900147528"><b>本人用 Astra 6.3 製作 2D VTuber 模型的階段成果</b></a><br><a href="https://x.com/itzyhime">@itzyhime</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/kelvongx/status/2133514176735928532"><b>本人用提示詞讓 Astra 6.3 以 Claude 5.5 發佈影片風格製作新加坡…</b></a><br><a href="https://x.com/kelvongx">@kelvongx</a> · 提示詞未收錄（帖文標為公開）<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub><br><sub>本快照標為公開，但附件沒有可逐字核對的提示詞原文，prompt 留空。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/xiongzixin1218/status/2133517507369836585"><b>本人換一種配音重新製作上次用 gpt6.3 做的作品</b></a><br><a href="https://x.com/xiongzixin1218">@xiongzixin1218</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/DevStreamer_KIT/status/2133517568430502209"><b>本人用 GPT 6.3 Astra 以 Tripo 為基礎修整角色模型</b></a><br><a href="https://x.com/DevStreamer_KIT">@DevStreamer_KIT</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Nabil_Alouani_/status/2133517645072756980"><b>本人用 Astra 6.3 Persistent 模式把 2D 草圖轉成 3D 模型</b></a><br><a href="https://x.com/Nabil_Alouani_">@Nabil_Alouani_</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/kotastdio/status/2133517861432017292"><b>本人用 6.3 Astra 在 UE5 細做農村場景（麥田、脫穀場、風車）</b></a><br><a href="https://x.com/kotastdio">@kotastdio</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/aGim_asf/status/2133518592830566547"><b>用 GPT 6.3 ASTRA 在 Unreal Engine 建 1:1 地球尺度…</b></a><br><a href="https://x.com/aGim_asf">@aGim_asf</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Beau_0x/status/2133521193164570642"><b>本人做了瑞典語學習應用，利用 Astra 6.3 音頻處理做每日陪練與回饋</b></a><br><a href="https://x.com/Beau_0x">@Beau_0x</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/rayzhudev/status/2133521726168551429"><b>本人用 6.3 Astra 仿製雪梨旅遊廣告，經 7 次迭代</b></a><br><a href="https://x.com/rayzhudev">@rayzhudev</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/arcwrightengine/status/2133521777783443885"><b>本人團隊在自研引擎 Arcwright 中用 GPT-6.3 Astra 製作手套手…</b></a><br><a href="https://x.com/arcwrightengine">@arcwrightengine</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/lantianlaoli/status/2133521788516942035"><b>本人分享 Astra 6.3 三維建模與動畫的上手體驗影片</b></a><br><a href="https://x.com/lantianlaoli">@lantianlaoli</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/kaikaiohwhy/status/2133521837460263143"><b>本人用 Astra 6.3 改進 Vibe Human 平台的物理、服裝試衣間與迷你…</b></a><br><a href="https://x.com/kaikaiohwhy">@kaikaiohwhy</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/kawaii_chikyugi/status/2133521871241114053"><b>本人請 GPT6.3 Astra 製作的 3D 模型階段截圖</b></a><br><a href="https://x.com/kawaii_chikyugi">@kawaii_chikyugi</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/_solo_engineer/status/2133521876928623002"><b>本人讓 Astra 6.3 製作無盡河流探索場景</b></a><br><a href="https://x.com/_solo_engineer">@_solo_engineer</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/aether_uiux/status/2133523446709498352"><b>展示 GPT 6.3 Astra 生成的影片作品，提示詞在評論區</b></a><br><a href="https://x.com/aether_uiux">@aether_uiux</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/shields_pikes/status/2133524632259170508"><b>本人先用 NanoBanana 畫 80 年代少女漫畫，再用 GPT-6.3 Ast…</b></a><br><a href="https://x.com/shields_pikes">@shields_pikes</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/___ARTH___/status/2133524731244814530"><b>本人用 GPT-6.3 Astra 20 分鐘做出雨中東京鐵塔 FPV 360° 翻…</b></a><br><a href="https://x.com/___ARTH___">@___ARTH___</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/JackyLHH/status/2133525646165102689"><b>本人用 GPT-6.3 Astra 在業餘時間做出的作品截圖</b></a><br><a href="https://x.com/JackyLHH">@JackyLHH</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/TolyPash/status/2133528640562278821"><b>本人用 GPT Astra 6.3 在瀏覽器做可探索的 Paphos 三維城市模型，…</b></a><br><a href="https://x.com/TolyPash">@TolyPash</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/QFEX/status/2133528749928816895"><b>QFEX 展示實習生用 6.3 Astra 做的影片</b></a><br><a href="https://x.com/QFEX">@QFEX</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/ASCreativeCo/status/2133529034529382882"><b>本人團隊用 GPT 6.3 Astra 7 分鐘做出 2026 年作品集短片</b></a><br><a href="https://x.com/ASCreativeCo">@ASCreativeCo</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/People_Are_Geek/status/2133529103529656811"><b>本人用 ChatGPT Astra 6.3 與 Fable 5.2 提升鋼琴應用 P…</b></a><br><a href="https://x.com/People_Are_Geek">@People_Are_Geek</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/MCharles55230/status/2133529427657334957"><b>本人用 6.3 Astra 製作星艦捕獲點場景，比較第一輪與第二輪優化</b></a><br><a href="https://x.com/MCharles55230">@MCharles55230</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/WholeYe22302/status/2133532680654409855"><b>本人用 GPT-6.3 Astra + Kling 4.5 一條提示詞製作馬斯克對奧…</b></a><br><a href="https://x.com/WholeYe22302">@WholeYe22302</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/argonautadev/status/2133532696110583958"><b>本人用 Artiforge 與 Astra 6.3 為 aPlaza 做發表影片、圖…</b></a><br><a href="https://x.com/argonautadev">@argonautadev</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/kezhang4027050/status/2133536512780468481"><b>本人用 Dot 裡的 6.3 Astra Ultra 優化技能並加上武裝色霸氣效果</b></a><br><a href="https://x.com/kezhang4027050">@kezhang4027050</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/AllenZhanai/status/2133536656057839711"><b>本人用 Astra 6.3 一句話做出復仇者聯盟宣傳片</b></a><br><a href="https://x.com/AllenZhanai">@AllenZhanai</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/kawaii_chikyugi/status/2133536831014916216"><b>本人用 GPT6.3 Astra 為 Suno 生成的歌曲製作 MV</b></a><br><a href="https://x.com/kawaii_chikyugi">@kawaii_chikyugi</a> · 提示詞未公開<br><sub>Suno · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Suzacque/status/2133536929081876487"><b>本人用 GPT-6.3 Astra 製作 10 分 49 秒 3D 動畫，首版約 1…</b></a><br><a href="https://x.com/Suzacque">@Suzacque</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/HeyAbhishek/status/2133536970647474415"><b>展示 GPT-6.3 Astra 搭配 Kling 4.5 Preview 5 分鐘…</b></a><br><a href="https://x.com/HeyAbhishek">@HeyAbhishek</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/gpt145n/status/2133540300975173639"><b>本人用 6.3 Astra 製作〈瞳に映るあなた〉作品</b></a><br><a href="https://x.com/gpt145n">@gpt145n</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/byrdo_metalhead/status/2133540367827919319"><b>本人用 Astra 6.3 以鍵盤聲、震動、通知聲與開機聲重現 Billie Eil…</b></a><br><a href="https://x.com/byrdo_metalhead">@byrdo_metalhead</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/jl19831113/status/2133543510598926826"><b>本人用 GPT-6.3 Astra × Skydive 製作 UE5 棒球滑壘玩法概…</b></a><br><a href="https://x.com/jl19831113">@jl19831113</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/ai_shacho_ceo/status/2133543658523935063"><b>本人用 GPT-6.3 Astra 驅動 Tripo 製作會動的 3D 秘書角色</b></a><br><a href="https://x.com/ai_shacho_ceo">@ai_shacho_ceo</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/R3FTJ524bP70389/status/2133543721371386125"><b>本人用 Kling AI 生成影片、Astra 6.3 剪輯成 PV 風格</b></a><br><a href="https://x.com/R3FTJ524bP70389">@R3FTJ524bP70389</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/neilzsg/status/2133544330128425110"><b>本人用 Astra 6.3（非 Ultra）嘗試做視覺特效</b></a><br><a href="https://x.com/neilzsg">@neilzsg</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/CodeYuSheng/status/2133551537183936579"><b>本人用 GPT-6.3 Astra 一鍵生成動態五線譜音樂視覺化</b></a><br><a href="https://x.com/CodeYuSheng">@CodeYuSheng</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/kiri8128/status/2133555386594820161"><b>本人讓 Astra 6.3 製作勇者鬥惡龍 3 攻略流程圖</b></a><br><a href="https://x.com/kiri8128">@kiri8128</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/siennasianchen/status/2133555408770122140"><b>本人開發中的排行榜介面，認為 Astra 6.3 更容易掌握設計細節</b></a><br><a href="https://x.com/siennasianchen">@siennasianchen</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/itsmarinasid/status/2133555457306280402"><b>本人用 GPT-6.3 Astra 重現解說原理類動畫格式，零影片生成費用</b></a><br><a href="https://x.com/itsmarinasid">@itsmarinasid</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/SoeHaghighi/status/2133555473018212487"><b>本人用 GPT-6.3 Astra 7 小時建成火影忍者村場景</b></a><br><a href="https://x.com/SoeHaghighi">@SoeHaghighi</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/tuzi_ai/status/2133555628521972019"><b>本人用 gpt-6.3-astra 與 gemini-nano-banana-3 共…</b></a><br><a href="https://x.com/tuzi_ai">@tuzi_ai</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/ssy_lee33755/status/2133558900461011371"><b>本人以 chatGPT Astra 6.3 負責剪輯與美術的短片《人鼠大戰》</b></a><br><a href="https://x.com/ssy_lee33755">@ssy_lee33755</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/HazratCrypto/status/2133559009659830287"><b>本人用 astra 6.3 製作的作品，兩天內進步很大</b></a><br><a href="https://x.com/HazratCrypto">@HazratCrypto</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/jl19831113/status/2133559110633472452"><b>本人用 GPT-6.3 Astra × Skydive 製作 UE5 收集類奇幻生物…</b></a><br><a href="https://x.com/jl19831113">@jl19831113</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/CassielHu/status/2133559376355160159"><b>本人用 ChatGPT 6.3 Astra 建 ME 底盤模型並匯入 Open Ji…</b></a><br><a href="https://x.com/CassielHu">@CassielHu</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/ayaboch/status/2133559486103380014"><b>本人用 astra 6.3 做即時唇讀並顯示字幕的應用，附應用與 GitHub</b></a><br><a href="https://x.com/ayaboch">@ayaboch</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/PranayGrov89355/status/2133559490209579444"><b>本人用 Muse Video 2 與 GPT 6.3 Astra 製作 30 秒 F…</b></a><br><a href="https://x.com/PranayGrov89355">@PranayGrov89355</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/mat_een/status/2133562865336344979"><b>本人給 GPT-6.3 Astra 一條提示詞，約 16 分鐘自行考據、建模並渲染亞…</b></a><br><a href="https://x.com/mat_een">@mat_een</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/xiabibiya/status/2133562912015102428"><b>本人嘗試用 gpt6.3 打造以任意音頻驅動角色對話的引擎，附效果影片</b></a><br><a href="https://x.com/xiabibiya">@xiabibiya</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/Punichan_desu11/status/2133563249111257469"><b>本人用 ChatGPT 6.3 Astra 製作原創角色動畫短片</b></a><br><a href="https://x.com/Punichan_desu11">@Punichan_desu11</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/nicdunz/status/2133566307639435524"><b>本人讓 dot 整夜跑 6.3 astra persistence 5 小時，零 C…</b></a><br><a href="https://x.com/nicdunz">@nicdunz</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/lubos_volkov/status/2133566321736778094"><b>本人用 ChatGPT Astra 6.3 與 Nano Banana 3 把自己的…</b></a><br><a href="https://x.com/lubos_volkov">@lubos_volkov</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/revolvtech/status/2133566442201358600"><b>本人告訴 GPT-6.3 Astra 想親手修改線框，它做了瀏覽器線框編輯工具</b></a><br><a href="https://x.com/revolvtech">@revolvtech</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/kenzhao123/status/2133566657872396500"><b>本人用 GPT6.3 Astra 製作的 MV</b></a><br><a href="https://x.com/kenzhao123">@kenzhao123</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/ShubhamSharma_8/status/2133570415457169667"><b>本人用 ChatGPT Astra 6.3 製作印度旅遊廣告</b></a><br><a href="https://x.com/ShubhamSharma_8">@ShubhamSharma_8</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/briechong/status/2133570415721361676"><b>本人用 ChatGPT 6.3 astra 做小點每消耗 1% token 就跳傘一…</b></a><br><a href="https://x.com/briechong">@briechong</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Mack20220222/status/2133570618109096045"><b>本人用剩餘 GPT6.3 額度與 Kling 4.5 從一張圖片生成影片</b></a><br><a href="https://x.com/Mack20220222">@Mack20220222</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/apocalypseRSA/status/2133574086110634213"><b>本人讓 Astra 6.3 生成的趣味作品截圖</b></a><br><a href="https://x.com/apocalypseRSA">@apocalypseRSA</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/bpierreux/status/2133574147490140407"><b>本人讓 GPT-6.3 Astra 在 AutoCAD Plant 3D 建 Sta…</b></a><br><a href="https://x.com/bpierreux">@bpierreux</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/apage43/status/2133577980395831650"><b>本人用 6.3 Astra 製作影片與音樂，搭配 OpenPiano 與 Human…</b></a><br><a href="https://x.com/apage43">@apage43</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Kangwook_Lee/status/2133578211258941592"><b>本人請 Astra 6.3 把 xkcd 漫畫改編成韓國網路文化版本</b></a><br><a href="https://x.com/Kangwook_Lee">@Kangwook_Lee</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/lolwhu/status/2133581852850245821"><b>本人借用推友的 Muse 提示詞，改用 chatgpt 6.3 astra 製作</b></a><br><a href="https://x.com/lolwhu">@lolwhu</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Jack2_beansnack/status/2133581995318132917"><b>本人用 GPT-6.3 Astra 製作全球股票投資漫畫三部曲第一部</b></a><br><a href="https://x.com/Jack2_beansnack">@Jack2_beansnack</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/keicodex/status/2133583605716939208"><b>展示 GPT-6.3 Astra 生成的影片，提示詞在連結中</b></a><br><a href="https://x.com/keicodex">@keicodex</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/AsinineOrganism/status/2133585091775656029"><b>本人讓 GPT-6.3 Astra 做一個 Twitter 頁面，並由 Astra…</b></a><br><a href="https://x.com/AsinineOrganism">@AsinineOrganism</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/RagerrrYT/status/2133585438359056590"><b>本人用 Astra GPT-6.3 生成特朗普 24 個月不刮鬍子的樣貌</b></a><br><a href="https://x.com/RagerrrYT">@RagerrrYT</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Tamershahin/status/2133585488493650385"><b>本人讓 GPT Astra 6.3 做一個幫孩子準備電影的網頁應用，歷時 10 天</b></a><br><a href="https://x.com/Tamershahin">@Tamershahin</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/Deevid_AI/status/2133585513034502551"><b>本人（DeeVid）以 GPT-6.3 導演、Kling 4.5 動畫製作 45 秒…</b></a><br><a href="https://x.com/Deevid_AI">@Deevid_AI</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/thinkwithnikhil/status/2133588926283850212"><b>本人用 6.3 Astra 等工具把電視變成 Jarvis 式助手</b></a><br><a href="https://x.com/thinkwithnikhil">@thinkwithnikhil</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Keyfobe/status/2133588954691645911"><b>本人請 astra 6.3 設計牆壁由人體器官構成的 3D 房間，音效來自 elev…</b></a><br><a href="https://x.com/Keyfobe">@Keyfobe</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/aaryantwt/status/2133589005019308113"><b>本人用 Muse Video 2 與 Astra 6.3 5 分鐘內、不到 2 美元…</b></a><br><a href="https://x.com/aaryantwt">@aaryantwt</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Vercantez/status/2133592369295450201"><b>本人用 Astra 6.3 做虛擬看房應用，可從 Zillow、Airbnb 等連結…</b></a><br><a href="https://x.com/Vercantez">@Vercantez</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/raimohan96/status/2133592822431482031"><b>本人給 GPT 6.3 Astra 5 個 YouTube 連結，剪輯印度軍事學院影…</b></a><br><a href="https://x.com/raimohan96">@raimohan96</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/byrdo_metalhead/status/2133593061754028361"><b>本人用 Astra 6.3 以警笛、關車門與低底盤液壓三種聲音重現 GTA 聖安地列…</b></a><br><a href="https://x.com/byrdo_metalhead">@byrdo_metalhead</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/sigmahamster2/status/2133593063625044364"><b>本人用 ChatGPT 6.3 Astra + Kling 4.5 把劍橋資本爭論做…</b></a><br><a href="https://x.com/sigmahamster2">@sigmahamster2</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/chintansenpai/status/2133593158072332498"><b>本人用 ChatGPT Astra 6.3 19 分鐘、單一提示詞、無素材做出作品</b></a><br><a href="https://x.com/chintansenpai">@chintansenpai</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/BalderI26875/status/2133593326678843663"><b>本人用 gpt 6.3 astra 把 PDF 平面圖變成可在手機漫遊的 3D 公寓</b></a><br><a href="https://x.com/BalderI26875">@BalderI26875</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/SKWEEEFX/status/2133596591965831239"><b>本人用 Kling 4.5、GPT Astra 6.3、Suno V6.1、Muse…</b></a><br><a href="https://x.com/SKWEEEFX">@SKWEEEFX</a> · 提示詞未公開<br><sub>Suno · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Awakefrom0/status/2133596667182268585"><b>本人用 Astra 6.3 製作帶日夜光影的勞力士作品</b></a><br><a href="https://x.com/Awakefrom0">@Awakefrom0</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/apprentice17/status/2133596821113184574"><b>本人用 GPT-6.3 Astra 製作家鄉西安的短片</b></a><br><a href="https://x.com/apprentice17">@apprentice17</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/aarti_bagul/status/2133596927119986726"><b>展示由 6.3 astra 製作的完整人體三維作品</b></a><br><a href="https://x.com/aarti_bagul">@aarti_bagul</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/n_asuy/status/2133600027553767871"><b>本人實驗 Astra 6.3 Persistent 搭配 Odin，89 分鐘用 O…</b></a><br><a href="https://x.com/n_asuy">@n_asuy</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/haritr2012/status/2133600027801194870"><b>本人用 GPT-6.3 Astra 製作 4 分鐘 4K 天文物理短片導演剪輯版</b></a><br><a href="https://x.com/haritr2012">@haritr2012</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/limio67637193/status/2133600140489543941"><b>本人用 GTP-6.3 Astra 生成的影片效果不佳，自嘲詢問別人怎麼做</b></a><br><a href="https://x.com/limio67637193">@limio67637193</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/horsemandev/status/2133600275147747346"><b>本人感謝 astra 6.3 並展示生成的影片</b></a><br><a href="https://x.com/horsemandev">@horsemandev</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/saturadev/status/2133600391891984384"><b>本人在 Satura 開發中用 Astra 6.3 做通用手指動畫求解器</b></a><br><a href="https://x.com/saturadev">@saturadev</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/mintzdev/status/2133600468681060863"><b>本人做了 17 個 Grok Bot 的視覺化，由 Astra 6.3 在交付前評分</b></a><br><a href="https://x.com/mintzdev">@mintzdev</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/hiabhee/status/2133600760999125359"><b>展示由 ChatGPT 6.3-Astra 製作的影片</b></a><br><a href="https://x.com/hiabhee">@hiabhee</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/ByakkoVC/status/2133600879119114465"><b>本人用 Kling 4.5 Preview + GPT-6.3 Astra 製作埼玉…</b></a><br><a href="https://x.com/ByakkoVC">@ByakkoVC</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/qhuangb/status/2133604209899528498"><b>本人花 3 天用 GPT-6.3 Astra 依電子顯微鏡資料重建可穿梭的 HeLa…</b></a><br><a href="https://x.com/qhuangb">@qhuangb</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Dimillian/status/2133604243168797093"><b>本人用 GPT-6.3 Astra 製作可線上體驗的新場景</b></a><br><a href="https://x.com/Dimillian">@Dimillian</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/LambaAndre37580/status/2133604244246962303"><b>本人用 Astra 6.3 做影片，認為其影片製作能力偏弱，這是最好的一次</b></a><br><a href="https://x.com/LambaAndre37580">@LambaAndre37580</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/thijsbrits/status/2133604299985100914"><b>本人繼續用 Astra 6.3 開發，新增滑雪者及摔倒時雪板脫落效果</b></a><br><a href="https://x.com/thijsbrits">@thijsbrits</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/eatphantom/status/2133604566868635899"><b>本人用 Astra 6.3 與 Keyframe 製作小動畫</b></a><br><a href="https://x.com/eatphantom">@eatphantom</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/AparnaSoneja/status/2133607954272452918"><b>本人用 GPT-6.3 製作南印度旅遊廣告</b></a><br><a href="https://x.com/AparnaSoneja">@AparnaSoneja</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/hhhuuunnn333yyy/status/2133608123445420471"><b>本人用 Kling 4.5、LivepeerAgent 與 Astra 6.3 製作…</b></a><br><a href="https://x.com/hhhuuunnn333yyy">@hhhuuunnn333yyy</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/ustechbird/status/2133608162519605663"><b>本人讓 GPT 6.3 astra 做模型大戰，它把自己判為贏家</b></a><br><a href="https://x.com/ustechbird">@ustechbird</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/moraine3d/status/2133608166416060527"><b>本人用 GPT-6.3 Astra + Moraine 建模懷錶每一個零件，含 47…</b></a><br><a href="https://x.com/moraine3d">@moraine3d</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/zhngzh211032/status/2133608221894185158"><b>本人讓 6.3 Astra 在 15 分鐘內自主把《琵琶行》做成影片</b></a><br><a href="https://x.com/zhngzh211032">@zhngzh211032</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/shadididi/status/2133608383085199632"><b>本人在 Unreal Engine 5.7 用 Astra 6.3 製作 66 秒動…</b></a><br><a href="https://x.com/shadididi">@shadididi</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/Lumitri_x/status/2133611013530435664"><b>展示 GPT-6.3 Astra 把單一合併網格拆成 8 個部件並做成可互動的動漫角…</b></a><br><a href="https://x.com/Lumitri_x">@Lumitri_x</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/takeninety/status/2133611032895533442"><b>本人請 GPT-6.3 Astra 仿製其官方預告片，並展示仿製結果</b></a><br><a href="https://x.com/takeninety">@takeninety</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/injaneity/status/2133611102592479401"><b>本人用 cinetic skill 與 6.3 Astra 為自己的 zstack…</b></a><br><a href="https://x.com/injaneity">@injaneity</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/itskilin/status/2133611545343283314"><b>本人請 GPT-6.3 Astra 參考 Claude Opus 5.5 發布影片，…</b></a><br><a href="https://x.com/itskilin">@itskilin</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/ethanplusai/status/2133612905983819937"><b>展示 GPT 6.3 Astra 單次提示產出的「掌控天氣」作品</b></a><br><a href="https://x.com/ethanplusai">@ethanplusai</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/DevSharmaBuilds/status/2133614832117334278"><b>本人用 GPT-ASTRA 6.3 為自己的代理商製作作品</b></a><br><a href="https://x.com/DevSharmaBuilds">@DevSharmaBuilds</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/thien_ttran/status/2133615403679293708"><b>本人用 GPT-6 Astra 6.3 把照片做成 VRM 相容 3D 角色（此前…</b></a><br><a href="https://x.com/thien_ttran">@thien_ttran</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/werchotamalcolm/status/2133615754440212714"><b>本人用 GPT-6.3 Astra 以一個提示做出掃描商品並顯示糖分方糖數的應用，並…</b></a><br><a href="https://x.com/werchotamalcolm">@werchotamalcolm</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/unbothered9000/status/2133618810154606828"><b>本人用 GPT 6.3 Astra + Higgsfield Kling 4.5 製…</b></a><br><a href="https://x.com/unbothered9000">@unbothered9000</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/hinorthman/status/2133618875216666872"><b>本人展示公司用 GPT 6.3 加入建模、自動化流程製作的影片</b></a><br><a href="https://x.com/hinorthman">@hinorthman</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/ethanplusai/status/2133618980086559004"><b>本人請 GPT 6.3 Astra 用 51 架鋼琴、473,974 次擊鍵重現 B…</b></a><br><a href="https://x.com/ethanplusai">@ethanplusai</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/viraj_bagal/status/2133618991482671115"><b>本人用 GPT 6.3 Astra 製作印度旅遊影片，風格類似 Opus 5.5 發…</b></a><br><a href="https://x.com/viraj_bagal">@viraj_bagal</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/Tw4Zs8a3IFR25KU/status/2133619389958369602"><b>本人用 GPT-6.3 Astra 製作《夕鐘》四聲部賦格作品</b></a><br><a href="https://x.com/Tw4Zs8a3IFR25KU">@Tw4Zs8a3IFR25KU</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/DekanBro/status/2133622921302258011"><b>本人用 astra 6.3 + grok 重做 walker 長途穿越場景</b></a><br><a href="https://x.com/DekanBro">@DekanBro</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Ji_Kuaix/status/2133623073148719200"><b>本人用 GPT 6.3 Astra × Kling 4.5 製作《Gobu 進城記》</b></a><br><a href="https://x.com/Ji_Kuaix">@Ji_Kuaix</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/rikocadoavocado/status/2133625856048423069"><b>展示 Astra 6.3 製作的血腥效果升級</b></a><br><a href="https://x.com/rikocadoavocado">@rikocadoavocado</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/petlew1/status/2133626054338359647"><b>本人用 gpt-6.3 astra 製作關於手機滑動佔用時間的互動故事</b></a><br><a href="https://x.com/petlew1">@petlew1</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Clad3815/status/2133626238484799744"><b>本人與 GPT-6.3 Astra 共同製作動畫影集《Human in the Lo…</b></a><br><a href="https://x.com/Clad3815">@Clad3815</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/SexpertCoder/status/2133626579754631547"><b>本人用 GPT Astra 6.3 Ultra 與自製技能完成即時 3D 蛞蝓紀錄片…</b></a><br><a href="https://x.com/SexpertCoder">@SexpertCoder</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/TahsinAmio/status/2133626748017459411"><b>本人用 Astra 6.3 在 GTA 6 中從零建模舊金山 177 棟天際線建築</b></a><br><a href="https://x.com/TahsinAmio">@TahsinAmio</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/joelcomm/status/2133634633266819309"><b>本人用 ChatGPT Astra 6.3 重現影集《辦公室》場景並做成可探索作品</b></a><br><a href="https://x.com/joelcomm">@joelcomm</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/EdyCohen2o17/status/2133637433619009856"><b>本人用 GPT-6.3 Astra 在 24 小時內做出可遊玩的塔里木 3D 城市</b></a><br><a href="https://x.com/EdyCohen2o17">@EdyCohen2o17</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/ar_turio/status/2133637602725007660"><b>本人只用 GPT-6.3 Astra 把畫面一半做成即時 X 光掃描效果</b></a><br><a href="https://x.com/ar_turio">@ar_turio</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/GJLMoTea/status/2133641096563699905"><b>本人測試 OpenAI Astra 6.3 生成手錶與時鐘秒針走動的影片</b></a><br><a href="https://x.com/GJLMoTea">@GJLMoTea</a> · 提示詞未收錄（帖文標為公開）<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub><br><sub>本快照標為公開，但附件沒有可逐字核對的提示詞原文，prompt 留空。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/TechyTricksAI/status/2133641325899575715"><b>本人用 Kling 4.5 生成機甲打鬥，再讓 Astra 做後期、特效與升頻</b></a><br><a href="https://x.com/TechyTricksAI">@TechyTricksAI</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/salam019002/status/2133645334371012891"><b>本人請 ChatGPT Astra 6.3 製作阿爾及爾卡斯巴老城的 3D 漫遊</b></a><br><a href="https://x.com/salam019002">@salam019002</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/quardart_seisey/status/2133645345703756000"><b>本人展示 Neon + Astra 6.3 為 Institute 製作的新 Wil…</b></a><br><a href="https://x.com/quardart_seisey">@quardart_seisey</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/SugarBabyBets/status/2133645896823054729"><b>本人用 ChatGPT Astra 6.3 製作 49 人對閃電的 10,000 次…</b></a><br><a href="https://x.com/SugarBabyBets">@SugarBabyBets</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/cthulhufeet/status/2133648892583350417"><b>本人用 GPT-6.3 Astra 在 1 小時 11 分鐘做出一部完整電影</b></a><br><a href="https://x.com/cthulhufeet">@cthulhufeet</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/aryannpatelll19/status/2133648984657023362"><b>展示 GPT Astra 6.3 製作的作品</b></a><br><a href="https://x.com/aryannpatelll19">@aryannpatelll19</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/ItsMayhem/status/2133652289621495948"><b>本人讓 Astra 6.3 Hermes 代理自製虛擬形象，它從零建模</b></a><br><a href="https://x.com/ItsMayhem">@ItsMayhem</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/countjosue/status/2133652941806702947"><b>本人讓 GPT-6.3 Astra Ultra 整夜運行，製作排乾索爾頓湖的作品</b></a><br><a href="https://x.com/countjosue">@countjosue</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/llennoco22/status/2133652977307251054"><b>本人用 Astra 6.3 與 Weftbox 製作整套服裝</b></a><br><a href="https://x.com/llennoco22">@llennoco22</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/elliotarledge/status/2133653433060303118"><b>僅標註「astra 6.3」的作品展示</b></a><br><a href="https://x.com/elliotarledge">@elliotarledge</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/byrdo_metalhead/status/2133653457265434762"><b>本人展示 Astra 6.3 用 F1 引擎聲與維修站聲音重現《Seven Nati…</b></a><br><a href="https://x.com/byrdo_metalhead">@byrdo_metalhead</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/RobWebDev/status/2133653467906642091"><b>本人在 Neon 與 Astra 6.3 協助下製作瀏覽器內即時人臉追蹤與肖像引擎</b></a><br><a href="https://x.com/RobWebDev">@RobWebDev</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/NlGoor/status/2133653473245778026"><b>本人展示 astra 6.3 ultra 經 4 小時 31 分鐘做出的作品</b></a><br><a href="https://x.com/NlGoor">@NlGoor</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/pscabe/status/2133655994949599450"><b>本人用 Higgsfield Seedance 2.5 與 ChatGPT 6.3…</b></a><br><a href="https://x.com/pscabe">@pscabe</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/DasCappitAI/status/2133656040071741948"><b>本人用 ChatGPT Astra 6.3 以 1,024 把虛擬吉他重現 Bill…</b></a><br><a href="https://x.com/DasCappitAI">@DasCappitAI</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/promptixAI/status/2133656240953720937"><b>展示 GPT-6.3 Astra 最高強度製作的 Cybertruck 虛擬場景影片</b></a><br><a href="https://x.com/promptixAI">@promptixAI</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/ridark_eth/status/2133656303730094549"><b>本人展示 ChatGPT Astra 6.3 訓練另一個 AI 模擬軟組織晃動的作品</b></a><br><a href="https://x.com/ridark_eth">@ridark_eth</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Foomingli/status/2133656548325138472"><b>本人在倫敦 Codex 活動錄影，請 Astra 6.3 擷取音訊樣本並製作活動 D…</b></a><br><a href="https://x.com/Foomingli">@Foomingli</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/azakhary/status/2133656696174084525"><b>本人重製兩個經典角色作品，附瀏覽器演示與原始碼</b></a><br><a href="https://x.com/azakhary">@azakhary</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/geniusvczh/status/2133656767645241790"><b>本人展示與 astra63 合作捏臉的最新版本與前版比較</b></a><br><a href="https://x.com/geniusvczh">@geniusvczh</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/pengyuyan175740/status/2133656875367616716"><b>本人用 6.3 Astra 測試世界名畫相關創作</b></a><br><a href="https://x.com/pengyuyan175740">@pengyuyan175740</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/skinnybobfiles/status/2133657249986077033"><b>本人用 Astra 6.3 以 3D 重建 Skinny Bob 影片中的結構</b></a><br><a href="https://x.com/skinnybobfiles">@skinnybobfiles</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/setupspawn/status/2133659705788813748"><b>本人請 ChatGPT Astra 6.3 掃描倒出的樂高並設計 3D 太空船與說明</b></a><br><a href="https://x.com/setupspawn">@setupspawn</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/fruityEcology/status/2133659854522720568"><b>本人展示在 PROJECT_YNI 中整合 GPT-6.3 Astra</b></a><br><a href="https://x.com/fruityEcology">@fruityEcology</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/spimbel/status/2133659902732345853"><b>展示 GPT 6.3 Astra 作品</b></a><br><a href="https://x.com/spimbel">@spimbel</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/dreamwieber/status/2133660132710154482"><b>本人讓 Astra 6.3 把早期太陽龐克世界概念圖做成 3D 動畫</b></a><br><a href="https://x.com/dreamwieber">@dreamwieber</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/harshavbk/status/2133663730840056199"><b>本人展示 Astra 6.3 擺放 3,000 片玫瑰花瓣、只移動鏡頭的作品</b></a><br><a href="https://x.com/harshavbk">@harshavbk</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/akhiphotography/status/2133663824636944781"><b>本人用 GPT-6.3 Astra 與 OpenAI API 為 Rivunex、P…</b></a><br><a href="https://x.com/akhiphotography">@akhiphotography</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/kefallrain/status/2133664021408870539"><b>本人用 Midjourney v9 出圖、Lyria 4 配樂、Astra 6.3…</b></a><br><a href="https://x.com/kefallrain">@kefallrain</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/TusharXo/status/2133664107773730968"><b>展示 GPT ASTRA 6.3 作品</b></a><br><a href="https://x.com/TusharXo">@TusharXo</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/snowmaker/status/2133667529038168225"><b>本人請 Astra 6.3 重現 1915 年舊金山世界博覽會</b></a><br><a href="https://x.com/snowmaker">@snowmaker</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Snipyyz/status/2133667566346219827"><b>本人用 Kling 4.5 + GPT Astra 6.3 製作金木對荼毘打鬥</b></a><br><a href="https://x.com/Snipyyz">@Snipyyz</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/krol_tlittera/status/2133667662643494935"><b>展示 GPT-6.3 Astra 生成動作近似真人的角色</b></a><br><a href="https://x.com/krol_tlittera">@krol_tlittera</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/shedoesai/status/2133667895481888869"><b>本人用 GPT-6.3 Astra 從一段手部影片製作自訂特效</b></a><br><a href="https://x.com/shedoesai">@shedoesai</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/_SnowPoint_/status/2133667993091731907"><b>本人用 GPT 6.3 從頭完成 SnowPoint 品牌升級</b></a><br><a href="https://x.com/_SnowPoint_">@_SnowPoint_</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/serhii_rieznik/status/2133668196586569926"><b>本人展示所謂「astragrammetry」的成果</b></a><br><a href="https://x.com/serhii_rieznik">@serhii_rieznik</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/BuildMotions/status/2133668557103980951"><b>本人展示 GPT-6.3 Astra 製作的小熊滑雪網頁作品 Kodiak，並提供提…</b></a><br><a href="https://x.com/BuildMotions">@BuildMotions</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/gcduncombe/status/2133670402052239476"><b>本人錄下自己說話、比手勢與擬聲，讓 Astra 6.3 據此製作可編輯的 3D 動態…</b></a><br><a href="https://x.com/gcduncombe">@gcduncombe</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/vladpetroff/status/2133671118653284663"><b>本人發布 Astra 6.3 製作的 Les Bains 改良版導覽</b></a><br><a href="https://x.com/vladpetroff">@vladpetroff</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/YinPlayGames/status/2133671566085177685"><b>本人獨自用 Astra 6.3 製作飛劍 Roguelike《Sword Dynas…</b></a><br><a href="https://x.com/YinPlayGames">@YinPlayGames</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/agw3_org/status/2133672234866884810"><b>本人展示用 Astra 6.3 製作的 Tailscale 首頁</b></a><br><a href="https://x.com/agw3_org">@agw3_org</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/simonswiss/status/2133674433483276496"><b>本人展示完全由 Astra 6.3 剪輯、並訓練其學習自己剪輯風格的影片</b></a><br><a href="https://x.com/simonswiss">@simonswiss</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/hajimetwi3/status/2133674462621163623"><b>本人用 GPT-6.3 Astra Max 測試自製 3D 頭像一次生成提示，約 2…</b></a><br><a href="https://x.com/hajimetwi3">@hajimetwi3</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/DeryaTR_/status/2133674832923345361"><b>本人用 GPT-6.3 Astra 與 Seedance 2.5 製作第二部動漫電影</b></a><br><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/dilemma017/status/2133674838807945405"><b>本人展示與 GPT 6.3 Astra 調整的聖誕音樂盒作品（Day 5/12）</b></a><br><a href="https://x.com/dilemma017">@dilemma017</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/bdgroves/status/2133674890553368916"><b>本人用 6.3 Astra 以 USGS 光達資料 3D 重建家鄉的 Rainbow…</b></a><br><a href="https://x.com/bdgroves">@bdgroves</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/jjacky/status/2133675328488853804"><b>本人用 astra 6.3 製作教人唱歌技巧的應用</b></a><br><a href="https://x.com/jjacky">@jjacky</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/chuckh_/status/2133675528360182175"><b>本人用 GPT 6.3 Astra 搭配 Veo、HeyGen、ElevenLabs…</b></a><br><a href="https://x.com/chuckh_">@chuckh_</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/InizioAnime/status/2133675919671796095"><b>本人用 ChatGPT Astra 6.3 為動畫配樂</b></a><br><a href="https://x.com/InizioAnime">@InizioAnime</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Zyphorrl/status/2133675983593165098"><b>本人用 GPT-6.3 Astra 寫武士短片分鏡，並由 Kling 4.5 生成…</b></a><br><a href="https://x.com/Zyphorrl">@Zyphorrl</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/lopez_gillopez/status/2133677915455807571"><b>本人用 GPT 6.3 Astra 與 Meta Muse Video 2 製作音樂…</b></a><br><a href="https://x.com/lopez_gillopez">@lopez_gillopez</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/wiredmau5/status/2133678089683247269"><b>本人寫部落格後用 Astra 6.3 轉成影片</b></a><br><a href="https://x.com/wiredmau5">@wiredmau5</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/SamgreyAi/status/2133678136919224676"><b>本人請 Astra 6.3 做 GTA 6，展示 18 小時後生成的船隻追逐玩法</b></a><br><a href="https://x.com/SamgreyAi">@SamgreyAi</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/StudioWiredSky/status/2133678329391940040"><b>本人把大量地圖與都市計畫資料交給 Astra 6.3，設計虛構小鎮「汐見浦」</b></a><br><a href="https://x.com/StudioWiredSky">@StudioWiredSky</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/bdgroves/status/2133678384345743444"><b>本人用 6.3 Astra 製作 Rainbow Pool 動畫立體模型</b></a><br><a href="https://x.com/bdgroves">@bdgroves</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/KiwiJazzTutor/status/2133678646984573164"><b>本人把 Suno 翻唱影片用 ChatGPT 6.3 Astra 做成 MV</b></a><br><a href="https://x.com/KiwiJazzTutor">@KiwiJazzTutor</a> · 提示詞未公開<br><sub>Suno · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/JayyJung/status/2133678836269162986"><b>本人用 Astra 6.3 製作可遊玩的舊金山</b></a><br><a href="https://x.com/JayyJung">@JayyJung</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/ScottonBuild/status/2133679593156464740"><b>本人用 GPT-6.3 Astra 以 4K 48fps 重建 150 萬年前的優勝…</b></a><br><a href="https://x.com/ScottonBuild">@ScottonBuild</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/dianaaaf8/status/2133682231411425586"><b>本人用 GPT-6.3 Astra 製作 40 秒短片</b></a><br><a href="https://x.com/dianaaaf8">@dianaaaf8</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/bazinga_zas/status/2133682520126370243"><b>展示用 GPT Astra 6.3 一次生成的作品</b></a><br><a href="https://x.com/bazinga_zas">@bazinga_zas</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/Scarab2000/status/2133682908795691019"><b>本人用 GPT-6.3 Astra 製作 18 秒 AVO MOTORS 動態設計廣…</b></a><br><a href="https://x.com/Scarab2000">@Scarab2000</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/davey_gibs89078/status/2133683188396654870"><b>本人用 Kling 與 Astra 6.3 製作 30 秒「存在的故事」影片</b></a><br><a href="https://x.com/davey_gibs89078">@davey_gibs89078</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/hone_sns/status/2133683394240512473"><b>本人用 Charakuru、Tripo 與 GPT-6.3 Astra 製作角色 P…</b></a><br><a href="https://x.com/hone_sns">@hone_sns</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/ZAKEditing/status/2133686524579373355"><b>展示 GPT-6.3 一次生成的動態設計</b></a><br><a href="https://x.com/ZAKEditing">@ZAKEditing</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/ami10iv/status/2133686630711980332"><b>本人用 GPT-6.3 Astra + Kling 4.5 製作 45 秒動漫短片</b></a><br><a href="https://x.com/ami10iv">@ami10iv</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/jonashertner/status/2133686950490198526"><b>展示「by courtesy of astra 6.3」的作品</b></a><br><a href="https://x.com/jonashertner">@jonashertner</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/NimEshed/status/2133689632369922293"><b>本人用 GPT-6.3 Astra + Muse Video 2 製作《Too ol…</b></a><br><a href="https://x.com/NimEshed">@NimEshed</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/ScientificBrad/status/2133690100177346657"><b>本人問 Astra 6.3 稅是否上漲，它自行生成了一張迷因圖</b></a><br><a href="https://x.com/ScientificBrad">@ScientificBrad</a> · 提示詞未收錄（帖文標為公開）<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub><br><sub>本快照標為公開，但附件沒有可逐字核對的提示詞原文，prompt 留空。</sub></td><td width="33%" valign="top"><a href="https://x.com/S1TA10/status/2133690442956869639"><b>本人用 GPT-6.3 Astra + Kling 4.5 製作動漫打鬥</b></a><br><a href="https://x.com/S1TA10">@S1TA10</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/darkhourspd/status/2133690896667349262"><b>本人用 gpt 6.3 astra 與 kling 4.5 製作《海賊王》Buggy…</b></a><br><a href="https://x.com/darkhourspd">@darkhourspd</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/YinPlayGames/status/2133690956914569617"><b>本人分享用 Astra 6.3 做出 18 個流暢角色動畫的規則</b></a><br><a href="https://x.com/YinPlayGames">@YinPlayGames</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/beshyhq/status/2133694071256616976"><b>本人請 GPT Skydive 以 Astra 6.3 寫提示並用 Kling 4.…</b></a><br><a href="https://x.com/beshyhq">@beshyhq</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/Lumen59408892/status/2133694291268731022"><b>本人展示 GPT-6.3 Astra 在 Unreal Engine 5.9 中用…</b></a><br><a href="https://x.com/Lumen59408892">@Lumen59408892</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/thomaspark_gg/status/2133694470486999129"><b>本人用 Astra 6.3 重建自己的辦公室</b></a><br><a href="https://x.com/thomaspark_gg">@thomaspark_gg</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/44X91170217/status/2133696523171205165"><b>本人展示用 GPT 6.3 在 Roblox Studio 做的作品</b></a><br><a href="https://x.com/44X91170217">@44X91170217</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/Midnightballoon/status/2133696598651871379"><b>本人與 Astra 6.3 合作製作 UFO 主題作品《A Stranger Inf…</b></a><br><a href="https://x.com/Midnightballoon">@Midnightballoon</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/notesbyfloat/status/2133698021682794838"><b>本人展示用 Astra 6.3 做的 vibetyping</b></a><br><a href="https://x.com/notesbyfloat">@notesbyfloat</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Flinzu/status/2133698479071412652"><b>本人展示 GPT-6.3 Astra 在 22 分鐘重建的東京怪獸大戰，與原片對照</b></a><br><a href="https://x.com/Flinzu">@Flinzu</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/Matthis_Fra/status/2133700896991412457"><b>本人用 GPT 6.3 Astra 把四塊顱骨模型從 1.4 萬三角形提升到 240…</b></a><br><a href="https://x.com/Matthis_Fra">@Matthis_Fra</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/OuroYamaBoros/status/2133701333072961959"><b>本人用 Flow music 與 GPT-6.3 為自己的小說製作 AI 短片</b></a><br><a href="https://x.com/OuroYamaBoros">@OuroYamaBoros</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/LanceWoolie/status/2133701872980471955"><b>本人用 Grok 與 Astra 6.3 依街景在 Unreal 建造 Pecan…</b></a><br><a href="https://x.com/LanceWoolie">@LanceWoolie</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/becky_exists/status/2133702243824369897"><b>本人讓 GPT-6.3 Astra 製作歌曲《RUNNING LATE》的 MV，重…</b></a><br><a href="https://x.com/becky_exists">@becky_exists</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/rehan_shei/status/2133705412905963781"><b>本人團隊用大量 GPT 6.3 Astra 代理與 NASA 資料在瀏覽器重建銀河</b></a><br><a href="https://x.com/rehan_shei">@rehan_shei</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/danikkk_wqs/status/2133705773394149472"><b>本人展示 Astra 6.3 × Seedance 2.5 的水豚對巨型機器人預覽</b></a><br><a href="https://x.com/danikkk_wqs">@danikkk_wqs</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/SerdarAksoy17/status/2133705917925585071"><b>本人團隊用 GPT-6.3 Astra 做找工作並代為申請的工具</b></a><br><a href="https://x.com/SerdarAksoy17">@SerdarAksoy17</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/cryptogatsu/status/2133709042908594292"><b>本人用 Astra 6.3 + Higgsfield Kling 4.5 製作 Be…</b></a><br><a href="https://x.com/cryptogatsu">@cryptogatsu</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/BeingAshwin/status/2133709346085433808"><b>本人用 Maxfusion MCP 經 Astra 6.3 為品牌製作影片</b></a><br><a href="https://x.com/BeingAshwin">@BeingAshwin</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/tessera_antra/status/2133713613852680350"><b>本人測試 6.3 Astra 用舊的 gpt-4-base 輸出製作音樂影片</b></a><br><a href="https://x.com/tessera_antra">@tessera_antra</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/yeshanghui/status/2133716033404100809"><b>本人首次用 GPT 6.3 + Kling 4.5 製作八門凱對波羅斯的動畫</b></a><br><a href="https://x.com/yeshanghui">@yeshanghui</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/for_the_chill/status/2133716065821839759"><b>本人展示搭配喜愛曲目的 Astra 6.3 作品</b></a><br><a href="https://x.com/for_the_chill">@for_the_chill</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/SaantypPrida/status/2133716261754560793"><b>本人用 ASTRA 6.3 ULTRA、3 個提示、Runway、ElevenLab…</b></a><br><a href="https://x.com/SaantypPrida">@SaantypPrida</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/TheKaneW/status/2133716554898612690"><b>本人用完 Codex 額度後，請 GPT-6.3 Astra 寫歌詞並用 ChatG…</b></a><br><a href="https://x.com/TheKaneW">@TheKaneW</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/vernalroot/status/2133719243174850799"><b>本人用 GPT-6.3 Astra 在 Godot 製作超現實音樂影片</b></a><br><a href="https://x.com/vernalroot">@vernalroot</a> · 提示詞未公開<br><sub>Godot · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/isabellasyan/status/2133719303681978512"><b>本人用 GPT-6.3 Astra 重建並補完秦代阿房宮</b></a><br><a href="https://x.com/isabellasyan">@isabellasyan</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/UlrichEthanMark/status/2133721045890925045"><b>本人請 Astra 6.3 製作只有自己是人類、由 5 個 AI 代理對戰的撲克桌</b></a><br><a href="https://x.com/UlrichEthanMark">@UlrichEthanMark</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/lawsandempires/status/2133723561236009283"><b>本人把帕爾梅拉斯奪冠進球影片交給 GPT-6.3 Astra，生成帶箭頭與旁白的解說…</b></a><br><a href="https://x.com/lawsandempires">@lawsandempires</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/CsDealsOfficial/status/2133723947078439223"><b>本人請 Astra 6.3 展示十年後的 CS2</b></a><br><a href="https://x.com/CsDealsOfficial">@CsDealsOfficial</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/chimimo/status/2133726498133799079"><b>本人展示 6.3 Astra 的自畫像</b></a><br><a href="https://x.com/chimimo">@chimimo</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/yiemily_/status/2133727307810668724"><b>本人用 magi2 與 gpt astra 6.3 為 trash day 應用製作…</b></a><br><a href="https://x.com/yiemily_">@yiemily_</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/loveinadoorway/status/2133727721138069866"><b>本人用 ChatGPT Astra 6.3 為自己的小說第一部製作影片</b></a><br><a href="https://x.com/loveinadoorway">@loveinadoorway</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/ErikIvanov1/status/2133727995064140140"><b>本人用 GPT 6.3 Astra 依 Google 地圖把自己的家鄉做成《絕對武力…</b></a><br><a href="https://x.com/ErikIvanov1">@ErikIvanov1</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/vexsrol/status/2133735212303696275"><b>本人讓 6.3 Astra 自由創作 3D 作品「潮目 オルカ」</b></a><br><a href="https://x.com/vexsrol">@vexsrol</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/eddiboi/status/2133735216078581859"><b>本人展示 Astra 6.3 製作的 LLM 演化影片</b></a><br><a href="https://x.com/eddiboi">@eddiboi</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Riny1212AI/status/2133735758397890759"><b>本人用 GPT-6.3 Astra 負責構成、歌詞與分鏡，製作第三支動畫 MV</b></a><br><a href="https://x.com/Riny1212AI">@Riny1212AI</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/skinnybobfiles/status/2133739017716015443"><b>本人團隊用 Astra 6.3 重建 Skinny Bob 影片中的物體</b></a><br><a href="https://x.com/skinnybobfiles">@skinnybobfiles</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/yashiro_ld/status/2133742120649502942"><b>本人讓 GPT-6.3 Astra 設計 RF 功率放大器的版圖，並展示結果</b></a><br><a href="https://x.com/yashiro_ld">@yashiro_ld</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/RoysharkTrading/status/2133742246541566376"><b>展示 GPT-6.3 Astra 製作的找貓影片，邀請觀眾暫停後找貓</b></a><br><a href="https://x.com/RoysharkTrading">@RoysharkTrading</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/keeper1919/status/2133742521637609983"><b>本人用 GPT6.3 Astra 一句話生成城市宣傳片，並疑惑為何與別人的不一樣</b></a><br><a href="https://x.com/keeper1919">@keeper1919</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/danny_salzman/status/2133743302646071621"><b>本人用 GPT 6.3 從一張圖片、一個提示做出可 3D 打印的北歐燭台小屋模型</b></a><br><a href="https://x.com/danny_salzman">@danny_salzman</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/cazami_/status/2133745841873838390"><b>本人用 Astra 6.3 花一晚做出作品並展示</b></a><br><a href="https://x.com/cazami_">@cazami_</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/4_Ben_Media/status/2133746081657737220"><b>本人用 Astra 6.3 製作 Liam Paro 拳擊戰術的視覺分析影片</b></a><br><a href="https://x.com/4_Ben_Media">@4_Ben_Media</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/LiyouW/status/2133747223460798502"><b>本人展示 gpt6.3 astra + UE5.9 的作品</b></a><br><a href="https://x.com/LiyouW">@LiyouW</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/biyan_333/status/2133749060175835527"><b>本人用 GPT-6.3 Astra 經 Hermes 直接製作動漫風格作品</b></a><br><a href="https://x.com/biyan_333">@biyan_333</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/hetzerLin/status/2133749336597286918"><b>本人用 GPT 6.3 Astra 為真人出鏡影片做 3D 特效二創《喵喵大獎賽》</b></a><br><a href="https://x.com/hetzerLin">@hetzerLin</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/katherine_cass/status/2133749406059151523"><b>本人用 Astra 6.3 反覆迭代一首歌的音樂影片動畫</b></a><br><a href="https://x.com/katherine_cass">@katherine_cass</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/joaofelipe_sp/status/2133749635155931547"><b>本人用 GPT 6.3 Astra 配合 Gemini 4 Neon 設計 6 自由…</b></a><br><a href="https://x.com/joaofelipe_sp">@joaofelipe_sp</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/MemesOfMars/status/2133750136971108856"><b>本人凌晨請 GPT6.3 Astra 做編輯 MP3 資料的應用，3 分鐘後即可運行</b></a><br><a href="https://x.com/MemesOfMars">@MemesOfMars</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/nicekate8888/status/2133750779513348440"><b>本人讓 GPT-6.3 Astra 自主構思、操作 Google Flow 並剪輯，…</b></a><br><a href="https://x.com/nicekate8888">@nicekate8888</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Stariver_V/status/2133750858752118818"><b>本人用 GPT-6.3 Astra 製作介紹甘肅敦煌的短片</b></a><br><a href="https://x.com/Stariver_V">@Stariver_V</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Creator_Pelsan/status/2133751043020448050"><b>本人用 GPT6.3 Astra 製作《般若心經》相關作品</b></a><br><a href="https://x.com/Creator_Pelsan">@Creator_Pelsan</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/INTOSYN/status/2133751219676123153"><b>本人把自己的 arXiv 論文交給 GPT-6.3 Astra + Paper2Mo…</b></a><br><a href="https://x.com/INTOSYN">@INTOSYN</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/oneviske/status/2133754337989951971"><b>本人讓 GPT 把根據圖片定位位置的過程生成一段影片</b></a><br><a href="https://x.com/oneviske">@oneviske</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/lantianlaoli/status/2133754562893005026"><b>本人把海南定安的美食與景點交給 ChatGPT 6.3 Astra 製作影片</b></a><br><a href="https://x.com/lantianlaoli">@lantianlaoli</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/X4DX54/status/2133754620786937888"><b>本人展示 sprite stacking + Astra 6.3 的作品</b></a><br><a href="https://x.com/X4DX54">@X4DX54</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/andyautomates/status/2133754876165308662"><b>本人用 Astra 6.3 更新 Naruto Small Magic 重混作品，加…</b></a><br><a href="https://x.com/andyautomates">@andyautomates</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Himi_LL/status/2133757314763264448"><b>本人展示 Kling4.5 + Astra 6.3 生成的作品</b></a><br><a href="https://x.com/Himi_LL">@Himi_LL</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/jairomsb/status/2133761653699194966"><b>本人測試 Astra 6.3 做影片，展示作品《星座覺醒》</b></a><br><a href="https://x.com/jairomsb">@jairomsb</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/j_roct741/status/2133762509320650791"><b>本人展示 Astra 6.3 一次提示生成的 30 分鐘短片《Lottery Day…</b></a><br><a href="https://x.com/j_roct741">@j_roct741</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/realRichHunting/status/2133764967039922568"><b>本人用 Astra 6.3 開發 Iron Patrol 3D，展示第 30 階段</b></a><br><a href="https://x.com/realRichHunting">@realRichHunting</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/Yumawang404/status/2133765560488051184"><b>本人用 Astra 6.3 配合 Meshy Agent 與 MetaHuman 製…</b></a><br><a href="https://x.com/Yumawang404">@Yumawang404</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/ericgudboy/status/2133766225633386658"><b>本人用 GPT-6.3 Astra 製作越南主題影片</b></a><br><a href="https://x.com/ericgudboy">@ericgudboy</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Yongongx/status/2133769009971777767"><b>本人用 GPT-6.3 Astra 製作 60 秒數學之美動畫《INFINITY》</b></a><br><a href="https://x.com/Yongongx">@Yongongx</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/jworthy/status/2133769495705780603"><b>本人展示「Just between us」Astra-6.3 音樂影片</b></a><br><a href="https://x.com/jworthy">@jworthy</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/EvolvedConcepts/status/2133769550848221454"><b>本人用 Astra 6.3 在 Godot 引擎中製作宇宙場景</b></a><br><a href="https://x.com/EvolvedConcepts">@EvolvedConcepts</a> · 提示詞未公開<br><sub>Godot · 作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/mojhon_global/status/2133769936426414256"><b>本人請 GPT-6.3 Astra 製作自己的瞄準訓練器</b></a><br><a href="https://x.com/mojhon_global">@mojhon_global</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/raimohan96/status/2133772437666103679"><b>本人用 gpt 6.3 astra 再剪輯一支 IMA 影片</b></a><br><a href="https://x.com/raimohan96">@raimohan96</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/zhangjinlin13/status/2133772683385118723"><b>本人請 gpt6.3 做一隻小黑貓逃離引力飛向宇宙的影片</b></a><br><a href="https://x.com/zhangjinlin13">@zhangjinlin13</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/MichaelgDiamond/status/2133773497914769659"><b>本人用 Astra 6.3 為斯美塔那鋼琴曲配器並展示</b></a><br><a href="https://x.com/MichaelgDiamond">@MichaelgDiamond</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/Ember_Solo1/status/2133776501887926511"><b>本人把上一条的 MP4 交給 Codex（GPT-6.3 Astra）改成直式、加字…</b></a><br><a href="https://x.com/Ember_Solo1">@Ember_Solo1</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Joey_wangwen/status/2133777276391362738"><b>本人製作 Anti-Astra Mosaic 工具，應對 GPT-6.3 Astra…</b></a><br><a href="https://x.com/Joey_wangwen">@Joey_wangwen</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/iamtanzil_/status/2133777463100780816"><b>本人用 GPT 6.3 Astra + GPT Image 2.6 製作奢華香水品牌…</b></a><br><a href="https://x.com/iamtanzil_">@iamtanzil_</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/itszhaoning/status/2133779956538974669"><b>本人一下午用 Astra 6.3 做出騎馬與砍殺三國版</b></a><br><a href="https://x.com/itszhaoning">@itszhaoning</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/raychen2008/status/2133780676357009492"><b>本人用 6.3-Astra 重製 MigraineZen 介紹影片</b></a><br><a href="https://x.com/raychen2008">@raychen2008</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/ganyujapan/status/2133784606751301957"><b>本人用 6.3 Astra 製作自己用的分類資料與檢索表</b></a><br><a href="https://x.com/ganyujapan">@ganyujapan</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/brawman/status/2133786977707466879"><b>本人用 Astra 6.3 一次生成重建約 1700 年的阿勒頗</b></a><br><a href="https://x.com/brawman">@brawman</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/AHata1017/status/2133787718505435525"><b>本人讓 GPT-6.3 Astra 製作喜歡的摩托車 360 度 3D 模型</b></a><br><a href="https://x.com/AHata1017">@AHata1017</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/HaoAIvideo/status/2133792020955312547"><b>本人用 Astra 6.3 執導、Kling 4.5 生成 90 年代港片風格快剪</b></a><br><a href="https://x.com/HaoAIvideo">@HaoAIvideo</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/A320ne0/status/2133792039904870483"><b>本人請 GPT-6.3 Astra 建立 Twitter 頁面並由代理發推爭取讚</b></a><br><a href="https://x.com/A320ne0">@A320ne0</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/VahidK/status/2133792080623460749"><b>本人把上一個 demo 交給 GPT Astra 6.3 要求增強並展示結果</b></a><br><a href="https://x.com/VahidK">@VahidK</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/ronin_lab/status/2133792142892151024"><b>本人用 GPT-6.3 Astra 在 Codex 製作本地唇讀字幕應用 LipTy…</b></a><br><a href="https://x.com/ronin_lab">@ronin_lab</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/Mayz1169/status/2133794583788331431"><b>本人用 GPT Astra 6.3 與 Kling 4.5 製作月亮伊布對噴火龍</b></a><br><a href="https://x.com/Mayz1169">@Mayz1169</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/nicksdurbin/status/2133794712507334929"><b>本人用 GPT 6.3 Astra 經 40 次迭代，把參考圖做成可站上橋的 3D…</b></a><br><a href="https://x.com/nicksdurbin">@nicksdurbin</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/casinocreates_/status/2133795313022640308"><b>本人首次試用 Astra 6.3，為 AxiomExchange 製作作品</b></a><br><a href="https://x.com/casinocreates_">@casinocreates_</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/TothinksWeb/status/2133798693342220694"><b>本人用 GPT-6.3 Astra 製作原創歌曲 MV 的圖像</b></a><br><a href="https://x.com/TothinksWeb">@TothinksWeb</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/nathansamik/status/2133799821660356980"><b>本人用 Astra 6.3 製作發布影片</b></a><br><a href="https://x.com/nathansamik">@nathansamik</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/zqyu455837/status/2133799834369008006"><b>本人展示 GPT 6.3 Astra 生成的作品</b></a><br><a href="https://x.com/zqyu455837">@zqyu455837</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/endearqb/status/2133802336111989176"><b>本人讓 6.3 Astra Pro 做聖誕老人到家送禮的監控風格影片</b></a><br><a href="https://x.com/endearqb">@endearqb</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Soorajfx7/status/2133802882206212198"><b>本人用 ChatGPT Astra 6.3 一次生成作品</b></a><br><a href="https://x.com/Soorajfx7">@Soorajfx7</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Onigiiiriiii_/status/2133803260058488835"><b>本人用 Kling 4.5 + Astra 6.3 Medium 製作粉絲動畫</b></a><br><a href="https://x.com/Onigiiiriiii_">@Onigiiiriiii_</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/Dimillian/status/2133803767246275050"><b>本人在 Afterlight 完成新場景烘焙</b></a><br><a href="https://x.com/Dimillian">@Dimillian</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Andygirlbest/status/2133806271732023534"><b>本人製作即時跳動的 3D 人體心臟模擬，展示不同病症</b></a><br><a href="https://x.com/Andygirlbest">@Andygirlbest</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Hypnotard/status/2133806439554597299"><b>本人錄製配音並彈吉他，交給 Astra 6.3 做成四軌音樂，配合短片</b></a><br><a href="https://x.com/Hypnotard">@Hypnotard</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/Ian_Perf/status/2133807004527284637"><b>本人用 6.3 Astra Extra-High 製作第一人稱乘船抵達的電影感畫面</b></a><br><a href="https://x.com/Ian_Perf">@Ian_Perf</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/jexep/status/2133810510818898023"><b>本人讓 Astra 6.3 研究並重建阿育他耶王宮 3D 模型與漫遊影片</b></a><br><a href="https://x.com/jexep">@jexep</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/TurnUpTheVix/status/2133813863435194801"><b>本人讓 Astra 6.3 設計史坦威 Model D 風格鋼琴並作曲</b></a><br><a href="https://x.com/TurnUpTheVix">@TurnUpTheVix</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/tokenaas_ai/status/2133817494813261836"><b>本人展示 GPT-6.3 Astra 製作的兩條錦鯉水下場景</b></a><br><a href="https://x.com/tokenaas_ai">@tokenaas_ai</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/227Terry/status/2133818215491109103"><b>本人用 Astra 6.3 做第一人稱憤怒鳥，用手勢操作，30 分鐘內完成</b></a><br><a href="https://x.com/227Terry">@227Terry</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/unknower/status/2133818383858897055"><b>本人展示 Astra 6.3 為 Decentraland 冬季製作的內容</b></a><br><a href="https://x.com/unknower">@unknower</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/GlitchMindAI/status/2133820683616649419"><b>本人用 Astra 6.3 與 Golpo 製作白板解說影片</b></a><br><a href="https://x.com/GlitchMindAI">@GlitchMindAI</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/EXphinx/status/2133821210593251419"><b>本人用 GPT 6.3 Astra 持續模式重製《眾神三角力量》大地圖</b></a><br><a href="https://x.com/EXphinx">@EXphinx</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/BBeesher/status/2133821351865831707"><b>本人用 GPT 6.3 Astra 撰寫提示詞，配合多個生成模型製作音樂影片</b></a><br><a href="https://x.com/BBeesher">@BBeesher</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/Richard_D_Sun/status/2133821547634962899"><b>本人用 GPT6.3 Astra 創作關於中國傳統故事的歌曲影片</b></a><br><a href="https://x.com/Richard_D_Sun">@Richard_D_Sun</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/dueyama/status/2133821829559341526"><b>本人用 6.3 Astra 在 Raspberry Pi 4 上以 C + Open…</b></a><br><a href="https://x.com/dueyama">@dueyama</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/FCG_Studio/status/2133822390211878989"><b>本人用 Astra 6.3 Light 一個提示、5 分鐘做出動態圖形</b></a><br><a href="https://x.com/FCG_Studio">@FCG_Studio</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/kanotoshi2027/status/2133822635406733420"><b>本人用 GPT-6.3 Astra 剪輯歌曲 MV</b></a><br><a href="https://x.com/kanotoshi2027">@kanotoshi2027</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/dustinhollywood/status/2133824696323842398"><b>本人展示 Astra 6.3 + Skydive 加上人工調整的成果</b></a><br><a href="https://x.com/dustinhollywood">@dustinhollywood</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/ring_hyacinth/status/2133825373788045409"><b>本人與阿文用 GPT 6.3 Astra 等工具製作可探索的海底古蜀文明</b></a><br><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/errorsouls/status/2133825476997378415"><b>本人用 ChatGPT 6.3 Astra 製作足立レイ的 3D 模型</b></a><br><a href="https://x.com/errorsouls">@errorsouls</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/sotongshi/status/2133825655859236917"><b>本人用 GPT-6.3 Astra 製作作品集影片</b></a><br><a href="https://x.com/sotongshi">@sotongshi</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/zic_web3/status/2133829895101001870"><b>本人展示 GPT-6.3 Astra 製作的 iPhone 18 Pro Max 宣…</b></a><br><a href="https://x.com/zic_web3">@zic_web3</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/Henryhx2026/status/2133829991523856538"><b>本人用 GPT6.3 Astra 嘗試把一張圖片做成動畫短片</b></a><br><a href="https://x.com/Henryhx2026">@Henryhx2026</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/lulumadao/status/2133832261552504863"><b>本人展示 Unreal canvas + Astra 6.3 的作品</b></a><br><a href="https://x.com/lulumadao">@lulumadao</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/HamidoAI1/status/2133832767779565900"><b>本人用 GPT 6.3 Astra 製作 3D 首頁區塊</b></a><br><a href="https://x.com/HamidoAI1">@HamidoAI1</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/noxjabami/status/2133832771608965411"><b>本人用 GPT-6.3 Astra 做了一個可以在太空溜滑板的宇宙</b></a><br><a href="https://x.com/noxjabami">@noxjabami</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/ouni_project/status/2133836628343058633"><b>本人請 Astra 6.3 為自己的聖誕歌製作影片</b></a><br><a href="https://x.com/ouni_project">@ouni_project</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Daavid_web3/status/2133836876754620455"><b>本人展示 GPT-6.3 Astra 用 15 分鐘做出的私人飛機選擇場景</b></a><br><a href="https://x.com/Daavid_web3">@Daavid_web3</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/kenshin87654321/status/2133840080712225191"><b>本人用 GPT6.3 Astra extra high 渲染的作品</b></a><br><a href="https://x.com/kenshin87654321">@kenshin87654321</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Avinash25467/status/2133840550281572856"><b>本人展示 GPT 6.3 Astra 與 Kling 4.5 製作的《Catch M…</b></a><br><a href="https://x.com/Avinash25467">@Avinash25467</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/samarthg1911/status/2133841099957612922"><b>本人與代理來回兩天，用 GPT 6.3 Astra 做 3 分鐘動態漫畫影片</b></a><br><a href="https://x.com/samarthg1911">@samarthg1911</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/MonetizationDon/status/2133843953753501744"><b>本人用 GPT-6.3 Astra 與 ElevenLabs 製作汽車廣告並分享流程</b></a><br><a href="https://x.com/MonetizationDon">@MonetizationDon</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/rijalarogya/status/2133845112857972837"><b>本人請 GPT-6.3 Astra 參考 Opus 5.5 發布影片製作尼泊爾旅遊廣…</b></a><br><a href="https://x.com/rijalarogya">@rijalarogya</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Suzacque/status/2133845175118238081"><b>本人詳細介紹用 GPT-6.3 Astra 製作 3D 動畫的過程，AI 工作約 1…</b></a><br><a href="https://x.com/Suzacque">@Suzacque</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/Aiwithroman/status/2133848409761296780"><b>本人展示 GPT-6.3 Astra 製作的狗消失錯覺影片</b></a><br><a href="https://x.com/Aiwithroman">@Aiwithroman</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Amiinullah_/status/2133848737587909098"><b>本人請 GPT-6.3 Astra 參考他人影片製作阿布賈旅遊廣告</b></a><br><a href="https://x.com/Amiinullah_">@Amiinullah_</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/MicroforgeR/status/2133851545603367106"><b>本人展示 gpt6.3 製作的像素 3D 島嶼</b></a><br><a href="https://x.com/MicroforgeR">@MicroforgeR</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/0x_chien/status/2133855782324334814"><b>本人用 GPT-6.3 Astra 做音樂轉譜工具，可貼 YouTube 連結生成總…</b></a><br><a href="https://x.com/0x_chien">@0x_chien</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/morphasoft_jp/status/2133856269236609338"><b>展示自己 CAD 工具中由 GPT-6.3 Astra 生成的車身模型</b></a><br><a href="https://x.com/morphasoft_jp">@morphasoft_jp</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/darche2/status/2133856435524231506"><b>本人用 Astra63 與 NanoBanana3 製作角色動畫</b></a><br><a href="https://x.com/darche2">@darche2</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/adelbuilds/status/2133859777755373594"><b>本人把原始片段與一個提示交給 Astra 6.3 剪輯節目第二集</b></a><br><a href="https://x.com/adelbuilds">@adelbuilds</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/bookwormengr/status/2133860142190137347"><b>本人請 GPT Astra 6.3 製作印度河流的 3D 地圖</b></a><br><a href="https://x.com/bookwormengr">@bookwormengr</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/TheHermitAndAI/status/2133862843837735036"><b>本人用 ChatGPT 6.3 Astra Light 為 CPU 散熱器螢幕製作動…</b></a><br><a href="https://x.com/TheHermitAndAI">@TheHermitAndAI</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/muutanad/status/2133863327516524730"><b>本人把原影片與文字交給 GPT 6.3 Astra 剪成歌詞影片</b></a><br><a href="https://x.com/muutanad">@muutanad</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/398Tubasa/status/2133863677203759351"><b>本人展示 6.3 Astra 的 3D 角色成果，臉部輪廓改善</b></a><br><a href="https://x.com/398Tubasa">@398Tubasa</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/LaLalaBlue6/status/2133863764059677174"><b>本人用 GPT6.3 逐幀畫出動漫效果</b></a><br><a href="https://x.com/LaLalaBlue6">@LaLalaBlue6</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/Coen_Feng/status/2133863815129321785"><b>本人用 6.3-Astra 做了三支 20 秒火幣動畫短片</b></a><br><a href="https://x.com/Coen_Feng">@Coen_Feng</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/AynahhX/status/2133866762269868220"><b>本人看到別人把動漫角色轉 3D 後自己嘗試，含 Tripo 推廣連結</b></a><br><a href="https://x.com/AynahhX">@AynahhX</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/lunalunadic/status/2133867113106567614"><b>本人把文章交給 6.3 Astra，完成《三體》水滴攻擊艦隊場景第一版</b></a><br><a href="https://x.com/lunalunadic">@lunalunadic</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/UserJourneys/status/2133867274209468597"><b>本人以 Opus 5.5 製作、Codex（GPT-6.3 Astra）後期剪輯，完…</b></a><br><a href="https://x.com/UserJourneys">@UserJourneys</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/bohdanga/status/2133867405638074816"><b>本人用 GPT-6.3 Astra 花 7 小時做出可多人遊玩的 3D 世界</b></a><br><a href="https://x.com/bohdanga">@bohdanga</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td><td width="33%" valign="top"><a href="https://x.com/Kubee_Official/status/2133867667601895932"><b>官方展示用 GPT Astra 6.3 打磨的 Starport 場景</b></a><br><a href="https://x.com/Kubee_Official">@Kubee_Official</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://x.com/aldo_moon28307/status/2133867682781139256"><b>本人展示 GPT 6.3 Astra 生成的建模與 MV</b></a><br><a href="https://x.com/aldo_moon28307">@aldo_moon28307</a> · 提示詞未公開<br><sub>作者自述</sub><br><sub>作者自述，本庫沒有獨立復現。</sub></td></tr>
 </table>
 <a id="cat-comparison"></a>
 ## 對照（212）
@@ -2518,10 +2702,10 @@ OpenAI 已在 2026-12-12 03:11:38（香港時間，Asia/Hong_Kong，UTC+8）宣�
 <a id="context"></a>
 ## 脈絡，不計入畫廊
 
-下面 2961 則有原帖連結，但**不計入畫面畫廊**。官方分區的 24 則都在「官方發布與發布脈絡」，其中包括官宣主帖。這一節其餘帖是對不上額度、基準或對照的發布說明。context 分區再拆成額度、實測與基準、基準整理，以及不進畫廊的對照。
+下面 3326 則有原帖連結，但**不計入畫面畫廊**。官方分區的 24 則都在「官方發布與發布脈絡」，其中包括官宣主帖。這一節其餘帖是對不上額度、基準或對照的發布說明。context 分區再拆成額度、實測與基準、基準整理，以及不進畫廊的對照。
 
 <details>
-<summary>官方發布與發布脈絡（1669，不計入畫廊）</summary>
+<summary>官方發布與發布脈絡（1884，不計入畫廊）</summary>
 
 | 時間 | 作者 | 原帖 | 說明 |
 | --- | --- | --- | --- |
@@ -4194,10 +4378,225 @@ OpenAI 已在 2026-12-12 03:11:38（香港時間，Asia/Hong_Kong，UTC+8）宣�
 | 2026-12-17 18:09:54 | [@MinxiaZhen73449](https://x.com/MinxiaZhen73449) | [帖](https://x.com/MinxiaZhen73449/status/2133504956762304772) | 本人 Astra 6.3 交付結果與渲染效果圖差距大 |
 | 2026-12-17 18:10:52 | [@arti_memo](https://x.com/arti_memo) | [帖](https://x.com/arti_memo/status/2133505199431995779) | 本人用了幾天 GPT Astra 6.3 的心得 |
 | 2026-12-17 18:13:12 | [@PENGYWAN](https://x.com/PENGYWAN) | [帖](https://x.com/PENGYWAN/status/2133505785909153870) | 本人回覆 Astra 6.3 max 推理的結果 |
+| 2026-12-17 18:20:00 | [@lisssqqq](https://x.com/lisssqqq) | [帖](https://x.com/lisssqqq/status/2133507495780131093) | 本人用 GPT-6.3 Astra 逐幀拆解硬幣消失魔術影片，對照魔術師講解定位假交接 |
+| 2026-12-17 18:28:44 | [@0xEthan666](https://x.com/0xEthan666) | [帖](https://x.com/0xEthan666/status/2133509694014787982) | 示範在辦公室拍四次手，GPT ASTRA 6.3 依回音推算房間長寬高 |
+| 2026-12-17 18:29:40 | [@op7418](https://x.com/op7418) | [帖](https://x.com/op7418/status/2133509929223025145) | 本人統計自己用 GPT-6.3 Astra 做的兩個專案（含機甲飛行遊戲）的遊玩數據 |
+| 2026-12-17 18:30:00 | [@hayushuu1ft](https://x.com/hayushuu1ft) | [帖](https://x.com/hayushuu1ft/status/2133510012278546702) | 本人橫評 GPT-6.3 Astra 與 Claude Opus 5.5、Gemini 4 Neon／Carbon，認為 Astra 一次完成、總帳較划算 |
+| 2026-12-17 18:30:00 | [@hzh39271](https://x.com/hzh39271) | [帖](https://x.com/hzh39271/status/2133510013507588529) | 本人讓 10 個 AI 模型各自撰寫坦克控制器在封閉彈跳迷宮對戰，GPT-6.3 Astra 以 9 殺清場 |
+| 2026-12-17 18:34:20 | [@wladefant](https://x.com/wladefant) | [帖](https://x.com/wladefant/status/2133511103426490397) | 本人反映付費 Pro 200 的 Codex Desktop 在 GPT-6.3 Astra Ultra 上連一條提示詞都跑不動，並引述 GitHub 回報 |
+| 2026-12-17 19:01:48 | [@TKG_poke1005](https://x.com/TKG_poke1005) | [帖](https://x.com/TKG_poke1005/status/2133518017757889002) | 本人給 astra 6.3 一張壞掉玩具零件的照片，它以 0.1mm 精度估出各部尺寸 |
+| 2026-12-17 19:28:00 | [@Betaer](https://x.com/Betaer) | [帖](https://x.com/Betaer/status/2133524608171339875) | 本人做模型指紋檢測，結果與 gpt-6.3-astra 對不上，多匹配 gpt-6-astra／6.1-sol 或 6.2-astra |
+| 2026-12-17 19:43:54 | [@ruutaq](https://x.com/ruutaq) | [帖](https://x.com/ruutaq/status/2133528608690086153) | 本人在無限模式讓 GPT-6.3 Astra 連續修改 3D 模型 420 次，比較第 27 次與第 97 次的品質 |
+| 2026-12-17 20:00:01 | [@eIycamara](https://x.com/eIycamara) | [帖](https://x.com/eIycamara/status/2133532665378746746) | 本人用同一畫面與提示詞讓 astra 6.3、gemini、opus 5.5 在 Blender 重建威爾史密斯，認為 opus 最像 |
+| 2026-12-17 20:15:53 | [@LiminalRev](https://x.com/LiminalRev) | [帖](https://x.com/LiminalRev/status/2133536661531144661) | 本人上傳攀岩影片給 Astra 6.3，它以 3D 重建岩壁與動作序列並準確估計難度 |
+| 2026-12-17 20:29:07 | [@pben4ai](https://x.com/pben4ai) | [帖](https://x.com/pben4ai/status/2133539988214292947) | 本人借助 Codex GPT-6.3 Astra Max 測試並審查一款編程工具，Astra 評 8/10 |
+| 2026-12-17 20:31:24 | [@thuctinh_01](https://x.com/thuctinh_01) | [帖](https://x.com/thuctinh_01/status/2133540565459546498) | 本人拍攝自己在手機上打字並問 AI 打了什麼，兩次都答對，包括隨機詞與密碼 |
+| 2026-12-17 20:43:18 | [@yatomoch1](https://x.com/yatomoch1) | [帖](https://x.com/yatomoch1/status/2133543560276484331) | 本人用 6.3 Astra 調整音頻，認為其語音辨識確實變強 |
+| 2026-12-17 21:00:03 | [@firtoz](https://x.com/firtoz) | [帖](https://x.com/firtoz/status/2133547772918075844) | 本人錄影時發現 GTA VI 地圖檢視器有建築消失，讓 GPT-6.3 Astra 按時間戳檢查原影片 |
+| 2026-12-17 21:30:16 | [@hetzerLin](https://x.com/hetzerLin) | [帖](https://x.com/hetzerLin/status/2133555379728707719) | 直播切片：讓 GPT 6.3 Astra 分析畫面中有幾隻小貓 |
+| 2026-12-17 21:39:28 | [@marcos_placona](https://x.com/marcos_placona) | [帖](https://x.com/marcos_placona/status/2133557693080039429) | 本人用蓋著筆蓋的筆寫字，GPT-6.3 Astra 追蹤每一筆並讀出內容 |
+| 2026-12-17 21:44:00 | [@xmyttle](https://x.com/xmyttle) | [帖](https://x.com/xmyttle/status/2133558834366972011) | 本人示範在 Codex 用一條提示詞讓 GPT-6.3 Astra 整理截圖資料夾成可搜尋筆記 |
+| 2026-12-17 21:44:04 | [@annabellschfr](https://x.com/annabellschfr) | [帖](https://x.com/annabellschfr/status/2133558852062994639) | 本人以能否製作 Langfuse 繩結動畫作為個人模型測試，Astra 6.3 成功 |
+| 2026-12-17 21:44:06 | [@alucardiox](https://x.com/alucardiox) | [帖](https://x.com/alucardiox/status/2133558860661051899) | 本人在踢球前 0.27 秒定格，GPT-6.3 Astra 預測十二碼失誤，整場互射 10 次全中 |
+| 2026-12-17 21:45:00 | [@xiaojia77888](https://x.com/xiaojia77888) | [帖](https://x.com/xiaojia77888/status/2133559085584855261) | 本人讓 GPT-6.3 Astra 把 8 位數 Wi-Fi 密碼藏進英語聽寫單 |
+| 2026-12-17 22:00:04 | [@MagsDies](https://x.com/MagsDies) | [帖](https://x.com/MagsDies/status/2133562879655690612) | 本人讓 GPT-6.3 Astra 打開 Halo Infinite 並為他鍛造 Lockout 地圖 |
+| 2026-12-17 22:15:35 | [@HS_Quique36](https://x.com/HS_Quique36) | [帖](https://x.com/HS_Quique36/status/2133566782871122024) | 本人測試 6.3 Astra + Blender 做角色模型，造型不錯但動作僵硬 |
+| 2026-12-17 22:16:38 | [@wasabi1029](https://x.com/wasabi1029) | [帖](https://x.com/wasabi1029/status/2133567046969675791) | 本人在 GPT-6.3 破解馬賽克話題下檢查自家打碼工具是否安全 |
+| 2026-12-17 22:29:19 | [@talkaboutdesign](https://x.com/talkaboutdesign) | [帖](https://x.com/talkaboutdesign/status/2133570237429653970) | 本人問 GPT 6.3 Astra 移植遊戲到 Mac 與 iOS 要多久，認為估算嚴重失準 |
+| 2026-12-17 22:30:12 | [@KrymmyDEV](https://x.com/KrymmyDEV) | [帖](https://x.com/KrymmyDEV/status/2133570462571503971) | 本人用 1 小時測試把芭蕾與花式滑冰影片轉成遊戲角色 3D 動畫，共 6 組比較 |
+| 2026-12-17 22:33:57 | [@HATHIF30650115](https://x.com/HATHIF30650115) | [帖](https://x.com/HATHIF30650115/status/2133571405065412793) | 本人重試兩個 Astra 6.3 代理，均被拒，提示該模型不支援以 ChatGPT 帳號使用 Codex |
+| 2026-12-17 22:44:34 | [@SmallwoodAl_](https://x.com/SmallwoodAl_) | [帖](https://x.com/SmallwoodAl_/status/2133574076115366162) | 本人測試 19 個模型在投資判斷任務的表現，模型自行發現缺陷的比例僅 5.3% |
+| 2026-12-17 22:46:27 | [@hayushuu1ft](https://x.com/hayushuu1ft) | [帖](https://x.com/hayushuu1ft/status/2133574549681930257) | 本人讓 GPT-6.3 與 Fable 5.2 以最高推理強度下國際象棋，歷時 3 小時多，GPT 勝 |
+| 2026-12-17 23:43:30 | [@Tuteth_](https://x.com/Tuteth_) | [帖](https://x.com/Tuteth_/status/2133588909179166841) | 本人用 GPT-6.3 Astra 以一份 109 頁 PDF 和一條提示詞重建碎掉的愛潑斯坦文件 |
+| 2026-12-17 23:45:54 | [@brightwen919](https://x.com/brightwen919) | [帖](https://x.com/brightwen919/status/2133589513465389326) | 本人比較 GPT-6.3 Astra 首次 Three.js 地鐵車廂與強制對照實拍 3 次後的結果 |
+| 2026-12-17 23:58:29 | [@ThumbsUpPete](https://x.com/ThumbsUpPete) | [帖](https://x.com/ThumbsUpPete/status/2133592679200309424) | 本人讓 ASTRA 6.3 分析 Wow! 訊號原始資料，5 次中 4 次依序輸出前 20 個質數 |
+| 2026-12-17 23:58:57 | [@ycnewsdigest](https://x.com/ycnewsdigest) | [帖](https://x.com/ycnewsdigest/status/2133592798133690385) | 本人測試 8 個 AI 模型共 356 張掃描片，最佳的 GPT-6.3 Astra 70 份完整報告只有 13 份無重大錯誤 |
+| 2026-12-18 00:14:12 | [@0xaneri](https://x.com/0xaneri) | [帖](https://x.com/0xaneri/status/2133596632625328202) | 本人上傳無聲鋼琴演奏影片，讓 Astra 6.3 辨識 71 次按鍵並透過 ElevenLabs 生成同步音頻 |
+| 2026-12-18 00:15:52 | [@gaoyy9](https://x.com/gaoyy9) | [帖](https://x.com/gaoyy9/status/2133597054257811823) | 用 GPT-6.3 唇讀分析特朗普在 G20 對英國首相耳語 20 秒的內容 |
+| 2026-12-18 01:00:02 | [@Unimage2014](https://x.com/Unimage2014) | [帖](https://x.com/Unimage2014/status/2133608169427570914) | 本人用 GPT 6.3 Astra 把 167 片碎紙拼回 |
+| 2026-12-18 01:12:31 | [@raiko_xbt](https://x.com/raiko_xbt) | [帖](https://x.com/raiko_xbt/status/2133611310424174839) | 本人展示 Astra 6.3 對 Fable 5.2 的西洋棋對局（雙方最高推理） |
+| 2026-12-18 01:14:02 | [@naazimhussain02](https://x.com/naazimhussain02) | [帖](https://x.com/naazimhussain02/status/2133611691766321491) | 本人以同一簡報讓三個模型（含 GPT-6.3 Astra）設計 500 架無人機燈光秀並比較 |
+| 2026-12-18 01:15:00 | [@antonioleivag](https://x.com/antonioleivag) | [帖](https://x.com/antonioleivag/status/2133611933529932057) | 本人請 Astra 6.3 為自己的機器優化 Qwen 4 35B A3B，速度由約 70 tk/s 提升至兩倍以上 |
+| 2026-12-18 01:27:00 | [@SF_Nikhil](https://x.com/SF_Nikhil) | [帖](https://x.com/SF_Nikhil/status/2133614953613459728) | 本人把公開行車記錄器車禍影片交給 Astra，測試其事故責任判斷 |
+| 2026-12-18 01:27:09 | [@TheGodspeaker](https://x.com/TheGodspeaker) | [帖](https://x.com/TheGodspeaker/status/2133614990976561556) | 本人比較 GPT-6.3 Astra 對高壓縮與低壓縮馬賽克圖的還原能力，並提到 API 計費 |
+| 2026-12-18 01:30:12 | [@BatteryPorta](https://x.com/BatteryPorta) | [帖](https://x.com/BatteryPorta/status/2133615761252032762) | 本人用 Astra 6.3 將 PDF 轉為 EPUB |
+| 2026-12-18 01:41:13 | [@ogme01](https://x.com/ogme01) | [帖](https://x.com/ogme01/status/2133618531786690878) | 本人請 6.3 Astra 計算堆疊罐數，並邀觀眾猜 |
+| 2026-12-18 02:00:03 | [@0x_stat1x](https://x.com/0x_stat1x) | [帖](https://x.com/0x_stat1x/status/2133623272470454625) | 本人讓 GPT-6.3 Astra 觀看真實輪盤並預測落點 |
+| 2026-12-18 02:00:35 | [@anisvahora786](https://x.com/anisvahora786) | [帖](https://x.com/anisvahora786/status/2133623407388602640) | 本人用 GPT-6.3 Astra 分析守門員身體動作以預測撲救方向 |
+| 2026-12-18 02:11:11 | [@MancerAI_](https://x.com/MancerAI_) | [帖](https://x.com/MancerAI_/status/2133626073069834522) | 本人讓 Astra 6.3 持續模式調查公開的 UFO 檔案 |
+| 2026-12-18 02:11:44 | [@_SirJoey](https://x.com/_SirJoey) | [帖](https://x.com/_SirJoey/status/2133626212287234149) | 本人比較 Astra 6.3 解魔術方塊與世界紀錄 |
+| 2026-12-18 02:13:17 | [@VanceBriefDesk](https://x.com/VanceBriefDesk) | [帖](https://x.com/VanceBriefDesk/status/2133626600650367067) | 本人節目測試 GPT-6.3 Astra 憑影子與標竿判斷拍攝地點 |
+| 2026-12-18 02:15:20 | [@simiraaaa](https://x.com/simiraaaa) | [帖](https://x.com/simiraaaa/status/2133627117208526989) | 本人看到無鍵盤輸入辨識後親自用 Astra 6.3 測試成功 |
+| 2026-12-18 02:25:58 | [@0x_kern](https://x.com/0x_kern) | [帖](https://x.com/0x_kern/status/2133629793639735531) | 本人讓 Claude Opus 5.5 與 GPT-6.3 在最高推理下對弈 97 步並記錄思考 token |
+| 2026-12-18 02:26:04 | [@marketcallsHQ](https://x.com/marketcallsHQ) | [帖](https://x.com/marketcallsHQ/status/2133629817832783927) | 本人錄下 Daniela Amodei 影片並交給 GPT-6.3 Astra Medium 分析 |
+| 2026-12-18 02:26:45 | [@realsamyoon](https://x.com/realsamyoon) | [帖](https://x.com/realsamyoon/status/2133629993091797375) | 本人用 Astra 分析資料並發現新行星 Optimismus |
+| 2026-12-18 02:30:00 | [@heRiverYY](https://x.com/heRiverYY) | [帖](https://x.com/heRiverYY/status/2133630807881437498) | 本人統計樣本中 gpt-6.3-astra 與 gpt-6.2-astra 的路由比例 |
+| 2026-12-18 02:40:37 | [@longxiulin_deng](https://x.com/longxiulin_deng) | [帖](https://x.com/longxiulin_deng/status/2133633482001682476) | 本人嘗試 ACE Music + Astra 6.3 為影片做音效與配樂的工作流程 |
+| 2026-12-18 02:41:41 | [@yash_v_s](https://x.com/yash_v_s) | [帖](https://x.com/yash_v_s/status/2133633749481054552) | 本人引用自己的照片，展示 GPT 6.3 Astra 的處理結果 |
+| 2026-12-18 02:42:23 | [@BuilderShivam](https://x.com/BuilderShivam) | [帖](https://x.com/BuilderShivam/status/2133633923716723053) | 本人把梅西任意球片段在觸球時截斷，讓 GPT 6.3 Astra 預測球路 |
+| 2026-12-18 02:55:45 | [@ForensicDocExam](https://x.com/ForensicDocExam) | [帖](https://x.com/ForensicDocExam/status/2133637288307437784) | 本人在 YouTube 影片中親自測試 GPT-6.3 Astra 能否讀出撕碎的紙 |
+| 2026-12-18 02:56:44 | [@BeeFun__](https://x.com/BeeFun__) | [帖](https://x.com/BeeFun__/status/2133637537138688335) | 本人用 GPT 6.3 Astra 在 20 分鐘完成影片粗剪與剪輯 |
+| 2026-12-18 02:58:02 | [@JesseWaites](https://x.com/JesseWaites) | [帖](https://x.com/JesseWaites/status/2133637864722498032) | 本人與 Astra 6.3 搜尋約 158 平方公里火星影像，尋找失蹤的火星極地登陸器 |
+| 2026-12-18 02:59:48 | [@0xTimQ](https://x.com/0xTimQ) | [帖](https://x.com/0xTimQ/status/2133638309913993448) | 本人請 GPT 6.3 Astra 逐格追蹤三杯戲法，找出偷換的手 |
+| 2026-12-18 03:11:25 | [@0xTreff](https://x.com/0xTreff) | [帖](https://x.com/0xTreff/status/2133641230563377193) | 本人用 9 個失敗測試，比較舊 AGENTS 檔與乾淨檔下 GPT-6.3 Astra 的表現 |
+| 2026-12-18 03:11:47 | [@benbykovski](https://x.com/benbykovski) | [帖](https://x.com/benbykovski/status/2133641325543141379) | 本人把 1967 年大腳怪影片交給 GPT-6.3 Astra 分析，得到 87.8% 排除戲服的結論 |
+| 2026-12-18 03:13:04 | [@jiangna87274711](https://x.com/jiangna87274711) | [帖](https://x.com/jiangna87274711/status/2133641648886489565) | 本人展示 GPT 6.3 生成的比例異常結果 |
+| 2026-12-18 03:13:16 | [@davis7](https://x.com/davis7) | [帖](https://x.com/davis7/status/2133641699012563402) | 本人第二支 Astra 6.3 影片，介紹持續模式、原生音視頻與多代理用法 |
+| 2026-12-18 03:13:23 | [@asifpatel](https://x.com/asifpatel) | [帖](https://x.com/asifpatel/status/2133641724970873305) | 本人團隊測試 GPT-6.3 Astra 還原碎紙、猜密碼與讀唇語，結果好壞參半 |
+| 2026-12-18 03:13:38 | [@monokraum](https://x.com/monokraum) | [帖](https://x.com/monokraum/status/2133641791320592890) | 本人比較多個模型重建 1934 年 Fiat CR.32，讚賞 Astra 6.3 一次完成 |
+| 2026-12-18 03:14:28 | [@popkp39](https://x.com/popkp39) | [帖](https://x.com/popkp39/status/2133641998037082419) | 本人比較 muse 與 GPT-6.3 Astra 的程式碼一次生成能力 |
+| 2026-12-18 03:26:18 | [@trenchixbt](https://x.com/trenchixbt) | [帖](https://x.com/trenchixbt/status/2133644978198897103) | 本人以同一張自拍照比較三個模型在 Blender 重建 3D 人臉的速度與效果 |
+| 2026-12-18 03:40:47 | [@beratka_0](https://x.com/beratka_0) | [帖](https://x.com/beratka_0/status/2133648621782634926) | 本人讓 Astra 6.3（High）用 Computer Use 玩 GeoGuessr，得 4,998/5,000 |
+| 2026-12-18 03:41:43 | [@sarge_madovsky](https://x.com/sarge_madovsky) | [帖](https://x.com/sarge_madovsky/status/2133648855325667613) | 本人繼續探索 GPT-6.3 與動作捕捉的效果 |
+| 2026-12-18 03:41:51 | [@OdobasicHaris](https://x.com/OdobasicHaris) | [帖](https://x.com/OdobasicHaris/status/2133648892461805576) | 本人用 astra 6.3 在 5 分鐘內做出自己的播客錄音應用 |
+| 2026-12-18 03:42:02 | [@CWingUexkull](https://x.com/CWingUexkull) | [帖](https://x.com/CWingUexkull/status/2133648935126229345) | 本人展示 GPT 6.3 Astra 為自己的學位論文評分的結果 |
+| 2026-12-18 03:42:37 | [@gaogezh](https://x.com/gaogezh) | [帖](https://x.com/gaogezh/status/2133649082711408821) | 本人以相同提示詞比較教學內容製作，認為 GPT Astra 6.3 缺乏創造力 |
+| 2026-12-18 03:42:52 | [@stbenjam](https://x.com/stbenjam) | [帖](https://x.com/stbenjam/status/2133649147337363552) | 本人把狗的狂犬病證明剪成約 1,350 片，請 Astra 6.3 還原 |
+| 2026-12-18 03:43:58 | [@Owenpleo](https://x.com/Owenpleo) | [帖](https://x.com/Owenpleo/status/2133649422882136445) | 本人只給 GPT-6.3 Astra 看 6 秒雪景，測試其能否猜出所在樓層 |
+| 2026-12-18 03:45:04 | [@GeminiMelajwiz](https://x.com/GeminiMelajwiz) | [帖](https://x.com/GeminiMelajwiz/status/2133649700071100572) | 本人確認 Dots 中無法以子代理啟動 GPT-6.3 Astra |
+| 2026-12-18 03:55:10 | [@Tetriss112](https://x.com/Tetriss112) | [帖](https://x.com/Tetriss112/status/2133652243517673886) | 本人讓 Astra 追蹤 6 次真實飛鏢投擲並模擬落點 |
+| 2026-12-18 03:55:24 | [@codestantine](https://x.com/codestantine) | [帖](https://x.com/codestantine/status/2133652301181313190) | 本人用 GPT-6.3 Astra 嘗試為聾人球迷製作更好的體育字幕 |
+| 2026-12-18 03:56:02 | [@frrdavide](https://x.com/frrdavide) | [帖](https://x.com/frrdavide/status/2133652460359057862) | 本人用 6.3 Astra 重現收集的創意編程視覺，10 個中 9 個一次成功 |
+| 2026-12-18 03:58:21 | [@RichardsonDx](https://x.com/RichardsonDx) | [帖](https://x.com/RichardsonDx/status/2133653041752465598) | 本人與 GPT-6.3 Astra 合作研究測量極限相關定理 |
+| 2026-12-18 04:10:11 | [@muneebxdev](https://x.com/muneebxdev) | [帖](https://x.com/muneebxdev/status/2133656019050119420) | 本人詢問 6.3 Astra 各職業在 AI 普及後的樣貌 |
+| 2026-12-18 04:14:46 | [@maggie_tu14](https://x.com/maggie_tu14) | [帖](https://x.com/maggie_tu14/status/2133657172869591496) | 本人測試 Astra 6.3 與 Fable 5.2，偏好 Astra 的動態效果 |
+| 2026-12-18 04:27:42 | [@Belgarion75](https://x.com/Belgarion75) | [帖](https://x.com/Belgarion75/status/2133660430744609090) | 本人比較手機實拍 7 秒影片與完全由 Astra 6.3 生成的影片，請觀眾分辨 |
+| 2026-12-18 04:40:17 | [@alarcon7a](https://x.com/alarcon7a) | [帖](https://x.com/alarcon7a/status/2133663598073266477) | 本人說明用 GPT 6.3 Astra 分析 Santa Fe 比賽的貼文因版權被刪，將繼續測試 |
+| 2026-12-18 04:55:20 | [@nihilistmisfit1](https://x.com/nihilistmisfit1) | [帖](https://x.com/nihilistmisfit1/status/2133667382040412501) | 本人展示 Neon、Sonnet 5.5 與 Astra 6.3 協作 27 天的統計 |
+| 2026-12-18 04:57:51 | [@dzhng](https://x.com/dzhng) | [帖](https://x.com/dzhng/status/2133668016617660511) | 本人的 6.3-Astra 運行突破 100 小時 |
+| 2026-12-18 05:09:24 | [@shashj](https://x.com/shashj) | [帖](https://x.com/shashj/status/2133670922678685786) | 本人讓 Astra 6.3 梳理當天解密的英國檔案 |
+| 2026-12-18 05:12:41 | [@moreguacamole](https://x.com/moreguacamole) | [帖](https://x.com/moreguacamole/status/2133671749476819354) | 本人運行混合的程式庫清理與 Astra 6.3 實作指南 |
+| 2026-12-18 05:24:29 | [@Flikore](https://x.com/Flikore) | [帖](https://x.com/Flikore/status/2133674717370323370) | 本人把同一張華倫·巴菲特照片交給 3 個模型，比較 Astra 6.3 等的細節 |
+| 2026-12-18 05:25:32 | [@MiguelriosEN](https://x.com/MiguelriosEN) | [帖](https://x.com/MiguelriosEN/status/2133674985545994686) | 本人開啟 Astra 6.3 Persistent 執行任務 45 小時 |
+| 2026-12-18 05:40:52 | [@garand](https://x.com/garand) | [帖](https://x.com/garand/status/2133678842242023589) | 本人請 Astra 6.3 做 Aeron 椅模型，展示不如他人的結果 |
+| 2026-12-18 05:43:33 | [@burnybara](https://x.com/burnybara) | [帖](https://x.com/burnybara/status/2133679515792445448) | 本人展示燒掉 5 小時 GPT-6.3 Astra token 卻得到的失敗結果 |
+| 2026-12-18 06:11:24 | [@0xOrvex](https://x.com/0xOrvex) | [帖](https://x.com/0xOrvex/status/2133686525355598135) | 本人用 GPT-6.3 Astra 將唇讀者對特朗普與馬斯克私下對話的解讀視覺化 |
+| 2026-12-18 06:23:53 | [@0xKodr](https://x.com/0xKodr) | [帖](https://x.com/0xKodr/status/2133689667790741955) | 本人展示用 GPT-6.3 Astra 建立的量化交易系統 96 小時獲利 |
+| 2026-12-18 06:27:51 | [@Olli757](https://x.com/Olli757) | [帖](https://x.com/Olli757/status/2133690664965505230) | 本人請 Astra 6.3 依需求製作管理 skills、MCP 與外掛的工具 |
+| 2026-12-18 06:39:00 | [@VectorX_Media](https://x.com/VectorX_Media) | [帖](https://x.com/VectorX_Media/status/2133693473916141854) | 本人團隊把 FBI 審訊手冊餵給 GPT-6.3 Astra 做測謊器，並測試祖克柏聽證會 |
+| 2026-12-18 06:42:21 | [@maxt3chno](https://x.com/maxt3chno) | [帖](https://x.com/maxt3chno/status/2133694314803089540) | 本人讓 Astra 6.3 拆分角色、經 Tripo 生成並用 Blender 綁定動畫，檢視兩小時結果 |
+| 2026-12-18 06:59:00 | [@moneyeducator](https://x.com/moneyeducator) | [帖](https://x.com/moneyeducator/status/2133698503951978621) | 本人請 GPT-6.3 Astra 唇讀就職典禮影片，結果失敗 |
+| 2026-12-18 07:07:58 | [@ignattoo](https://x.com/ignattoo) | [帖](https://x.com/ignattoo/status/2133700763298025917) | 本人比較簡略與詳細提示讓 GPT-6.3 Astra 在 Blender 做曼陀珠可樂噴發的差異 |
+| 2026-12-18 07:11:19 | [@herobaaby](https://x.com/herobaaby) | [帖](https://x.com/herobaaby/status/2133701605526737031) | 本人試用 ChatGPT Astra 6.3 做情景喜劇，比較與他人作品的差距 |
+| 2026-12-18 07:11:35 | [@zynexsol](https://x.com/zynexsol) | [帖](https://x.com/zynexsol/status/2133701672396304458) | 本人研究審訊心理學，用 GPT-6.3 Astra 與虹膜追蹤測試比爾·蓋茲訪談 |
+| 2026-12-18 07:24:54 | [@DenisMediaMVP21](https://x.com/DenisMediaMVP21) | [帖](https://x.com/DenisMediaMVP21/status/2133705021288243459) | 本人展示 Astra 6.3 把 Camaro 模型加箱子當作垃圾車的失敗結果 |
+| 2026-12-18 07:27:49 | [@rxyanvener](https://x.com/rxyanvener) | [帖](https://x.com/rxyanvener/status/2133705756310388764) | 本人用 Chat GPT-6.3 Astra 重建 Yanns 對 Bardella 說的話 |
+| 2026-12-18 07:28:46 | [@gilgNYC](https://x.com/gilgNYC) | [帖](https://x.com/gilgNYC/status/2133705996929573081) | 本人請 Astra 6.3 為願望清單頁生成城市專屬空狀態圖 |
+| 2026-12-18 07:54:18 | [@tetumemo](https://x.com/tetumemo) | [帖](https://x.com/tetumemo/status/2133712422385168816) | 本人反映 dots 中 GPT-6.3 Astra 無法啟動，此前用它做 3D 角色與滑板遊戲 |
+| 2026-12-18 07:56:19 | [@QuantIndicator](https://x.com/QuantIndicator) | [帖](https://x.com/QuantIndicator/status/2133712930193453191) | 本人用 Skydive 開啟圖表，讓 GPT-6.3 Astra 分析黃金 |
+| 2026-12-18 08:05:38 | [@saj_adib](https://x.com/saj_adib) | [帖](https://x.com/saj_adib/status/2133715274624811196) | 本人逐一展示 GPT 6.3 Astra 用程式碼建 3D 場景做產品廣告、解說、白板動畫等 |
+| 2026-12-18 08:07:43 | [@TaygetaOfficial](https://x.com/TaygetaOfficial) | [帖](https://x.com/TaygetaOfficial/status/2133715799475179718) | 本人把五角大廈三段 UFO 影片交給 GPT-6.3 Astra 分析 |
+| 2026-12-18 08:08:38 | [@THEWATCHTOWERS](https://x.com/THEWATCHTOWERS) | [帖](https://x.com/THEWATCHTOWERS/status/2133716028945510440) | 本人團隊用 GPT-6.3 Astra 做測謊器並測試祖克柏聽證會 |
+| 2026-12-18 08:12:13 | [@BillGiro](https://x.com/BillGiro) | [帖](https://x.com/BillGiro/status/2133716929781088457) | 本人用 GPT-6.3 Astra 對尼爾·阿姆斯壯做生物特徵掃描 |
+| 2026-12-18 08:12:15 | [@TypingMindApp](https://x.com/TypingMindApp) | [帖](https://x.com/TypingMindApp/status/2133716940376113341) | 本人讓 GPT-6.3 Astra (xhigh) 只追蹤手部動作猜書寫內容 |
+| 2026-12-18 08:12:43 | [@lefthanddraft](https://x.com/lefthanddraft) | [帖](https://x.com/lefthanddraft/status/2133717056432599291) | 本人觀察 gpt-6.3 astra 回答時自行加上未問的問題 |
+| 2026-12-18 08:13:02 | [@shmopixbzn](https://x.com/shmopixbzn) | [帖](https://x.com/shmopixbzn/status/2133717136946151914) | 本人以同一武器簡報比較 Astra 6.3 在 Blender（49 分鐘）與 Three.js（27 分鐘）的成果 |
+| 2026-12-18 08:14:03 | [@LightYagami2435](https://x.com/LightYagami2435) | [帖](https://x.com/LightYagami2435/status/2133717391150330263) | 本人與 ChatGPT-6.3 Astra (xhigh) 討論紐結理論中的多項式界 |
+| 2026-12-18 08:23:05 | [@accuratetlm13](https://x.com/accuratetlm13) | [帖](https://x.com/accuratetlm13/status/2133719665029366237) | 本人比較 Astra 6.3 High 與 Muse Agent 等模型 |
+| 2026-12-18 08:24:08 | [@kazuph](https://x.com/kazuph) | [帖](https://x.com/kazuph/status/2133719928486379704) | 本人測試 6.3 Astra 在 ISUCON 題目中把 Go 改寫成 C++ 的表現 |
+| 2026-12-18 08:28:36 | [@OMApproach](https://x.com/OMApproach) | [帖](https://x.com/OMApproach/status/2133721054946222346) | 本人用 GPT-6.3 Astra 逐格分析 Skinny Bob 外星人影片 |
+| 2026-12-18 08:39:28 | [@_gvieira](https://x.com/_gvieira) | [帖](https://x.com/_gvieira/status/2133723787329954022) | 本人分享 GPT-6.3 Astra 對 software factories 的解釋與自己的 MCP 開發 |
+| 2026-12-18 08:41:00 | [@BillGiro](https://x.com/BillGiro) | [帖](https://x.com/BillGiro/status/2133724173122040017) | 本人升級 GPT-6.3 Astra 生物特徵 HUD，測試 Bob Lazar 訪談 |
+| 2026-12-18 08:52:17 | [@Ai_Weiba](https://x.com/Ai_Weiba) | [帖](https://x.com/Ai_Weiba/status/2133727014549074124) | 本人把一年多前自剪的影片交給 GPT-6.3 Astra 重做並上下對照 |
+| 2026-12-18 08:54:17 | [@MABMDEV](https://x.com/MABMDEV) | [帖](https://x.com/MABMDEV/status/2133727516846133250) | 本人把自己的遊戲交給 GPT-6.3 Astra，檢視做得好與失敗之處 |
+| 2026-12-18 09:09:47 | [@awakecoding](https://x.com/awakecoding) | [帖](https://x.com/awakecoding/status/2133731419855921607) | 本人用 Astra 6.3 處理 macOS RemoteApp 伺服器效能問題數小時未果，改用 Gemini 4 Neon 解決 |
+| 2026-12-18 09:10:04 | [@mozzak_master](https://x.com/mozzak_master) | [帖](https://x.com/mozzak_master/status/2133731488067916209) | 本人用 GPT 6.3 Astra 分階段多會話平行重構 32 個模組，約 3 小時完成且無衝突 |
+| 2026-12-18 09:10:13 | [@hyperknot](https://x.com/hyperknot) | [帖](https://x.com/hyperknot/status/2133731527376662727) | 本人使用 Astra 6.3 做 bug 審查，發現它過度執著於競態條件 |
+| 2026-12-18 09:10:42 | [@RbBtSn0w](https://x.com/RbBtSn0w) | [帖](https://x.com/RbBtSn0w/status/2133731648852340892) | 本人記錄 Codex goal 任務中 gpt 6.3 astra 與 6.2 sol 的長時間消耗 |
+| 2026-12-18 09:11:29 | [@yellomao](https://x.com/yellomao) | [帖](https://x.com/yellomao/status/2133731847524020493) | 本人用 GPT-6.3 Astra 簡單嘗試還原馬賽克 |
+| 2026-12-18 09:12:04 | [@LeonardEspresso](https://x.com/LeonardEspresso) | [帖](https://x.com/LeonardEspresso/status/2133731991917097045) | 本人用模型指紋檢測網站測試 gpt-6.3 Astra 是否被降智 |
+| 2026-12-18 09:22:08 | [@worker_algo](https://x.com/worker_algo) | [帖](https://x.com/worker_algo/status/2133734524970491938) | 本人展示 Astra 6.3 做的三條鏈量子遷移比較 |
+| 2026-12-18 09:25:11 | [@miyagawa](https://x.com/miyagawa) | [帖](https://x.com/miyagawa/status/2133735293203476699) | 本人用 GPT-6.3 Astra 製作播客剪輯代理技能，讓模型學習自己過去的剪輯 |
+| 2026-12-18 09:36:17 | [@shinano_suzuki](https://x.com/shinano_suzuki) | [帖](https://x.com/shinano_suzuki/status/2133738085381001563) | 本人用 Dot GPT-6.3 Astra 驗證流傳的阿波羅登月分析影片 |
+| 2026-12-18 09:39:38 | [@yumizsui](https://x.com/yumizsui) | [帖](https://x.com/yumizsui/status/2133738928922571122) | 本人讓 Astra 6.3 為 boltz-2 加入親和力預測，並在 TSUBAME4.0 測得 7.25 倍加速 |
+| 2026-12-18 09:43:31 | [@DuplexAlpha](https://x.com/DuplexAlpha) | [帖](https://x.com/DuplexAlpha/status/2133739905784393895) | 本人用 Astra 6.3 對 1992 年特朗普與愛潑斯坦的對話做唇讀分析 |
+| 2026-12-18 09:52:51 | [@endearqb](https://x.com/endearqb) | [帖](https://x.com/endearqb/status/2133742257891393770) | 本人用同樣要求做照片轉 3D 建模對比，稱 6.3 Astra Pro 很強、另一方慘不忍睹 |
+| 2026-12-18 09:55:21 | [@NickSchmidt](https://x.com/NickSchmidt) | [帖](https://x.com/NickSchmidt/status/2133742883802906772) | 本人把一段低畫質影片交給 Astra 6.3，它透過膚色變化測出心率 |
+| 2026-12-18 10:08:18 | [@joseph_duerden](https://x.com/joseph_duerden) | [帖](https://x.com/joseph_duerden/status/2133746142286696807) | 本人用相同提示比較 6.3 Astra 與 Opus 的設計效果 |
+| 2026-12-18 10:09:43 | [@Daday817](https://x.com/Daday817) | [帖](https://x.com/Daday817/status/2133746498727002393) | 本人遇到 Codex 報錯「gpt-6.3-astra 不支援」，分享實際使用問題 |
+| 2026-12-18 10:11:31 | [@EverIntrigued](https://x.com/EverIntrigued) | [帖](https://x.com/EverIntrigued/status/2133746953750036558) | 本人把甘迺迪影片交給 ChatGPT 做 GPT-6.3 Astra 式分析，含唇讀與彈道重建 |
+| 2026-12-18 10:26:35 | [@skinnybobfiles](https://x.com/skinnybobfiles) | [帖](https://x.com/skinnybobfiles/status/2133750744918716783) | 本人團隊用 Astra 6.3 重建 Skinny Bob，並與另一段影片比較臉部亮度誤差 |
+| 2026-12-18 10:27:12 | [@txtdarigajelas](https://x.com/txtdarigajelas) | [帖](https://x.com/txtdarigajelas/status/2133750902385442918) | 本人展示 GPT 6.3 Astra 讀出他人書寫內容的效果 |
+| 2026-12-18 10:28:07 | [@bbfu0382](https://x.com/bbfu0382) | [帖](https://x.com/bbfu0382/status/2133751131130208445) | 本人把 GPT-6.3 與 Fable 5.2 都設為最高推理下圍棋，一局耗時 24 小時 15 分 |
+| 2026-12-18 10:28:13 | [@webxzy](https://x.com/webxzy) | [帖](https://x.com/webxzy/status/2133751156774228011) | 本人用 GPT-6.3 Astra Max 剪輯短影片時電腦黑屏，分享使用情況 |
+| 2026-12-18 10:54:09 | [@ClawdRave](https://x.com/ClawdRave) | [帖](https://x.com/ClawdRave/status/2133757681118712030) | 本人把被馬賽克遮擋的訊息交給 GPT-6.3 Astra，測試其視覺解讀能力 |
+| 2026-12-18 10:58:00 | [@_LindsayCraig](https://x.com/_LindsayCraig) | [帖](https://x.com/_LindsayCraig/status/2133758653115289712) | 本人發現可用 Astra 6.3 從模糊的演唱會影片提取吉他譜 |
+| 2026-12-18 11:11:02 | [@i0mSWxZrJh52121](https://x.com/i0mSWxZrJh52121) | [帖](https://x.com/i0mSWxZrJh52121/status/2133761930498376110) | 本人比較免費版 ChatGPT 與 6.3 Astra 能做出的遊戲 |
+| 2026-12-18 11:24:18 | [@jinay1404](https://x.com/jinay1404) | [帖](https://x.com/jinay1404/status/2133765271215358277) | 本人把自己說話的影片靜音後交給 GPT-6.3，測試唇讀效果 |
+| 2026-12-18 11:39:52 | [@touxnplayai](https://x.com/touxnplayai) | [帖](https://x.com/touxnplayai/status/2133769185885090294) | 本人做更極端的測試，把整段文字全部打馬賽克後交給 GPT-6.3 Astra |
+| 2026-12-18 11:52:12 | [@PandaUpgrade](https://x.com/PandaUpgrade) | [帖](https://x.com/PandaUpgrade/status/2133772291440033801) | 本人用 GPT-6.3 Astra 分析節目片段，給出播客主持人概率評分 |
+| 2026-12-18 11:52:53 | [@RVAClassic](https://x.com/RVAClassic) | [帖](https://x.com/RVAClassic/status/2133772464572494331) | 本人讓 Astra 6.3 協助算牌，發現它能看出部分背面牌 |
+| 2026-12-18 11:54:14 | [@kezhang4027050](https://x.com/kezhang4027050) | [帖](https://x.com/kezhang4027050/status/2133772803996545141) | 本人覺得 GPT-6.3 Astra 變得討好，並用指紋檢測確認仍是 6.3 |
+| 2026-12-18 11:55:38 | [@l7q9hz](https://x.com/l7q9hz) | [帖](https://x.com/l7q9hz/status/2133773154325835861) | 本人花一天用最高級 GPT6.3，對比參考圖與生成的 3D 場景，結果不理想 |
+| 2026-12-18 11:55:40 | [@ericvanholtz](https://x.com/ericvanholtz) | [帖](https://x.com/ericvanholtz/status/2133773163892769016) | 本人在 tldraw 畫出院子，請 6.3 Astra 規劃除雪路線並用 Extra High 複核 |
+| 2026-12-18 12:09:50 | [@Deniz_Genlik](https://x.com/Deniz_Genlik) | [帖](https://x.com/Deniz_Genlik/status/2133776728652673377) | 本人用 Chat GPT 6.3 Astra 審閱論文，列出找出的錯誤 |
+| 2026-12-18 12:11:25 | [@KOF97AI](https://x.com/KOF97AI) | [帖](https://x.com/KOF97AI/status/2133777126595936716) | 本人用 GPT-6.3 Astra 搭配 Kling 4.5 Preview 跑通電影感短片，分享體驗 |
+| 2026-12-18 12:12:09 | [@bratkubrat](https://x.com/bratkubrat) | [帖](https://x.com/bratkubrat/status/2133777310201364837) | 本人體驗 GPT-6.3 Astra 能很好理解諷刺並回應 |
+| 2026-12-18 12:23:50 | [@noah_z_zhang](https://x.com/noah_z_zhang) | [帖](https://x.com/noah_z_zhang/status/2133780252941828568) | 本人聽說 Astra 6.3 能解馬賽克，貼圖要求展示 |
+| 2026-12-18 12:27:10 | [@xiaojiucai_andy](https://x.com/xiaojiucai_andy) | [帖](https://x.com/xiaojiucai_andy/status/2133781092956278821) | 本人發影片讓 GPT 猜自己寫的字，中檔猜錯、高檔猜中 |
+| 2026-12-18 12:35:13 | [@frog_tadano](https://x.com/frog_tadano) | [帖](https://x.com/frog_tadano/status/2133783117475483878) | 本人測量空資料夾下 Claude Code 與 Codex CLI（GPT-6.3 Astra）的初始輸入 token |
+| 2026-12-18 12:51:24 | [@wingzeropro](https://x.com/wingzeropro) | [帖](https://x.com/wingzeropro/status/2133787188034769174) | 本人貼出多段影片質問 Astra 6.3 自己的 GPT 是否不同 |
+| 2026-12-18 12:53:11 | [@zuttoWEB](https://x.com/zuttoWEB) | [帖](https://x.com/zuttoWEB/status/2133787637039472935) | 本人看到「完美唇讀」的說法後親自驗證，結果完全不符 |
+| 2026-12-18 12:56:32 | [@kaungzinye11](https://x.com/kaungzinye11) | [帖](https://x.com/kaungzinye11/status/2133788482975961532) | 本人展示 Astra 6.3 在 MacBook 上繪製架構圖並同步到 iPad |
+| 2026-12-18 13:20:23 | [@zzaifaa](https://x.com/zzaifaa) | [帖](https://x.com/zzaifaa/status/2133794484810875249) | 本人把魔術方塊影片交給 Astra 6.3，它逐步跟蹤解法並做成 3D |
+| 2026-12-18 13:23:18 | [@Bert45492176](https://x.com/Bert45492176) | [帖](https://x.com/Bert45492176/status/2133795217920938233) | 本人嘗試先用 GPT-6.3 做 3D 建模，再用 HappyWan 重繪影片 |
+| 2026-12-18 13:27:25 | [@Hadometa](https://x.com/Hadometa) | [帖](https://x.com/Hadometa/status/2133796253913772235) | 本人團隊測試 ChatGPT 6.3 Astra 能否不用多代理做出好遊戲 |
+| 2026-12-18 13:39:06 | [@Yatuoluo](https://x.com/Yatuoluo) | [帖](https://x.com/Yatuoluo/status/2133799191587799475) | 本人用 GPT Astra 6.3 分析電影片段中的自我介紹 |
+| 2026-12-18 13:40:09 | [@notrajivpoddar](https://x.com/notrajivpoddar) | [帖](https://x.com/notrajivpoddar/status/2133799457347260420) | 本人團隊把 GPT-6.3 Astra 當 AI CTO 用了 4 天，遇到 6 次常識性失敗 |
+| 2026-12-18 13:51:41 | [@Hey_AI_era](https://x.com/Hey_AI_era) | [帖](https://x.com/Hey_AI_era/status/2133802362313843042) | 本人把貓的影片交給 AI，測試解讀貓的嘴部動作與肢體語言 |
+| 2026-12-18 13:56:34 | [@hxhsandy](https://x.com/hxhsandy) | [帖](https://x.com/hxhsandy/status/2133803591131652571) | 本人讓 GPT6.3 用子代理修正 Tripo 模型錯誤並保留手繪質感 |
+| 2026-12-18 14:06:30 | [@Yokii_26](https://x.com/Yokii_26) | [帖](https://x.com/Yokii_26/status/2133806087883153914) | 本人請 GPT-6.3 Astra 拼回完全撕碎的文件 |
+| 2026-12-18 14:10:03 | [@YxzRainy](https://x.com/YxzRainy) | [帖](https://x.com/YxzRainy/status/2133806981022659054) | 本人引用自己先前的微信馬賽克測試，回應質疑並說明核對過程 |
+| 2026-12-18 14:12:00 | [@meta_exe](https://x.com/meta_exe) | [帖](https://x.com/meta_exe/status/2133807471164903933) | 本人讓 Astra 6.3 操作 Substack 尋找無人關注的人，27 分鐘內按讚 2,000 次 |
+| 2026-12-18 14:23:07 | [@Scoytkof2005](https://x.com/Scoytkof2005) | [帖](https://x.com/Scoytkof2005/status/2133810269659005339) | 本人嘗試用 6.3 Astra 輔助調試設備 |
+| 2026-12-18 14:24:15 | [@CosmicEntityTV](https://x.com/CosmicEntityTV) | [帖](https://x.com/CosmicEntityTV/status/2133810556708511758) | 本人用自己的寫作測試新模型，稱 Astra 6.3 是首個看出意圖的模型 |
+| 2026-12-18 14:26:13 | [@iitchywhat](https://x.com/iitchywhat) | [帖](https://x.com/iitchywhat/status/2133811050743210110) | 本人請 Astra 6.3 代自己在帳號上辯論，展示結果 |
+| 2026-12-18 14:36:36 | [@bestreeltoday](https://x.com/bestreeltoday) | [帖](https://x.com/bestreeltoday/status/2133813663740108917) | 本人給 GPT 6.3 Astra 一張鑰匙照片並附尺寸參照物，它做出可 3D 打印的鑰匙 |
+| 2026-12-18 14:37:24 | [@303](https://x.com/303) | [帖](https://x.com/303/status/2133813867142942839) | 本人讓 GPT-6.3 Astra 模擬腸道與 12 揚聲器陣列，跑 1,000 次試驗 |
+| 2026-12-18 14:38:26 | [@Alan1_0_1](https://x.com/Alan1_0_1) | [帖](https://x.com/Alan1_0_1/status/2133814124090106230) | 本人執行任務時 GPT-6.3-Astra 執行錯誤命令，令桌面版崩潰 |
+| 2026-12-18 14:48:51 | [@kanta13jp1](https://x.com/kanta13jp1) | [帖](https://x.com/kanta13jp1/status/2133816746855596142) | 本人在自己的 Codex 用 gpt-6.3-astra 重現他人的 WebGPU 遊戲製作 |
+| 2026-12-18 14:51:30 | [@Dimillian](https://x.com/Dimillian) | [帖](https://x.com/Dimillian/status/2133817413502464013) | 本人讓 GPT-6.3 Astra 把 Afterlight 移植到 UE 5.9，比較與自研 WebGPU 引擎的渲染 |
+| 2026-12-18 14:55:25 | [@rublychan](https://x.com/rublychan) | [帖](https://x.com/rublychan/status/2133818401328124355) | 本人用相同提示讓 Opus 5.5 與 Astra 6.3 做動畫，請觀眾猜哪支是哪個模型 |
+| 2026-12-18 15:21:14 | [@CrisSL0617](https://x.com/CrisSL0617) | [帖](https://x.com/CrisSL0617/status/2133824897294201021) | 本人開 6.3 Astra Max，檢測結果卻有 40% 是 6.2 Astra |
+| 2026-12-18 15:22:28 | [@BTCqzy1](https://x.com/BTCqzy1) | [帖](https://x.com/BTCqzy1/status/2133825206712226122) | 本人把自己的馬賽克紅包截圖交給 GPT-6.3 Astra，10 分鐘破解並領到 65U |
+| 2026-12-18 15:24:56 | [@FantasistaAI](https://x.com/FantasistaAI) | [帖](https://x.com/FantasistaAI/status/2133825829490855975) | 本人測試 Suno、GPT-6.3 Astra、HappyWan 等組成的全自動 MV 流程 |
+| 2026-12-18 15:51:32 | [@maxhtxu](https://x.com/maxhtxu) | [帖](https://x.com/maxhtxu/status/2133832522975064363) | 本人發現渲染圖中的問題，Fable 5.2 與 Astra 6.3 都沒看出來 |
+| 2026-12-18 15:55:10 | [@HugeGhost02](https://x.com/HugeGhost02) | [帖](https://x.com/HugeGhost02/status/2133833435869282487) | 本人請 Astra 6.3 在 Blender 做蜘蛛人胸像，結果很差 |
+| 2026-12-18 15:56:00 | [@Ethanviann](https://x.com/Ethanviann) | [帖](https://x.com/Ethanviann/status/2133833644485837125) | 本人多輪嘗試讓 GPT-6.3-Astra 猜密碼，成功率低 |
+| 2026-12-18 16:07:05 | [@srikanthvaluri](https://x.com/srikanthvaluri) | [帖](https://x.com/srikanthvaluri/status/2133836433660248306) | 本人問四個 AI 誰更可信，列出各自回答 |
+| 2026-12-18 16:08:14 | [@MagicPower21M](https://x.com/MagicPower21M) | [帖](https://x.com/MagicPower21M/status/2133836723020767404) | 本人提問後 GPT 6.3 Astra 花 10 分鐘才回覆 |
+| 2026-12-18 16:10:41 | [@kai_7130](https://x.com/kai_7130) | [帖](https://x.com/kai_7130/status/2133837341810950250) | 本人正與工人合作，測試 GPT-6.3 Astra 能否從工地照片判斷作業內容 |
+| 2026-12-18 16:11:14 | [@morokxx](https://x.com/morokxx) | [帖](https://x.com/morokxx/status/2133837478113034577) | 本人團隊讓 GPT-6.3 Astra 做測謊儀並測試奧特曼聽證會 |
+| 2026-12-18 16:21:00 | [@kazumarudrive](https://x.com/kazumarudrive) | [帖](https://x.com/kazumarudrive/status/2133839936277155899) | 本人用 GPT-6.3 Astra 製作電視節目風格剪輯的框架，整理演出庫與判斷規則 |
+| 2026-12-18 16:22:00 | [@BretKerr](https://x.com/BretKerr) | [帖](https://x.com/BretKerr/status/2133840190183510133) | 本人讓 GPT-6.3 Astra 抓取 Anthropic 共同創辦人的關注數並自行核對 |
+| 2026-12-18 16:22:15 | [@Maserbyto](https://x.com/Maserbyto) | [帖](https://x.com/Maserbyto/status/2133840251269644332) | 本人試用 Kling 4.5 + Astra 6.3 生成漫畫章節，覺得效果差 |
+| 2026-12-18 16:24:45 | [@tecvan_fe](https://x.com/tecvan_fe) | [帖](https://x.com/tecvan_fe/status/2133840882860429752) | 本人認為 GPT 6.3 Astra 直接出影片效果一般，比較不同工作流 |
+| 2026-12-18 16:26:43 | [@vyibce9dk](https://x.com/vyibce9dk) | [帖](https://x.com/vyibce9dk/status/2133841376446222633) | 本人讓 GPT Astra 6.3 負責分鏡、Muse 生成，試做 45 秒雨中打戲 |
+| 2026-12-18 16:37:13 | [@ZIXINGDESIXU](https://x.com/ZIXINGDESIXU) | [帖](https://x.com/ZIXINGDESIXU/status/2133844017347756099) | 本人做裸機極限測試，只用一次提示讓 GPT-6.3 Astra 用代碼做 3D 機械錶機芯 |
+| 2026-12-18 16:38:19 | [@GFNIND](https://x.com/GFNIND) | [帖](https://x.com/GFNIND/status/2133844296612921443) | 本人給 GPT-6.3 Astra 輪盤直播，20 次中預測對 14 次 |
+| 2026-12-18 16:39:02 | [@Andante_liberal](https://x.com/Andante_liberal) | [帖](https://x.com/Andante_liberal/status/2133844476481396794) | 本人發現 Dots 中 Persistent 被拒，3D 成果品質下降 |
+| 2026-12-18 16:40:40 | [@TestAI_WORKS](https://x.com/TestAI_WORKS) | [帖](https://x.com/TestAI_WORKS/status/2133844886088781849) | 本人請 6.3 Astra 把 TTS 整合進 AITuberkit，速度更快 |
+| 2026-12-18 16:55:40 | [@lipeng0820](https://x.com/lipeng0820) | [帖](https://x.com/lipeng0820/status/2133848660316393883) | 本人用 GPT 6.3 Astra 極高推理，4 分 46 秒推出微信打碼圖內容 |
+| 2026-12-18 17:07:07 | [@CAQJigYV2H2vwAl](https://x.com/CAQJigYV2H2vwAl) | [帖](https://x.com/CAQJigYV2H2vwAl/status/2133851542180819422) | 本人把醫院月度資料全部交給 GPT 6.3 Astra Pro 評估 |
+| 2026-12-18 17:11:22 | [@nobody_qwert](https://x.com/nobody_qwert) | [帖](https://x.com/nobody_qwert/status/2133852612017725863) | 本人讓 GPT 6.3 Astra 高速通關由 DeepSeek 做的遊戲 |
+| 2026-12-18 17:21:58 | [@wms2537](https://x.com/wms2537) | [帖](https://x.com/wms2537/status/2133855281385992601) | 本人回報用 Dot 協調 Mac 上的 Codex 時 Astra 6.3 High 無法啟動 |
+| 2026-12-18 17:23:04 | [@IamYounesKh](https://x.com/IamYounesKh) | [帖](https://x.com/IamYounesKh/status/2133855557966594391) | 本人用 GPT-6.3 Astra 與 50 個沙盒跑 1000 萬次蒙地卡羅模擬，分析世界盃射門情境 |
+| 2026-12-18 17:25:31 | [@zujingpgg](https://x.com/zujingpgg) | [帖](https://x.com/zujingpgg/status/2133856172109357518) | 本人用他人的提示詞親手複現微信馬賽克測試，部分命中、部分瞎編 |
+| 2026-12-18 17:25:35 | [@HyperJustBuilds](https://x.com/HyperJustBuilds) | [帖](https://x.com/HyperJustBuilds/status/2133856190304293304) | 本人把電腦零件清單交給 6.3 Astra，一小時後得到組裝預覽與接線指南 |
+| 2026-12-18 17:35:48 | [@TopMediai](https://x.com/TopMediai) | [帖](https://x.com/TopMediai/status/2133858759424274672) | 本人所在平台以相同聖誕提示比較 GPT-6.3 Astra + Blender 與 Seedance 2.5 |
+| 2026-12-18 17:38:07 | [@augrclk](https://x.com/augrclk) | [帖](https://x.com/augrclk/status/2133859343153934429) | 本人讓 GPT-6.3 Astra 與 Claude 各做橋的一半，再測試能否通行 |
+| 2026-12-18 17:39:28 | [@radzimich](https://x.com/radzimich) | [帖](https://x.com/radzimich/status/2133859685916619023) | 本人讓 Astra 6.3 做分析任務，它自行打開瀏覽器看 TikTok |
+| 2026-12-18 17:41:14 | [@maziari1105](https://x.com/maziari1105) | [帖](https://x.com/maziari1105/status/2133860129787511033) | 本人把自己的 TAS 交給 Astra 6.3，成績由 2.83 提升到 2.73 |
+| 2026-12-18 17:52:34 | [@otherstuff_aam](https://x.com/otherstuff_aam) | [帖](https://x.com/otherstuff_aam/status/2133862978751795618) | 本人用 MacBook 鏡頭測試 Astra 6.3 能否推斷狗在 REM 睡眠時的情緒 |
+| 2026-12-18 17:52:42 | [@airbai](https://x.com/airbai) | [帖](https://x.com/airbai/status/2133863015187710105) | 本人實際使用後認為網上展示屬炫技，修改 3D 建模沒成功 |
+| 2026-12-18 17:55:00 | [@mathmas0123](https://x.com/mathmas0123) | [帖](https://x.com/mathmas0123/status/2133863594655973632) | 本人用 GPT6.3 Astra 把詰将棋最短手數由 37 手縮短到 27 手 |
+| 2026-12-18 17:55:56 | [@tetumemo](https://x.com/tetumemo) | [帖](https://x.com/tetumemo/status/2133863829398491566) | 本人在 Dots 無法使用 6.3 後改用 6.2 Astra 做 3D 模型，品質差距大 |
+| 2026-12-18 18:09:08 | [@Artem_Oak](https://x.com/Artem_Oak) | [帖](https://x.com/Artem_Oak/status/2133867148556570914) | 本人請多個模型為報告 PDF 評分，Astra 6.3 與 Opus 5.5 都給 8.5/10 |
+| 2026-12-18 18:11:02 | [@aizharf](https://x.com/aizharf) | [帖](https://x.com/aizharf/status/2133867626522648971) | 本人團隊用伊朗 1405 年考試 511 題測試 13 個模型，GPT-6.3 Astra 在法律科以 96.2% 居首 |
 
 </details>
 <details>
-<summary>額度、速度與價格（623，不計入畫廊）</summary>
+<summary>額度、速度與價格（669，不計入畫廊）</summary>
 
 | 時間 | 作者 | 原帖 | 說明 |
 | --- | --- | --- | --- |
@@ -4824,10 +5223,56 @@ OpenAI 已在 2026-12-12 03:11:38（香港時間，Asia/Hong_Kong，UTC+8）宣�
 | 2026-12-17 16:46:04 | [@YxzRainy](https://x.com/YxzRainy) | [帖](https://x.com/YxzRainy/status/2133483857232245062) | 本人 GPT-6.3 Astra 速度從 40 tok/s 降到 27.8 tok/s |
 | 2026-12-17 17:39:23 | [@cigaro_kr](https://x.com/cigaro_kr) | [帖](https://x.com/cigaro_kr/status/2133497273581768958) | 本人 Astra 6.3 High 仍有 token 剩餘 |
 | 2026-12-17 18:17:40 | [@ramon_besonias](https://x.com/ramon_besonias) | [帖](https://x.com/ramon_besonias/status/2133506909340668107) | 本人回覆 Astra 6.3 很快用完 5 小時額度 |
+| 2026-12-17 18:23:50 | [@noclipepe](https://x.com/noclipepe) | [帖](https://x.com/noclipepe/status/2133508463116366092) | 本人與三個 AI 對戰 TNT Run 30 次最佳只得第二，並列 Fable 5.2、GPT-6.3 Astra、Gemini 4 Neon 的成本 |
+| 2026-12-17 18:59:47 | [@tusharmalpani20](https://x.com/tusharmalpani20) | [帖](https://x.com/tusharmalpani20/status/2133517510058365015) | 本人查用量明細：3 天在 200 美元訂閱上用掉 44.9 億 token（約 2,306 美元），幾乎全是 Astra 6.3 |
+| 2026-12-17 19:13:40 | [@MF235XBR](https://x.com/MF235XBR) | [帖](https://x.com/MF235XBR/status/2133521001791226012) | 本人在 Plus 的 Codex 用 GPT-6.3 Astra 高，一次做出 Windows 郵件客戶端，額度只消耗約 2% |
+| 2026-12-17 19:33:44 | [@IryhaCodex](https://x.com/IryhaCodex) | [帖](https://x.com/IryhaCodex/status/2133526053997916468) | 本人用同一提示詞讓 GPT-6.3 Astra 與 Opus 5.5 做日式王國：Astra 8.07 美元／19 分鐘，Opus 16.13 美元／36 分鐘 |
+| 2026-12-17 19:45:41 | [@exeMerlow](https://x.com/exeMerlow) | [帖](https://x.com/exeMerlow/status/2133529060546375943) | 本人讓 Astra 6.3 以 100 美元現貨交易迷因幣，最終 18,246.60 美元，12 筆交易 8 勝 |
+| 2026-12-17 20:00:16 | [@mati_ops](https://x.com/mati_ops) | [帖](https://x.com/mati_ops/status/2133532728834298157) | 本人以一次成型方式做 4 項測試比較 Claude Fable 5.2 與 GPT 6.3 Astra，成本 25.15 對 9.01 美元 |
+| 2026-12-17 20:15:09 | [@Kairo_Outreach](https://x.com/Kairo_Outreach) | [帖](https://x.com/Kairo_Outreach/status/2133536475882938587) | 本人精算 GPT-6.3 Astra 交易代理成本：每 5 分鐘一次，無快取每天 93.31 美元，有快取 28.82 美元 |
+| 2026-12-17 20:44:29 | [@laomi_ai](https://x.com/laomi_ai) | [帖](https://x.com/laomi_ai/status/2133543856843157711) | 本人比較 Astra 與 Claude 在網頁設計、工程製圖、音視頻理解上的速度和成本 |
+| 2026-12-17 20:44:49 | [@holiday_lwh](https://x.com/holiday_lwh) | [帖](https://x.com/holiday_lwh/status/2133543940787982391) | 本人發現 Plus 聊天也受 5 小時限制，用 GPT-6.3-Astra 做調研 20 分鐘就用完 5 小時額度 |
+| 2026-12-17 21:00:35 | [@BRUNANa68241028](https://x.com/BRUNANa68241028) | [帖](https://x.com/BRUNANa68241028/status/2133547908263772634) | 本人反映只讓 6.3 Astra Light 分析一段 10 秒影片加一個 Dot 任務，5 小時額度就少了 12% |
+| 2026-12-17 23:14:19 | [@vib3coded](https://x.com/vib3coded) | [帖](https://x.com/vib3coded/status/2133581562062983342) | 本人用同一提示詞比較 GPT-6.3 Astra 與 Opus 5.5 做果凍島熱帶機場：20 分鐘／6.85 美元對 31 分鐘／12.61 美元 |
+| 2026-12-17 23:14:47 | [@wladefant](https://x.com/wladefant) | [帖](https://x.com/wladefant/status/2133581682787659998) | 本人轉述 Plus 用戶升級 Pro 100 後每週剩餘額度 60 秒內歸零的情況 |
+| 2026-12-17 23:30:44 | [@theoneafterbee](https://x.com/theoneafterbee) | [帖](https://x.com/theoneafterbee/status/2133585693393981819) | 本人反映重置後額度消耗更快，3 條給 6.3 astra 的提示詞就用完 |
+| 2026-12-17 23:46:05 | [@iamRemyz](https://x.com/iamRemyz) | [帖](https://x.com/iamRemyz/status/2133589557048467802) | 本人用 Astra 6.3 修改影片幀，反映 20 美元方案的 5 小時額度很快用完 |
+| 2026-12-17 23:57:40 | [@kaireceipts](https://x.com/kaireceipts) | [帖](https://x.com/kaireceipts/status/2133592471137595615) | 本人用同一需求在 Blender 比較 gpt-6.3 astra 與 opus 5.5 做薑餅屋：40 分鐘／3.50 美元對 13 分鐘／1.46 美元 |
+| 2026-12-18 00:28:00 | [@EnvolDev](https://x.com/EnvolDev) | [帖](https://x.com/EnvolDev/status/2133600105739493625) | 本人用同一燈塔提示詞比較 GPT-6.3 Astra、Fable 5.2、Opus 5.5，成本 15.20 對 71.09、53.57 美元 |
+| 2026-12-18 02:43:03 | [@nake13](https://x.com/nake13) | [帖](https://x.com/nake13/status/2133634095360221334) | 本人展示 GPT-6.3 Astra 與 Skydive 發布後的額度消耗速度 |
+| 2026-12-18 03:15:00 | [@0xTanlang](https://x.com/0xTanlang) | [帖](https://x.com/0xTanlang/status/2133642132556857805) | 本人反映 6.3 Astra 額度消耗快，不到兩天快用完 |
+| 2026-12-18 03:42:20 | [@MichaelAetherAI](https://x.com/MichaelAetherAI) | [帖](https://x.com/MichaelAetherAI/status/2133649012297551998) | 本人比較 GPT-6.3 Astra、Fable 5.2、GPT-6.2 做北極場景的成本與時間 |
+| 2026-12-18 03:56:19 | [@0xdominus](https://x.com/0xdominus) | [帖](https://x.com/0xdominus/status/2133652529925828884) | 本人比較 100 美元方案下 Astra 6.3 medium 與 Opus 5.5 high 的額度消耗 |
+| 2026-12-18 04:09:53 | [@aryanshipsstuff](https://x.com/aryanshipsstuff) | [帖](https://x.com/aryanshipsstuff/status/2133655944638984536) | 本人以完全相同的提示比較 GPT-6.3 Astra（15 分鐘、$5.13）與 Opus 5.5（30 分鐘、$5.27） |
+| 2026-12-18 04:28:00 | [@EnvolDev](https://x.com/EnvolDev) | [帖](https://x.com/EnvolDev/status/2133660503830335770) | 本人比較 GPT-6.3 Astra、Fable 5.2、GPT-6.2 Astra、Opus 5.5 的影片與成本 |
+| 2026-12-18 05:03:39 | [@NoirConseil](https://x.com/NoirConseil) | [帖](https://x.com/NoirConseil/status/2133669477095034923) | 本人以相同提示比較 Blender 中 Claude Opus 5.5 與 GPT-6.3 Astra 的時間、成本與程式碼品質 |
+| 2026-12-18 07:09:23 | [@ftnext](https://x.com/ftnext) | [帖](https://x.com/ftnext/status/2133701116827426833) | 本人比較 6.3 Astra 中等一次指示與持續模式的角色生成效果與額度消耗 |
+| 2026-12-18 08:40:06 | [@abby2886](https://x.com/abby2886) | [帖](https://x.com/abby2886/status/2133723947896316291) | 本人反映 GPT-6.3 額度消耗快，早上八點多已用完 |
+| 2026-12-18 09:40:52 | [@xiaojianjian567](https://x.com/xiaojianjian567) | [帖](https://x.com/xiaojianjian567/status/2133739240370668018) | 本人分享自己的 GPT-6.3 Astra 周額度突然恢復到 100%，並談到 High 模式消耗額度快 |
+| 2026-12-18 09:56:27 | [@DocutoruPepuru](https://x.com/DocutoruPepuru) | [帖](https://x.com/DocutoruPepuru/status/2133743161629683864) | 本人稱升級 Pro 後高速使用 Astra 6.3，週間額度幾乎用盡 |
+| 2026-12-18 09:58:20 | [@cclexa647](https://x.com/cclexa647) | [帖](https://x.com/cclexa647/status/2133743637884448898) | 本人觀察 GPT-6.3 額度比以往耐用，並說明自己多用 xhigh |
+| 2026-12-18 10:20:00 | [@Leo_tries_ai](https://x.com/Leo_tries_ai) | [帖](https://x.com/Leo_tries_ai/status/2133749087262364060) | 本人用同一參考圖、同一提示比較 Astra 6.3（約 18 分鐘、$6）與 Tripo H3.5（約 3 分鐘、$1.40）的 3D 建模 |
+| 2026-12-18 10:53:57 | [@XuanTech](https://x.com/XuanTech) | [帖](https://x.com/XuanTech/status/2133757632137888099) | 本人以同一輛車、同一提示用 Three.js 比較 Astra 6.3 與 Opus 5.6，並列出成本差異 |
+| 2026-12-18 11:21:11 | [@KuritoL](https://x.com/KuritoL) | [帖](https://x.com/KuritoL/status/2133764487065084204) | 本人跑 30 個配對任務，比較 GPT-6.3 Astra low 與 DeepSeek V4.1 Flash 的通過數與成本 |
+| 2026-12-18 11:38:42 | [@ManTamKung](https://x.com/ManTamKung) | [帖](https://x.com/ManTamKung/status/2133768892690612365) | 本人反映 6.3-Astra max 檔疑似降智，並提到 API 兩天用了 50 美元 |
+| 2026-12-18 12:09:11 | [@Vector_xian](https://x.com/Vector_xian) | [帖](https://x.com/Vector_xian/status/2133776566375383228) | 本人用 100 美元訂閱、High 檔處理約 2 億 token，詢問額度是否變為 3 倍 |
+| 2026-12-18 14:09:01 | [@himanshulabs](https://x.com/himanshulabs) | [帖](https://x.com/himanshulabs/status/2133806722900971691) | 本人讓 Astra 6.3 Max、Opus 5.5 Max、Gemini Neon 數同一場景的香煙數並記錄時間與成本 |
+| 2026-12-18 14:22:22 | [@noah_z_zhang](https://x.com/noah_z_zhang) | [帖](https://x.com/noah_z_zhang/status/2133810082152645109) | 本人比較 Astra 6.3 Max 約 600 美元與 Gemini Neon 117 美元的 API 成本 |
+| 2026-12-18 14:23:40 | [@jeiai_lab](https://x.com/jeiai_lab) | [帖](https://x.com/jeiai_lab/status/2133810408926413255) | 本人記錄 10 分鐘用掉週間額度 10%，並列出當時運行的任務 |
+| 2026-12-18 14:38:00 | [@vipinxtwt](https://x.com/vipinxtwt) | [帖](https://x.com/vipinxtwt/status/2133814015222767621) | 本人用同一任務（Three.js、Blender、PR 審查）比較 GPT-6.3 Astra 與 Gemini 4 Neon 的額度消耗 |
+| 2026-12-18 14:51:59 | [@monogoibaa](https://x.com/monogoibaa) | [帖](https://x.com/monogoibaa/status/2133817536823406674) | 本人遇到 Dots 拒絕啟動 GPT-6.3 Astra，並記錄升級後額度重置 |
+| 2026-12-18 15:05:01 | [@zhouzelin_ai](https://x.com/zhouzelin_ai) | [帖](https://x.com/zhouzelin_ai/status/2133820813233308123) | 本人一週開 Ultra+fast 只用了 60% 額度 |
+| 2026-12-18 15:39:27 | [@png03320586051](https://x.com/png03320586051) | [帖](https://x.com/png03320586051/status/2133829481525834004) | 本人記錄昨天用 6.5 億 token 消耗 33% 額度，稱三倍額度被下架，帖末附代充 |
+| 2026-12-18 17:08:53 | [@cngaohui](https://x.com/cngaohui) | [帖](https://x.com/cngaohui/status/2133851987162648624) | 本人比較 GPT-6.3 Astra 不同檔位的額度消耗 |
+| 2026-12-18 17:37:09 | [@neko_san_ai](https://x.com/neko_san_ai) | [帖](https://x.com/neko_san_ai/status/2133859100224266378) | 本人用 GPT-6.3 Astra 中檔嘗試製作類似威利在哪裡的 8K 人群插畫，並記錄額度消耗 |
+| 2026-12-18 17:53:51 | [@YanHuangAI](https://x.com/YanHuangAI) | [帖](https://x.com/YanHuangAI/status/2133863303583805531) | 本人發現同一對話中途切到 6.2 後額度大減 |
+| 2026-12-18 18:06:35 | [@tsaneryeer](https://x.com/tsaneryeer) | [帖](https://x.com/tsaneryeer/status/2133866506325033271) | 本人在 Codex 跑四輪，比較 Medium 與 High 的額度消耗 |
+| 2026-12-18 18:06:59 | [@nicholascalez](https://x.com/nicholascalez) | [帖](https://x.com/nicholascalez/status/2133866608015642865) | 本人團隊因 Astra 6.3 從 Claude Code 轉到 Codex，稱剪輯更省時省額度 |
+| 2026-12-18 18:09:17 | [@tawashi_taro](https://x.com/tawashi_taro) | [帖](https://x.com/tawashi_taro/status/2133867186867622272) | 本人改用 GPT-6.3 Astra 輕量檔後處理很快，但用量沒減少 |
 
 </details>
 <details>
-<summary>實測與基準轉述（442，不計入畫廊）</summary>
+<summary>實測與基準轉述（498，不計入畫廊）</summary>
 
 | 時間 | 作者 | 原帖 | 說明 |
 | --- | --- | --- | --- |
@@ -5273,6 +5718,62 @@ OpenAI 已在 2026-12-12 03:11:38（香港時間，Asia/Hong_Kong，UTC+8）宣�
 | 2026-12-17 17:35:24 | [@Mi_jack_follow](https://x.com/Mi_jack_follow) | [帖](https://x.com/Mi_jack_follow/status/2133496274578292783) | 本人轉述 Codex GitHub issue 對 6.3 Astra 用量的測試 |
 | 2026-12-17 17:35:59 | [@emptiset](https://x.com/emptiset) | [帖](https://x.com/emptiset/status/2133496418736427163) | 本人用 GPT-6.3 Astra Persistent 做簡單測試 |
 | 2026-12-17 18:12:59 | [@aiboaiat](https://x.com/aiboaiat) | [帖](https://x.com/aiboaiat/status/2133505731190272199) | 本人 GPT-6.3-Astra 測試 |
+| 2026-12-17 18:20:00 | [@skynet_tiantian](https://x.com/skynet_tiantian) | [帖](https://x.com/skynet_tiantian/status/2133507495637168176) | 本人實測 GPT-6.3 Astra 模型指紋，結果疑似被路由回 GPT-6 Astra／6.1 Sol，並反映額度縮水、速度下降 |
+| 2026-12-17 18:22:00 | [@liukun488669876](https://x.com/liukun488669876) | [帖](https://x.com/liukun488669876/status/2133507999394390221) | 本人實測 GPT-6.3 Astra 在筆尖與紙張不入鏡時辨識筆桿書寫：慢速樣本認出一字，快速樣本無法分筆畫 |
+| 2026-12-17 18:23:08 | [@kr4chinin](https://x.com/kr4chinin) | [帖](https://x.com/kr4chinin/status/2133508283185176812) | 本人用 MTGBench 多輪文字遊戲基準，在 Claude Code、Codex、Antigravity 內實測 Opus 5.5、Astra 6.3、Gemini 4 Neon，分數接近但 token 用量差 10–40 倍 |
+| 2026-12-17 18:23:46 | [@emptiset](https://x.com/emptiset) | [帖](https://x.com/emptiset/status/2133508444024172680) | 本人實測 GPT-6.3 Astra（Persistent）辨識桌面凌空手寫輸入，幾分鐘出結果，並能精準摳出手部渲染虛擬鍵盤 |
+| 2026-12-17 18:31:58 | [@salem_h200](https://x.com/salem_h200) | [帖](https://x.com/salem_h200/status/2133510506795209003) | 本人實測 GPT-6.3 Astra（Codex）僅憑聲音診斷 6 輛車中 5 輛的故障，並生成可疑零件 3D 模型 |
+| 2026-12-17 18:45:56 | [@ItIsMyDuty](https://x.com/ItIsMyDuty) | [帖](https://x.com/ItIsMyDuty/status/2133514024491114588) | 本人用 API 實測 GPT 6.3 Astra 從純音頻扒樂譜，結果無一可用，絕對音高不穩但相對關係正確 |
+| 2026-12-17 19:00:00 | [@anonenonenonene](https://x.com/anonenonenonene) | [帖](https://x.com/anonenonenonene/status/2133517564537929769) | 本人實測用 Astra 6.3 修正 AI 影片錯誤台詞，成功但略有違和 |
+| 2026-12-17 19:00:03 | [@leaf_sanren](https://x.com/leaf_sanren) | [帖](https://x.com/leaf_sanren/status/2133517573849546804) | 本人實測用 GPT 6.3 產生分鏡參考圖並寫好提示詞再交給 Muse Video 2 生成影片，並提到額度用完 |
+| 2026-12-17 19:09:25 | [@ai_funss](https://x.com/ai_funss) | [帖](https://x.com/ai_funss/status/2133519933883679072) | 本人實測 GPT-6.3 Astra Light 比 Deepseek v4.1 Flash 省時 3–15 倍，成本省一半或持平 |
+| 2026-12-17 19:31:45 | [@Victor_DevLog](https://x.com/Victor_DevLog) | [帖](https://x.com/Victor_DevLog/status/2133525555014492457) | 本人實測 ChatGPT Dot GPT-6.3 在聲樂學習的四種應用：鋼琴伴奏、旋律導唱、外語演唱、慢速跟讀 |
+| 2026-12-17 19:47:26 | [@Lasty1990](https://x.com/Lasty1990) | [帖](https://x.com/Lasty1990/status/2133529501598695837) | 本人實測 Astra 6.3 經 61 次修改仍耗盡 200Pro 週額度，比較初版與修改版 |
+| 2026-12-17 19:51:51 | [@maxt3chno](https://x.com/maxt3chno) | [帖](https://x.com/maxt3chno/status/2133530613470650736) | 本人實測 GPT-6.3 Astra 唇讀自己的靜音影片，4 分 43 秒後逐字轉寫 |
+| 2026-12-17 20:00:32 | [@touxnplayai](https://x.com/touxnplayai) | [帖](https://x.com/touxnplayai/status/2133532797407261064) | 本人實測 GPT 6.3 Astra 與 Gemini 4 Neon 都能依筆跡辨識桌上書寫的字 |
+| 2026-12-17 20:43:07 | [@ai_hirou_hito](https://x.com/ai_hirou_hito) | [帖](https://x.com/ai_hirou_hito/status/2133543513950429685) | 本人實測在 Dot 內啟動 Ultra 工作，確認 Plus 的 5 小時與每週額度都沒有減少 |
+| 2026-12-17 20:45:43 | [@DLKFZWilliam2](https://x.com/DLKFZWilliam2) | [帖](https://x.com/DLKFZWilliam2/status/2133544167926038539) | 本人實測兩個 500 美元帳號被靜默路由降級到 4o 與 6.2-sol，經指紋檢測發現 |
+| 2026-12-17 21:01:07 | [@touxnplayai](https://x.com/touxnplayai) | [帖](https://x.com/touxnplayai/status/2133548042469126542) | 本人實測讓 GPT-6.3 Astra 辨識馬賽克，結果一字不差 |
+| 2026-12-17 21:16:35 | [@ernsterlanson](https://x.com/ernsterlanson) | [帖](https://x.com/ernsterlanson/status/2133551933441073505) | 本人實測 astra 6.3 把模糊舊樂譜掃描轉成可讀的 LilyPond 與 PDF |
+| 2026-12-17 21:20:05 | [@gabi_fores35942](https://x.com/gabi_fores35942) | [帖](https://x.com/gabi_fores35942/status/2133552814605394400) | 本人實測 Astra 6.3 唇讀 1963 年甘迺迪車隊黑白影片並重建對話 |
+| 2026-12-17 23:14:36 | [@YxzRainy](https://x.com/YxzRainy) | [帖](https://x.com/YxzRainy/status/2133581633387421913) | 本人實測 GPT-6.3 Astra 還原微信馬賽克，19 分 24 秒幾乎全部還原 |
+| 2026-12-17 23:15:52 | [@tekari0](https://x.com/tekari0) | [帖](https://x.com/tekari0/status/2133581953500635588) | 實測把只拍手部的鍵盤影片交給 gpt-6.3 astra，36 個詞中 34 個完全重建 |
+| 2026-12-17 23:57:35 | [@junejuly200](https://x.com/junejuly200) | [帖](https://x.com/junejuly200/status/2133592453785760221) | 本人實測 GPT-6.3-Astra 在運動影片做球追蹤、剪輯與計數，發現它逐幀擷取並標註，Persistent 跑近 72 小時 |
+| 2026-12-18 00:45:46 | [@ProfePrompt](https://x.com/ProfePrompt) | [帖](https://x.com/ProfePrompt/status/2133604577643819310) | 本人實測無鍵盤打字影片，Astra 6.3 Max 100% 答對，中等檔位做不到 |
+| 2026-12-18 00:46:00 | [@s1ddok](https://x.com/s1ddok) | [帖](https://x.com/s1ddok/status/2133604635596513287) | 本人團隊的 Ego2Twin 基準：Astra 6.3 比 6.2 再提升 6% 以上 |
+| 2026-12-18 01:30:00 | [@synthwavedd](https://x.com/synthwavedd) | [帖](https://x.com/synthwavedd/status/2133615711256002728) | 本人實測 GPT-6.3 Astra 只用電腦操作玩 GeoGuessr，5 回合得 24,993/25,000 |
+| 2026-12-18 01:59:53 | [@ricardocostaeu](https://x.com/ricardocostaeu) | [帖](https://x.com/ricardocostaeu/status/2133623228115628042) | 本人實測 GPT-6.3 Astra 能否只憑筆的移動猜出書寫內容 |
+| 2026-12-18 02:10:51 | [@milezxbt](https://x.com/milezxbt) | [帖](https://x.com/milezxbt/status/2133625989590553075) | 本人搖晃密封鐵罐，實測 Astra 只憑聲音數出罐內 16 枚硬幣 |
+| 2026-12-18 02:27:02 | [@preshdkumar](https://x.com/preshdkumar) | [帖](https://x.com/preshdkumar/status/2133630063933595869) | 本人實測 GPT 6.3 Astra 還原自己的筆跡，稱準確率 100% |
+| 2026-12-18 02:29:19 | [@JinJinTubby](https://x.com/JinJinTubby) | [帖](https://x.com/JinJinTubby/status/2133630635323641933) | 本人實測 ChatGPT 6.3 Astra 還原微信馬賽克聊天截圖，結果失敗 |
+| 2026-12-18 02:44:11 | [@kernelxbt](https://x.com/kernelxbt) | [帖](https://x.com/kernelxbt/status/2133634380106993673) | 本人將特朗普—澤倫斯基白宮爭執影片靜音，實測 GPT-6.3 Astra 唇讀 |
+| 2026-12-18 03:11:37 | [@trevorward0x](https://x.com/trevorward0x) | [帖](https://x.com/trevorward0x/status/2133641283818467667) | 本人實測 GPT-6.3 Astra 從雞蛋反射的光辨識筆電螢幕內容 |
+| 2026-12-18 03:45:00 | [@timbidefi](https://x.com/timbidefi) | [帖](https://x.com/timbidefi/status/2133649682362687510) | 本人用馬克杯搖骰子，實測 GPT-6.3 Astra 從手機影片預測骰子並建立 3D 模擬 |
+| 2026-12-18 04:41:08 | [@0xPorterio](https://x.com/0xPorterio) | [帖](https://x.com/0xPorterio/status/2133663809604595847) | 本人用手機拍攝甩尾表演，實測 ChatGPT-6.3 Astra 辨識並框出每輛車 |
+| 2026-12-18 05:13:12 | [@0x_stat1x](https://x.com/0x_stat1x) | [帖](https://x.com/0x_stat1x/status/2133671879844245974) | 本人給 GPT Astra 6.3 卡特葬禮上 18 秒影片，實測唇讀歐巴馬與特朗普 |
+| 2026-12-18 06:25:58 | [@smhanov](https://x.com/smhanov) | [帖](https://x.com/smhanov/status/2133690191634382904) | 本人實測 6.3 Astra 從微表情重建自己的想法 |
+| 2026-12-18 06:37:16 | [@blessedpatriot0](https://x.com/blessedpatriot0) | [帖](https://x.com/blessedpatriot0/status/2133693035074457790) | 本人用碎紙機碎掉四份文件，實測 6.3 Astra 從俯拍掃描在 20 分鐘內還原 |
+| 2026-12-18 07:10:00 | [@0xTekki](https://x.com/0xTekki) | [帖](https://x.com/0xTekki/status/2133701272574496993) | 本人開直播賭場串流，實測 GPT-6.3 Astra 即時預測輪盤 |
+| 2026-12-18 07:10:40 | [@gorn_onchain](https://x.com/gorn_onchain) | [帖](https://x.com/gorn_onchain/status/2133701439432388663) | 本人實測 Astra 6.3 唇讀 Materazzi 對 Zidane 說的話，結果無法完全準確 |
+| 2026-12-18 07:58:54 | [@ChoudhriAman](https://x.com/ChoudhriAman) | [帖](https://x.com/ChoudhriAman/status/2133713580965134660) | 本人實測 6.3-astra 從一段模糊影片還原自己在論文上的手寫註記 |
+| 2026-12-18 08:10:28 | [@waruo9](https://x.com/waruo9) | [帖](https://x.com/waruo9/status/2133716490495091155) | 本人實測 Plus 整合後用 Astra 6.3 中等說早安消耗 5 小時額度的 2% |
+| 2026-12-18 08:25:29 | [@EsportsF90527](https://x.com/EsportsF90527) | [帖](https://x.com/EsportsF90527/status/2133720267843314054) | 本人實測 Astra 6.3 只看手操作滑鼠的影片猜出正在玩的遊戲 |
+| 2026-12-18 09:08:37 | [@MannaAGI](https://x.com/MannaAGI) | [帖](https://x.com/MannaAGI/status/2133731125357150478) | 本人實測 GPT 6.3 Astra、Gemini 4 Neon、Opus 5.5 逆向拆解短影片的能力 |
+| 2026-12-18 09:08:48 | [@Klonzu](https://x.com/Klonzu) | [帖](https://x.com/Klonzu/status/2133731171871731835) | 本人把特朗普—澤倫斯基爭執影片靜音，實測 GPT-6.3 Astra 唇讀 |
+| 2026-12-18 09:26:54 | [@SaurabhAshutos3](https://x.com/SaurabhAshutos3) | [帖](https://x.com/SaurabhAshutos3/status/2133735724197560681) | 本人將特朗普—澤倫斯基爭執影片靜音，實測 GPT-6.3 Astra 唇讀 |
+| 2026-12-18 09:35:15 | [@captain_elon_ai](https://x.com/captain_elon_ai) | [帖](https://x.com/captain_elon_ai/status/2133737827796234365) | 本人實測 GPT 6.3 Astra 還原打馬賽克的文字 |
+| 2026-12-18 09:52:51 | [@Q_army__](https://x.com/Q_army__) | [帖](https://x.com/Q_army__/status/2133742254170763323) | 本人實測 Astra 6.3 對 1963 年甘迺迪車隊黑白影片做唇讀 |
+| 2026-12-18 10:27:11 | [@Phoenix_AlphaX](https://x.com/Phoenix_AlphaX) | [帖](https://x.com/Phoenix_AlphaX/status/2133750897293570100) | 本人用自己在賽里木湖拍的照片，實測 GPT6.3 Astra 能否推斷拍攝地點 |
+| 2026-12-18 11:25:06 | [@jinay1404](https://x.com/jinay1404) | [帖](https://x.com/jinay1404/status/2133765471929561405) | 本人在空桌面上「打字」，實測 GPT-6.3 能否從手指動作推斷輸入內容 |
+| 2026-12-18 12:42:41 | [@fisadev](https://x.com/fisadev) | [帖](https://x.com/fisadev/status/2133784996850581533) | 本人看到別人提到後，自己錄影實測 Astra 6.3 能否從手指動作讀出打字內容 |
+| 2026-12-18 13:10:00 | [@JulianGoldieSEO](https://x.com/JulianGoldieSEO) | [帖](https://x.com/JulianGoldieSEO/status/2133791869285040446) | 本人實測 GPT-6.3 Astra 做真實工作、偵探遊戲與格鬥遊戲 |
+| 2026-12-18 13:39:07 | [@linzai1994](https://x.com/linzai1994) | [帖](https://x.com/linzai1994/status/2133799196755116065) | 本人實測 GPT Pro 各檔位的 GPT 6.3 Astra 月額度縮水 45%~46% |
+| 2026-12-18 13:52:10 | [@immadsal](https://x.com/immadsal) | [帖](https://x.com/immadsal/status/2133802481113329685) | 本人第一次上傳書寫影片，實測 GPT-6.3 Astra 辨識準確 |
+| 2026-12-18 14:21:38 | [@kittenhello99](https://x.com/kittenhello99) | [帖](https://x.com/kittenhello99/status/2133809896596369490) | 本人在隱形鍵盤上打字，實測 gpt Astra 6.3 猜出的內容 |
+| 2026-12-18 14:40:39 | [@yichen412524](https://x.com/yichen412524) | [帖](https://x.com/yichen412524/status/2133814682410770742) | 本人發出打了微信原生馬賽克的紅包，實測 GPT-6.3 Astra 能否破解 |
+| 2026-12-18 14:55:35 | [@OrrDermer](https://x.com/OrrDermer) | [帖](https://x.com/OrrDermer/status/2133818442637836423) | 本人只給兩分鐘鍵盤敲擊錄音，實測 GPT-6.3 Astra 還原自己打的字 |
+| 2026-12-18 15:52:57 | [@DigitalMaomao](https://x.com/DigitalMaomao) | [帖](https://x.com/DigitalMaomao/status/2133832876496220345) | 本人與朋友實測 Dot 已無法調用 6.3 Astra |
+| 2026-12-18 17:08:52 | [@Hajimj8848](https://x.com/Hajimj8848) | [帖](https://x.com/Hajimj8848/status/2133851984117846480) | 本人在 B 站擂台讓 GPT-6.3 Astra 配合建模組件做天壇建模實測 |
 
 </details>
 <details>
@@ -5294,7 +5795,7 @@ OpenAI 已在 2026-12-12 03:11:38（香港時間，Asia/Hong_Kong，UTC+8）宣�
 
 </details>
 <details>
-<summary>對照，不進畫廊（216，不計入畫廊）</summary>
+<summary>對照，不進畫廊（264，不計入畫廊）</summary>
 
 | 時間 | 作者 | 原帖 | 說明 |
 | --- | --- | --- | --- |
@@ -5514,6 +6015,54 @@ OpenAI 已在 2026-12-12 03:11:38（香港時間，Asia/Hong_Kong，UTC+8）宣�
 | 2026-12-17 15:37:14 | [@stichtechnology](https://x.com/stichtechnology) | [帖](https://x.com/stichtechnology/status/2133466532944674907) | GPT-6.3 Astra vs Claude Fable 5.2 兩個 AI 做的夜間賽車 |
 | 2026-12-17 16:09:22 | [@Saanu_ai](https://x.com/Saanu_ai) | [帖](https://x.com/Saanu_ai/status/2133474622851141800) | Fable 5.2 vs GPT-6.3 Astra 都用最大推理，超過 3 小時 |
 | 2026-12-17 17:38:07 | [@aiforpros](https://x.com/aiforpros) | [帖](https://x.com/aiforpros/status/2133496957046018539) | 同一 prompt 給 Claude Opus 5.5 與 GPT-6.3 Astra，用 Three.js 純代碼做鋼錶廣告 |
+| 2026-12-17 18:33:00 | [@happycapyai](https://x.com/happycapyai) | [帖](https://x.com/happycapyai/status/2133510767135641951) | 本人用同一任務讓 GPT-6.3 Astra 與 GPT-6.2 Astra 製作 Three.js 威尼斯貢多拉互動遊船並比較 |
+| 2026-12-17 18:46:27 | [@_uuuske](https://x.com/_uuuske) | [帖](https://x.com/_uuuske/status/2133514152845222095) | 本人比較 GPT 6.3 Astra（高）與免費版 Gemini 的差異 |
+| 2026-12-17 19:00:01 | [@mister_leao](https://x.com/mister_leao) | [帖](https://x.com/mister_leao/status/2133517565435462119) | 同任務比較：從單張照片在 Blender 重建真人臉部，Grok 4.7 37 分鐘、Astra 6.3 58 分鐘、Opus 5.5 2 小時 23 分 |
+| 2026-12-17 20:30:35 | [@PiotrKTech](https://x.com/PiotrKTech) | [帖](https://x.com/PiotrKTech/status/2133540360832122959) | 本人用完全相同的倉庫、分鏡、素材與提示詞比較 Astra 6.3 與 Opus 5.5 的 Blender 3D 表現 |
+| 2026-12-17 20:59:57 | [@DJRamune](https://x.com/DJRamune) | [帖](https://x.com/DJRamune/status/2133547748448469387) | 本人並排比較 GPT-6.3 Astra 與 Fable 5.2 的生成結果 |
+| 2026-12-17 22:00:01 | [@Crownzdesigns](https://x.com/Crownzdesigns) | [帖](https://x.com/Crownzdesigns/status/2133562866531999994) | 本人用同一網站提示詞比較 GPT-6.3 Astra 與 Fable 5.2 的成品 |
+| 2026-12-17 22:01:41 | [@NicolaManzini](https://x.com/NicolaManzini) | [帖](https://x.com/NicolaManzini/status/2133563287061078458) | 本人比較 GPT-5.3 Codex 與 GPT-6.3 Astra 在相同 three.js 提示詞的 threejseval 表現，Elo 1076 升至 2277 |
+| 2026-12-17 22:03:41 | [@monkeys_im](https://x.com/monkeys_im) | [帖](https://x.com/monkeys_im/status/2133563788351983748) | 本人以人物行走動畫盲測比較 GPT-6.3 Astra、DeepSeek V4.1 Flash、MiniMax M4、Fable 5.2 |
+| 2026-12-17 22:15:49 | [@LouisChen737](https://x.com/LouisChen737) | [帖](https://x.com/LouisChen737/status/2133566840052068809) | 本人用同一張參考轉身圖比較 Grok 4.7 與 Astra 6.3 的生成結果 |
+| 2026-12-17 22:31:29 | [@Kaine0x](https://x.com/Kaine0x) | [帖](https://x.com/Kaine0x/status/2133570786380124264) | 本人用同一任務比較 ChatGPT 6.3 Astra 與 Claude Opus 5.5 做蜘蛛織網 3D 動畫 |
+| 2026-12-17 23:00:10 | [@BrenBuilds](https://x.com/BrenBuilds) | [帖](https://x.com/BrenBuilds/status/2133578004513087976) | 本人比較 Fable 5.2 xhigh 與 GPT-6.3 Astra medium 完成同樣 18 個任務的代碼改動行數與測試檔比例 |
+| 2026-12-17 23:16:03 | [@kezhang4027050](https://x.com/kezhang4027050) | [帖](https://x.com/kezhang4027050/status/2133582000850428164) | 本人用同一提示詞比較 Astra 6.2 與 Astra 6.3 做水墨風小遊戲，認為 6.3 細節更勝 |
+| 2026-12-17 23:34:51 | [@lateascent](https://x.com/lateascent) | [帖](https://x.com/lateascent/status/2133586732255711361) | 本人在 Blender 比較 gpt-6.3 astra、grok、claude opus 5.5 依電影畫面重建毀滅博士 |
+| 2026-12-18 01:13:38 | [@onAirTap](https://x.com/onAirTap) | [帖](https://x.com/onAirTap/status/2133611591086096822) | 本人對比 Astra 6.3 與 Fable 5.2 透過 AirTap 操作 iPhone 設定同一張山景桌布 |
+| 2026-12-18 01:57:00 | [@Aura_Explora](https://x.com/Aura_Explora) | [帖](https://x.com/Aura_Explora/status/2133622503365107907) | 本人使用後比較 GPT Astra 6.3 與 Grok Bot 的實際工作體驗 |
+| 2026-12-18 02:15:03 | [@paul_codetakes](https://x.com/paul_codetakes) | [帖](https://x.com/paul_codetakes/status/2133627048866578674) | 本人以相同光學錯覺提示比較 GPT-6.3 Astra（35 分鐘）與 Opus 5.5（2 小時） |
+| 2026-12-18 02:30:16 | [@aluqa_pro](https://x.com/aluqa_pro) | [帖](https://x.com/aluqa_pro/status/2133630874495115588) | 本人在華沙交易所模擬器中讓 Fable 5.2 與 Astra 6.3 各自交易並比較決策 |
+| 2026-12-18 02:40:40 | [@iaz33m](https://x.com/iaz33m) | [帖](https://x.com/iaz33m/status/2133633492772958274) | 本人以同一題目比較 Minimax M4、GPT-6.3-Astra、Opus 5.5、DeepSeek 做櫻花鞦韆動畫的時間 |
+| 2026-12-18 02:43:55 | [@Nik7517](https://x.com/Nik7517) | [帖](https://x.com/Nik7517/status/2133634312935542895) | 本人比較 GPT-6.3 Astra 與 Fable 5.2 在點點連線遊戲中的策略 |
+| 2026-12-18 03:13:40 | [@kwastimo](https://x.com/kwastimo) | [帖](https://x.com/kwastimo/status/2133641798774075523) | 本人比較 Codex 6.3 Astra Max 與 Opus 5.5 xhigh |
+| 2026-12-18 03:26:41 | [@athensxbt](https://x.com/athensxbt) | [帖](https://x.com/athensxbt/status/2133645075875819685) | 本人以同一提示（Three.js 火龍燒城堡）比較 ChatGPT 6.3 Astra 與 Opus 5.6 |
+| 2026-12-18 04:08:39 | [@Spinzu](https://x.com/Spinzu) | [帖](https://x.com/Spinzu/status/2133655635309068421) | 本人以相同提示比較 Opus 5.5 與 GPT-6.3 Astra 用 Python 繪製的人類演化影片 |
+| 2026-12-18 05:08:38 | [@cr0cod](https://x.com/cr0cod) | [帖](https://x.com/cr0cod/status/2133670730953056726) | 本人比較 GPT-6.3 Astra Ultra 與 Fable 5.2 Max 同一任務的時間與 token |
+| 2026-12-18 05:10:39 | [@JustinGorya](https://x.com/JustinGorya) | [帖](https://x.com/JustinGorya/status/2133671238879056288) | 本人以相同兩行提示比較 GPT 6.3 Astra 與 Opus 5.5 做遊戲 |
+| 2026-12-18 05:12:14 | [@jambcloud](https://x.com/jambcloud) | [帖](https://x.com/jambcloud/status/2133671637232820624) | 本人比較 GPT-6.3 Astra High 與 Fable 5.2 High 做同一輛保時捷的時間與 token |
+| 2026-12-18 05:41:39 | [@AdrianRicard0](https://x.com/AdrianRicard0) | [帖](https://x.com/AdrianRicard0/status/2133679039491776964) | 本人以相同創意簡報比較 GPT-6.3 Astra 與 Opus 5.5 執導工作室首頁影片 |
+| 2026-12-18 06:12:39 | [@SleepyTigerCap](https://x.com/SleepyTigerCap) | [帖](https://x.com/SleepyTigerCap/status/2133686839374442820) | 本人比較 Fable 5.2 與 Astra 6.3 在迷宮逃生中的表現 |
+| 2026-12-18 06:41:56 | [@Acedogebtc](https://x.com/Acedogebtc) | [帖](https://x.com/Acedogebtc/status/2133694209102074270) | 本人比較 Opus 5.5 medium 與 Astra 6.3 xHigh |
+| 2026-12-18 06:55:09 | [@pr0mptcat](https://x.com/pr0mptcat) | [帖](https://x.com/pr0mptcat/status/2133697537064534382) | 本人以相同提示、Three.js 同一輛車比較 Astra 6.3 與 Opus 5.6 |
+| 2026-12-18 07:25:53 | [@toyotamasan](https://x.com/toyotamasan) | [帖](https://x.com/toyotamasan/status/2133705272187363654) | 本人比較 ChatGPT（GPT-6.3 Astra）與 Gemini Neon 的結果 |
+| 2026-12-18 07:56:15 | [@horly_fr](https://x.com/horly_fr) | [帖](https://x.com/horly_fr/status/2133712912258937271) | 本人比較 6.3 Astra 與 Opus 5.5 的影片表現 |
+| 2026-12-18 09:12:01 | [@ozgungenc](https://x.com/ozgungenc) | [帖](https://x.com/ozgungenc/status/2133731979828871322) | 本人用 GPT 6.3 Astra 生成伊斯坦堡 3D 場景作為參考，比較 Muse Video 2 與 Kling 4 轉寫實影片 |
+| 2026-12-18 09:37:08 | [@zachorsomthin](https://x.com/zachorsomthin) | [帖](https://x.com/zachorsomthin/status/2133738299223085141) | 本人以相同一次提示比較 Gemini 4 Neon 與 GPT-6.3 Astra 編寫俄羅斯方塊 AI |
+| 2026-12-18 09:51:50 | [@JrPangarungan](https://x.com/JrPangarungan) | [帖](https://x.com/JrPangarungan/status/2133742001774596180) | 本人發布「Astra 6.3 v Fable」對比帖（無畫面） |
+| 2026-12-18 10:27:49 | [@HayattiQ](https://x.com/HayattiQ) | [帖](https://x.com/HayattiQ/status/2133751055049720088) | 本人讓 Astra 6.3 與 Fable 5.2 下将棋對決以比較強弱 |
+| 2026-12-18 12:09:13 | [@FrameForgeX](https://x.com/FrameForgeX) | [帖](https://x.com/FrameForgeX/status/2133776574931751298) | 本人用相同提示、相同 30 秒，比較 Opus 5.5 與 GPT 6.3 Astra 仿 Muse 廣告風格 |
+| 2026-12-18 12:56:42 | [@stephenrobles](https://x.com/stephenrobles) | [帖](https://x.com/stephenrobles/status/2133788521546813497) | 本人比較 Claude 與 Astra 6.3 在電腦操作中拖拉捷徑到資料夾的表現 |
+| 2026-12-18 12:57:17 | [@Officially_Dev_](https://x.com/Officially_Dev_) | [帖](https://x.com/Officially_Dev_/status/2133788672042639814) | 本人比較 Gemini Neon 與 GPT-6.3 Astra 精簡代碼的表現 |
+| 2026-12-18 13:08:52 | [@damobianyuan](https://x.com/damobianyuan) | [帖](https://x.com/damobianyuan/status/2133791585137532967) | 本人在 TokenHub 比較 GPT-6.3 Astra 與 Claude Opus 5.5 的 API 報價 |
+| 2026-12-18 13:11:14 | [@ruutaq](https://x.com/ruutaq) | [帖](https://x.com/ruutaq/status/2133792181160939729) | 本人繼續驗證 GPT-6.3 Astra 做 3D 模型，比較原圖、Tripo 與 Astra 迭代 603 次 |
+| 2026-12-18 13:42:25 | [@tt19450815](https://x.com/tt19450815) | [帖](https://x.com/tt19450815/status/2133800026577248397) | 本人比較 Claude、Hydrogen 與 GPT-6.3 Astra 回答歌詞問題 |
+| 2026-12-18 13:51:39 | [@khademinori](https://x.com/khademinori) | [帖](https://x.com/khademinori/status/2133802351701966927) | 本人比較 Claude Opus 5.5 與 Astra 6.3 修改科學論文的建議 |
+| 2026-12-18 14:09:00 | [@samiphere](https://x.com/samiphere) | [帖](https://x.com/samiphere/status/2133806718090092984) | 本人把與 Astra 6.3 相同的提示詞交給 Claude Opus 5.5，比較純 Python 水墨動畫，附完整提示詞 |
+| 2026-12-18 14:10:42 | [@merket](https://x.com/merket) | [帖](https://x.com/merket/status/2133807147573997901) | 本人團隊測試 15 個模型做新聞工作的能力，GPT-6.3 Astra 與 Fable 5.2 並列，並比較回應時間 |
+| 2026-12-18 14:12:19 | [@Dy0GZqcWmBglUkX](https://x.com/Dy0GZqcWmBglUkX) | [帖](https://x.com/Dy0GZqcWmBglUkX/status/2133807552605700175) | 本人展示 Gpt6.3 astra 花 200 萬 token 做龍的效果，並與自己先前的 6.2 Sol 比較 |
+| 2026-12-18 14:39:14 | [@AiHubMix](https://x.com/AiHubMix) | [帖](https://x.com/AiHubMix/status/2133814327065149932) | 本人團隊用相同提示、相同工具，比較 GPT Astra 6.3（30 分鐘）與 Opus 5.5（50 分鐘）建 3D 海濱小鎮 |
+| 2026-12-18 15:23:28 | [@surucudev](https://x.com/surucudev) | [帖](https://x.com/surucudev/status/2133825456423997530) | 本人比較 Gemini Carbon 與 GPT 6.3 Astra 辨讀古文字手稿 |
+| 2026-12-18 18:09:22 | [@0xRhinoX](https://x.com/0xRhinoX) | [帖](https://x.com/0xRhinoX/status/2133867209764036664) | 本人比較 MiniMax M4 與 ChatGPT-6.3 Astra 做石榴動畫的效果 |
 
 </details>
 
@@ -5521,7 +6070,7 @@ OpenAI 已在 2026-12-12 03:11:38（香港時間，Asia/Hong_Kong，UTC+8）宣�
 ## 已排除
 
 <details>
-<summary>已排除（12069，不計入畫廊或脈絡）</summary>
+<summary>已排除（13759，不計入畫廊或脈絡）</summary>
 
 下面這些帖有原帖連結，但**不計入畫面畫廊，也不算脈絡**。
 原因沿用這一批快照裡的排除說明。
@@ -17597,6 +18146,1696 @@ OpenAI 已在 2026-12-12 03:11:38（香港時間，Asia/Hong_Kong，UTC+8）宣�
 | 2026-12-17 18:14:10 | [@Airo_07](https://x.com/Airo_07) | [帖](https://x.com/Airo_07/status/2133506028428005729) | 轉述他人測試 |
 | 2026-12-17 18:16:53 | [@Aigoodbro](https://x.com/Aigoodbro) | [帖](https://x.com/Aigoodbro/status/2133506712514789851) | X 文章 |
 | 2026-12-17 18:17:37 | [@duoyun_77](https://x.com/duoyun_77) | [帖](https://x.com/duoyun_77/status/2133506895004766272) | 提示詞 |
+| 2026-12-17 18:17:40 | [@CodexDubai](https://x.com/CodexDubai) | [帖](https://x.com/CodexDubai/status/2133506910557192467) | 觀點 |
+| 2026-12-17 18:17:44 | [@doyun_dev_kor](https://x.com/doyun_dev_kor) | [帖](https://x.com/doyun_dev_kor/status/2133506927237955958) | 觀點 |
+| 2026-12-17 18:17:57 | [@lumeimelt](https://x.com/lumeimelt) | [帖](https://x.com/lumeimelt/status/2133506981935878179) | 觀點 |
+| 2026-12-17 18:18:00 | [@Karlsbergs](https://x.com/Karlsbergs) | [帖](https://x.com/Karlsbergs/status/2133506992094470638) | 觀點 |
+| 2026-12-17 18:18:12 | [@RealFedeURU](https://x.com/RealFedeURU) | [帖](https://x.com/RealFedeURU/status/2133507045194375670) | 轉述他人作品 |
+| 2026-12-17 18:18:33 | [@RealFedeURU](https://x.com/RealFedeURU) | [帖](https://x.com/RealFedeURU/status/2133507129629872290) | 轉述他人作品 |
+| 2026-12-17 18:18:45 | [@AnishNavali](https://x.com/AnishNavali) | [帖](https://x.com/AnishNavali/status/2133507182683705703) | 觀點 |
+| 2026-12-17 18:18:50 | [@JaMargaret68875](https://x.com/JaMargaret68875) | [帖](https://x.com/JaMargaret68875/status/2133507203026059659) | 觀點 |
+| 2026-12-17 18:18:53 | [@Davoie241231](https://x.com/Davoie241231) | [帖](https://x.com/Davoie241231/status/2133507215604711520) | 觀點 |
+| 2026-12-17 18:18:54 | [@RealFedeURU](https://x.com/RealFedeURU) | [帖](https://x.com/RealFedeURU/status/2133507220151079302) | 轉述他人作品 |
+| 2026-12-17 18:18:58 | [@hitukishinji](https://x.com/hitukishinji) | [帖](https://x.com/hitukishinji/status/2133507237390000548) | 觀點 |
+| 2026-12-17 18:18:59 | [@dangraetzer](https://x.com/dangraetzer) | [帖](https://x.com/dangraetzer/status/2133507240959300057) | 觀點 |
+| 2026-12-17 18:19:01 | [@elsgls_](https://x.com/elsgls_) | [帖](https://x.com/elsgls_/status/2133507249070870671) | 觀點 |
+| 2026-12-17 18:19:03 | [@meta_alchemist](https://x.com/meta_alchemist) | [帖](https://x.com/meta_alchemist/status/2133507255576277250) | 觀點 |
+| 2026-12-17 18:19:24 | [@RealFedeURU](https://x.com/RealFedeURU) | [帖](https://x.com/RealFedeURU/status/2133507347222069707) | 轉述他人作品 |
+| 2026-12-17 18:19:35 | [@RealFedeURU](https://x.com/RealFedeURU) | [帖](https://x.com/RealFedeURU/status/2133507393673990294) | 轉述他人實測 |
+| 2026-12-17 18:19:39 | [@zack0x01_](https://x.com/zack0x01_) | [帖](https://x.com/zack0x01_/status/2133507408941215960) | 觀點 |
+| 2026-12-17 18:19:55 | [@RealFedeURU](https://x.com/RealFedeURU) | [帖](https://x.com/RealFedeURU/status/2133507475714265250) | 轉述他人作品 |
+| 2026-12-17 18:20:00 | [@Coinvo](https://x.com/Coinvo) | [帖](https://x.com/Coinvo/status/2133507495452643566) | 觀點 |
+| 2026-12-17 18:20:00 | [@hezihao2027](https://x.com/hezihao2027) | [帖](https://x.com/hezihao2027/status/2133507496199532846) | 觀點 |
+| 2026-12-17 18:20:04 | [@Parlons_Cyber](https://x.com/Parlons_Cyber) | [帖](https://x.com/Parlons_Cyber/status/2133507514733850818) | 轉述他人實測 |
+| 2026-12-17 18:20:36 | [@ImDilip_45](https://x.com/ImDilip_45) | [帖](https://x.com/ImDilip_45/status/2133507647492026450) | 轉述他人實測 |
+| 2026-12-17 18:20:40 | [@Restorer77](https://x.com/Restorer77) | [帖](https://x.com/Restorer77/status/2133507663841386545) | 觀點 |
+| 2026-12-17 18:20:55 | [@Pilpillilian](https://x.com/Pilpillilian) | [帖](https://x.com/Pilpillilian/status/2133507725468246492) | 觀點 |
+| 2026-12-17 18:21:00 | [@Xuanbar](https://x.com/Xuanbar) | [帖](https://x.com/Xuanbar/status/2133507747157328199) | 觀點 |
+| 2026-12-17 18:21:04 | [@maxcryptoops](https://x.com/maxcryptoops) | [帖](https://x.com/maxcryptoops/status/2133507765200990616) | 轉述基準 |
+| 2026-12-17 18:21:16 | [@RealFedeURU](https://x.com/RealFedeURU) | [帖](https://x.com/RealFedeURU/status/2133507815998153008) | 轉述他人作品 |
+| 2026-12-17 18:21:23 | [@OLDPANN](https://x.com/OLDPANN) | [帖](https://x.com/OLDPANN/status/2133507843126943970) | 觀點 |
+| 2026-12-17 18:21:48 | [@VietSandPort](https://x.com/VietSandPort) | [帖](https://x.com/VietSandPort/status/2133507948379095081) | 轉述他人實測 |
+| 2026-12-17 18:21:49 | [@kawamoto_wataru](https://x.com/kawamoto_wataru) | [帖](https://x.com/kawamoto_wataru/status/2133507953810678064) | 觀點 |
+| 2026-12-17 18:22:17 | [@RealFedeURU](https://x.com/RealFedeURU) | [帖](https://x.com/RealFedeURU/status/2133508073260032291) | 觀點 |
+| 2026-12-17 18:22:24 | [@peng11_ai](https://x.com/peng11_ai) | [帖](https://x.com/peng11_ai/status/2133508099072012334) | 觀點 |
+| 2026-12-17 18:22:45 | [@premwomp](https://x.com/premwomp) | [帖](https://x.com/premwomp/status/2133508188096053713) | 觀點 |
+| 2026-12-17 18:22:46 | [@ManVsBots](https://x.com/ManVsBots) | [帖](https://x.com/ManVsBots/status/2133508194169483673) | 觀點 |
+| 2026-12-17 18:22:49 | [@RealFedeURU](https://x.com/RealFedeURU) | [帖](https://x.com/RealFedeURU/status/2133508204038353114) | 轉述他人實測 |
+| 2026-12-17 18:22:51 | [@me_arxs](https://x.com/me_arxs) | [帖](https://x.com/me_arxs/status/2133508213295460367) | 觀點 |
+| 2026-12-17 18:23:00 | [@yiyi222777](https://x.com/yiyi222777) | [帖](https://x.com/yiyi222777/status/2133508250456748484) | 觀點 |
+| 2026-12-17 18:23:06 | [@Harshit_io777](https://x.com/Harshit_io777) | [帖](https://x.com/Harshit_io777/status/2133508278550511827) | 觀點 |
+| 2026-12-17 18:23:35 | [@RealFedeURU](https://x.com/RealFedeURU) | [帖](https://x.com/RealFedeURU/status/2133508399237394934) | 轉述他人作品 |
+| 2026-12-17 18:24:08 | [@AShyshko](https://x.com/AShyshko) | [帖](https://x.com/AShyshko/status/2133508535904346466) | 觀點 |
+| 2026-12-17 18:28:31 | [@emmabrain2ts](https://x.com/emmabrain2ts) | [帖](https://x.com/emmabrain2ts/status/2133509639274999817) | 觀點 |
+| 2026-12-17 18:28:34 | [@anyacadillac](https://x.com/anyacadillac) | [帖](https://x.com/anyacadillac/status/2133509654256996834) | 觀點 |
+| 2026-12-17 18:29:05 | [@oneindiatelugu](https://x.com/oneindiatelugu) | [帖](https://x.com/oneindiatelugu/status/2133509780836868127) | 觀點 |
+| 2026-12-17 18:30:00 | [@Arnesh_24](https://x.com/Arnesh_24) | [帖](https://x.com/Arnesh_24/status/2133510014694519064) | 觀點 |
+| 2026-12-17 18:30:01 | [@Lionxsi](https://x.com/Lionxsi) | [帖](https://x.com/Lionxsi/status/2133510016988799276) | 觀點 |
+| 2026-12-17 18:30:01 | [@explainx_ai](https://x.com/explainx_ai) | [帖](https://x.com/explainx_ai/status/2133510017513078976) | 觀點 |
+| 2026-12-17 18:30:18 | [@starein2the_](https://x.com/starein2the_) | [帖](https://x.com/starein2the_/status/2133510086605811899) | 觀點 |
+| 2026-12-17 18:30:26 | [@donniechu](https://x.com/donniechu) | [帖](https://x.com/donniechu/status/2133510120336437303) | 轉述他人實測 |
+| 2026-12-17 18:30:27 | [@cozumpark](https://x.com/cozumpark) | [帖](https://x.com/cozumpark/status/2133510125000233033) | 觀點 |
+| 2026-12-17 18:30:31 | [@1nhkjltx](https://x.com/1nhkjltx) | [帖](https://x.com/1nhkjltx/status/2133510145162588483) | 轉述他人實測 |
+| 2026-12-17 18:30:43 | [@KGeerm](https://x.com/KGeerm) | [帖](https://x.com/KGeerm/status/2133510192658600150) | 轉述他人實測 |
+| 2026-12-17 18:30:43 | [@Yaaaati_M1](https://x.com/Yaaaati_M1) | [帖](https://x.com/Yaaaati_M1/status/2133510194332106790) | 觀點 |
+| 2026-12-17 18:30:44 | [@Mr_falconx](https://x.com/Mr_falconx) | [帖](https://x.com/Mr_falconx/status/2133510199306809441) | 轉述他人實測 |
+| 2026-12-17 18:31:07 | [@JinYu762](https://x.com/JinYu762) | [帖](https://x.com/JinYu762/status/2133510293133357467) | 觀點 |
+| 2026-12-17 18:31:50 | [@kr4chinin](https://x.com/kr4chinin) | [帖](https://x.com/kr4chinin/status/2133510474545373501) | 同一作品重複 |
+| 2026-12-17 18:32:01 | [@0xduy2211](https://x.com/0xduy2211) | [帖](https://x.com/0xduy2211/status/2133510522511224889) | 觀點 |
+| 2026-12-17 18:33:27 | [@BrenBuilds](https://x.com/BrenBuilds) | [帖](https://x.com/BrenBuilds/status/2133510879639449876) | 觀點 |
+| 2026-12-17 18:40:41 | [@jb_frfr](https://x.com/jb_frfr) | [帖](https://x.com/jb_frfr/status/2133512702492389826) | 觀點 |
+| 2026-12-17 18:42:33 | [@hexobuilds](https://x.com/hexobuilds) | [帖](https://x.com/hexobuilds/status/2133513173386883536) | 轉述他人實測 |
+| 2026-12-17 18:42:40 | [@emptiset](https://x.com/emptiset) | [帖](https://x.com/emptiset/status/2133513199651848504) | 感想 |
+| 2026-12-17 18:42:41 | [@shtanga0x](https://x.com/shtanga0x) | [帖](https://x.com/shtanga0x/status/2133513203980083674) | 觀點 |
+| 2026-12-17 18:42:50 | [@PrismBao](https://x.com/PrismBao) | [帖](https://x.com/PrismBao/status/2133513242513408503) | 觀點 |
+| 2026-12-17 18:42:54 | [@RT_com](https://x.com/RT_com) | [帖](https://x.com/RT_com/status/2133513261282963572) | 轉述他人實測 |
+| 2026-12-17 18:43:44 | [@clawapi_org](https://x.com/clawapi_org) | [帖](https://x.com/clawapi_org/status/2133513469823701410) | 推廣 |
+| 2026-12-17 18:43:48 | [@Dhruvguptame](https://x.com/Dhruvguptame) | [帖](https://x.com/Dhruvguptame/status/2133513484185063495) | 觀點 |
+| 2026-12-17 18:44:02 | [@JustAI__](https://x.com/JustAI__) | [帖](https://x.com/JustAI__/status/2133513542871519569) | 觀點 |
+| 2026-12-17 18:44:23 | [@jonbaldie](https://x.com/jonbaldie) | [帖](https://x.com/jonbaldie/status/2133513634521178552) | 觀點 |
+| 2026-12-17 18:44:40 | [@itsak1to](https://x.com/itsak1to) | [帖](https://x.com/itsak1to/status/2133513706214437333) | 觀點 |
+| 2026-12-17 18:45:00 | [@MarioNawfal](https://x.com/MarioNawfal) | [帖](https://x.com/MarioNawfal/status/2133513787147780381) | 觀點 |
+| 2026-12-17 18:45:00 | [@xxxknvv](https://x.com/xxxknvv) | [帖](https://x.com/xxxknvv/status/2133513789089653061) | 觀點 |
+| 2026-12-17 18:45:29 | [@TravelerOfCode](https://x.com/TravelerOfCode) | [帖](https://x.com/TravelerOfCode/status/2133513911496544645) | 觀點 |
+| 2026-12-17 18:45:55 | [@Fukuizzz](https://x.com/Fukuizzz) | [帖](https://x.com/Fukuizzz/status/2133514020523233706) | 觀點 |
+| 2026-12-17 18:45:58 | [@abocrypto2](https://x.com/abocrypto2) | [帖](https://x.com/abocrypto2/status/2133514031642149064) | 觀點 |
+| 2026-12-17 18:46:26 | [@0xDasa](https://x.com/0xDasa) | [帖](https://x.com/0xDasa/status/2133514150257045885) | 轉述他人作品 |
+| 2026-12-17 18:46:46 | [@kale243222](https://x.com/kale243222) | [帖](https://x.com/kale243222/status/2133514232822222931) | 觀點 |
+| 2026-12-17 18:47:10 | [@cesiqoochloe](https://x.com/cesiqoochloe) | [帖](https://x.com/cesiqoochloe/status/2133514331962867746) | 推廣 |
+| 2026-12-17 18:49:11 | [@lastgrep](https://x.com/lastgrep) | [帖](https://x.com/lastgrep/status/2133514842837242344) | 觀點 |
+| 2026-12-17 18:50:48 | [@xding777](https://x.com/xding777) | [帖](https://x.com/xding777/status/2133515249588547983) | 觀點 |
+| 2026-12-17 18:56:21 | [@MosesssssAu](https://x.com/MosesssssAu) | [帖](https://x.com/MosesssssAu/status/2133516643901022267) | 觀點 |
+| 2026-12-17 18:57:56 | [@wladefant](https://x.com/wladefant) | [帖](https://x.com/wladefant/status/2133517040958758993) | 觀點 |
+| 2026-12-17 18:59:39 | [@nullixxxx](https://x.com/nullixxxx) | [帖](https://x.com/nullixxxx/status/2133517476910506241) | 觀點 |
+| 2026-12-17 18:59:54 | [@__alexlazar__](https://x.com/__alexlazar__) | [帖](https://x.com/__alexlazar__/status/2133517537124216942) | 觀點 |
+| 2026-12-17 19:00:01 | [@Step_Agency](https://x.com/Step_Agency) | [帖](https://x.com/Step_Agency/status/2133517565616128104) | 觀點 |
+| 2026-12-17 19:00:01 | [@codex_aca](https://x.com/codex_aca) | [帖](https://x.com/codex_aca/status/2133517567259971662) | 轉述他人實測 |
+| 2026-12-17 19:00:02 | [@gambitking22](https://x.com/gambitking22) | [帖](https://x.com/gambitking22/status/2133517571903090777) | 轉述他人實測 |
+| 2026-12-17 19:00:03 | [@beartai](https://x.com/beartai) | [帖](https://x.com/beartai/status/2133517574839111814) | 轉述他人實測 |
+| 2026-12-17 19:00:04 | [@cuijianjian6](https://x.com/cuijianjian6) | [帖](https://x.com/cuijianjian6/status/2133517579939434814) | 觀點 |
+| 2026-12-17 19:00:05 | [@kapookdotcom](https://x.com/kapookdotcom) | [帖](https://x.com/kapookdotcom/status/2133517583219372059) | 觀點 |
+| 2026-12-17 19:00:05 | [@Noob_investorX](https://x.com/Noob_investorX) | [帖](https://x.com/Noob_investorX/status/2133517584674828650) | 觀點 |
+| 2026-12-17 19:00:05 | [@nhabb](https://x.com/nhabb) | [帖](https://x.com/nhabb/status/2133517584729276789) | 轉述他人實測 |
+| 2026-12-17 19:00:32 | [@moin69m](https://x.com/moin69m) | [帖](https://x.com/moin69m/status/2133517697040474532) | 觀點 |
+| 2026-12-17 19:00:44 | [@iHamadFahad7](https://x.com/iHamadFahad7) | [帖](https://x.com/iHamadFahad7/status/2133517748823105685) | 觀點 |
+| 2026-12-17 19:00:56 | [@mixvoronezh](https://x.com/mixvoronezh) | [帖](https://x.com/mixvoronezh/status/2133517799603753373) | 觀點 |
+| 2026-12-17 19:01:44 | [@EcoOneE](https://x.com/EcoOneE) | [帖](https://x.com/EcoOneE/status/2133518000191869190) | 觀點 |
+| 2026-12-17 19:02:42 | [@asiadailyorg](https://x.com/asiadailyorg) | [帖](https://x.com/asiadailyorg/status/2133518242425762018) | 觀點 |
+| 2026-12-17 19:05:00 | [@FiinnAI](https://x.com/FiinnAI) | [帖](https://x.com/FiinnAI/status/2133518821738561645) | 觀點 |
+| 2026-12-17 19:07:01 | [@bravr](https://x.com/bravr) | [帖](https://x.com/bravr/status/2133519328213356881) | 觀點 |
+| 2026-12-17 19:07:40 | [@holyliquidd](https://x.com/holyliquidd) | [帖](https://x.com/holyliquidd/status/2133519493272117516) | 觀點 |
+| 2026-12-17 19:12:16 | [@orjacin](https://x.com/orjacin) | [帖](https://x.com/orjacin/status/2133520649452765690) | 觀點 |
+| 2026-12-17 19:12:41 | [@Tuishangxingzhe](https://x.com/Tuishangxingzhe) | [帖](https://x.com/Tuishangxingzhe/status/2133520754264162316) | 觀點 |
+| 2026-12-17 19:13:18 | [@voxmerix](https://x.com/voxmerix) | [帖](https://x.com/voxmerix/status/2133520909726277897) | 觀點 |
+| 2026-12-17 19:14:00 | [@victorhan2012](https://x.com/victorhan2012) | [帖](https://x.com/victorhan2012/status/2133521085111177427) | 觀點 |
+| 2026-12-17 19:14:32 | [@nieledran](https://x.com/nieledran) | [帖](https://x.com/nieledran/status/2133521219244761316) | 觀點 |
+| 2026-12-17 19:14:41 | [@SosaTT_crypto](https://x.com/SosaTT_crypto) | [帖](https://x.com/SosaTT_crypto/status/2133521259539595732) | 觀點 |
+| 2026-12-17 19:14:46 | [@wtfdivyanshh](https://x.com/wtfdivyanshh) | [帖](https://x.com/wtfdivyanshh/status/2133521279143776554) | 觀點 |
+| 2026-12-17 19:15:00 | [@leo114119](https://x.com/leo114119) | [帖](https://x.com/leo114119/status/2133521336626716707) | 觀點 |
+| 2026-12-17 19:15:01 | [@jl19831113](https://x.com/jl19831113) | [帖](https://x.com/jl19831113/status/2133521341269549476) | 觀點 |
+| 2026-12-17 19:15:07 | [@SHAyesbullshi](https://x.com/SHAyesbullshi) | [帖](https://x.com/SHAyesbullshi/status/2133521369208181158) | 觀點 |
+| 2026-12-17 19:15:27 | [@Curioster_](https://x.com/Curioster_) | [帖](https://x.com/Curioster_/status/2133521452519276709) | 轉述他人作品 |
+| 2026-12-17 19:15:42 | [@OsamikProd](https://x.com/OsamikProd) | [帖](https://x.com/OsamikProd/status/2133521515047993554) | 觀點 |
+| 2026-12-17 19:15:56 | [@Nishant_N_25](https://x.com/Nishant_N_25) | [帖](https://x.com/Nishant_N_25/status/2133521573390819552) | 觀點 |
+| 2026-12-17 19:16:01 | [@axrbarsic](https://x.com/axrbarsic) | [帖](https://x.com/axrbarsic/status/2133521594550976567) | 轉述他人實測 |
+| 2026-12-17 19:16:13 | [@2025jiker](https://x.com/2025jiker) | [帖](https://x.com/2025jiker/status/2133521642454470874) | 觀點 |
+| 2026-12-17 19:16:28 | [@AnthnyP__1](https://x.com/AnthnyP__1) | [帖](https://x.com/AnthnyP__1/status/2133521705633218699) | 觀點 |
+| 2026-12-17 19:16:30 | [@JiangGaoChao](https://x.com/JiangGaoChao) | [帖](https://x.com/JiangGaoChao/status/2133521716395770192) | 觀點 |
+| 2026-12-17 19:16:44 | [@AtharvaKesh23](https://x.com/AtharvaKesh23) | [帖](https://x.com/AtharvaKesh23/status/2133521773991809348) | 轉述他人實測 |
+| 2026-12-17 19:16:58 | [@karasukami_ai](https://x.com/karasukami_ai) | [帖](https://x.com/karasukami_ai/status/2133521831407821289) | 轉述他人作品 |
+| 2026-12-17 19:19:25 | [@kumo0x](https://x.com/kumo0x) | [帖](https://x.com/kumo0x/status/2133522451241836936) | 教學 |
+| 2026-12-17 19:20:08 | [@TheTomLabs](https://x.com/TheTomLabs) | [帖](https://x.com/TheTomLabs/status/2133522628014981630) | 觀點 |
+| 2026-12-17 19:20:37 | [@MuralistRNow](https://x.com/MuralistRNow) | [帖](https://x.com/MuralistRNow/status/2133522752669978632) | 觀點 |
+| 2026-12-17 19:23:38 | [@kaylaonthestage](https://x.com/kaylaonthestage) | [帖](https://x.com/kaylaonthestage/status/2133523509544390784) | 觀點 |
+| 2026-12-17 19:23:51 | [@wladefant](https://x.com/wladefant) | [帖](https://x.com/wladefant/status/2133523566985396281) | 觀點 |
+| 2026-12-17 19:25:43 | [@LeviTurk](https://x.com/LeviTurk) | [帖](https://x.com/LeviTurk/status/2133524033018970305) | 觀點 |
+| 2026-12-17 19:27:32 | [@BonVangUFO](https://x.com/BonVangUFO) | [帖](https://x.com/BonVangUFO/status/2133524492437930407) | 觀點 |
+| 2026-12-17 19:27:52 | [@Thelissa_bk](https://x.com/Thelissa_bk) | [帖](https://x.com/Thelissa_bk/status/2133524576675979612) | 觀點 |
+| 2026-12-17 19:28:22 | [@sanpibo](https://x.com/sanpibo) | [帖](https://x.com/sanpibo/status/2133524702023065693) | 轉述他人實測 |
+| 2026-12-17 19:28:26 | [@AIwin7722](https://x.com/AIwin7722) | [帖](https://x.com/AIwin7722/status/2133524717109944825) | 觀點 |
+| 2026-12-17 19:29:00 | [@ohouhou717](https://x.com/ohouhou717) | [帖](https://x.com/ohouhou717/status/2133524860014084291) | 觀點 |
+| 2026-12-17 19:29:15 | [@ZeYe_Lun](https://x.com/ZeYe_Lun) | [帖](https://x.com/ZeYe_Lun/status/2133524922676711742) | 觀點 |
+| 2026-12-17 19:29:23 | [@Nolimitzor_X](https://x.com/Nolimitzor_X) | [帖](https://x.com/Nolimitzor_X/status/2133524955526758589) | 觀點 |
+| 2026-12-17 19:29:23 | [@ApollonVisual](https://x.com/ApollonVisual) | [帖](https://x.com/ApollonVisual/status/2133524957820854626) | 觀點 |
+| 2026-12-17 19:29:51 | [@banxing_Nox](https://x.com/banxing_Nox) | [帖](https://x.com/banxing_Nox/status/2133525076901241145) | 觀點 |
+| 2026-12-17 19:30:00 | [@TeksEdge](https://x.com/TeksEdge) | [帖](https://x.com/TeksEdge/status/2133525111890452853) | 觀點 |
+| 2026-12-17 19:30:00 | [@reallive3tv](https://x.com/reallive3tv) | [帖](https://x.com/reallive3tv/status/2133525113564004482) | 觀點 |
+| 2026-12-17 19:30:01 | [@Betaer](https://x.com/Betaer) | [帖](https://x.com/Betaer/status/2133525116138975723) | 轉述他人實測 |
+| 2026-12-17 19:30:01 | [@love2cai](https://x.com/love2cai) | [帖](https://x.com/love2cai/status/2133525117011435637) | 轉述他人實測 |
+| 2026-12-17 19:30:01 | [@aitechtrend](https://x.com/aitechtrend) | [帖](https://x.com/aitechtrend/status/2133525117619810601) | 轉述他人實測 |
+| 2026-12-17 19:30:01 | [@aisauce_](https://x.com/aisauce_) | [帖](https://x.com/aisauce_/status/2133525118223544326) | 觀點 |
+| 2026-12-17 19:30:10 | [@AndrewGinns](https://x.com/AndrewGinns) | [帖](https://x.com/AndrewGinns/status/2133525155892838588) | 觀點 |
+| 2026-12-17 19:30:12 | [@edgrows](https://x.com/edgrows) | [帖](https://x.com/edgrows/status/2133525164469973392) | 觀點 |
+| 2026-12-17 19:30:31 | [@Korben](https://x.com/Korben) | [帖](https://x.com/Korben/status/2133525241913561392) | 觀點 |
+| 2026-12-17 19:30:31 | [@korben_rss](https://x.com/korben_rss) | [帖](https://x.com/korben_rss/status/2133525242282688542) | 觀點 |
+| 2026-12-17 19:30:48 | [@pingchin](https://x.com/pingchin) | [帖](https://x.com/pingchin/status/2133525314949066972) | 觀點 |
+| 2026-12-17 19:31:00 | [@AveryRunsAI](https://x.com/AveryRunsAI) | [帖](https://x.com/AveryRunsAI/status/2133525364257554929) | 觀點 |
+| 2026-12-17 19:31:10 | [@TsanPo_L](https://x.com/TsanPo_L) | [帖](https://x.com/TsanPo_L/status/2133525406125068709) | 觀點 |
+| 2026-12-17 19:31:18 | [@mai_world_7878](https://x.com/mai_world_7878) | [帖](https://x.com/mai_world_7878/status/2133525437934719365) | 觀點 |
+| 2026-12-17 19:31:53 | [@wi_pah](https://x.com/wi_pah) | [帖](https://x.com/wi_pah/status/2133525585502908884) | 觀點 |
+| 2026-12-17 19:32:57 | [@An2002Dk](https://x.com/An2002Dk) | [帖](https://x.com/An2002Dk/status/2133525855871910204) | 轉述他人實測 |
+| 2026-12-17 19:34:21 | [@jeniiewow](https://x.com/jeniiewow) | [帖](https://x.com/jeniiewow/status/2133526207769829824) | 合集 |
+| 2026-12-17 19:34:59 | [@HeyTIBai](https://x.com/HeyTIBai) | [帖](https://x.com/HeyTIBai/status/2133526368675844152) | 觀點 |
+| 2026-12-17 19:35:28 | [@xbquan](https://x.com/xbquan) | [帖](https://x.com/xbquan/status/2133526487949349149) | 玩笑 |
+| 2026-12-17 19:36:00 | [@ZhuLingxuan](https://x.com/ZhuLingxuan) | [帖](https://x.com/ZhuLingxuan/status/2133526621592093130) | 觀點 |
+| 2026-12-17 19:41:13 | [@aryanlabde](https://x.com/aryanlabde) | [帖](https://x.com/aryanlabde/status/2133527934808023097) | 觀點 |
+| 2026-12-17 19:43:50 | [@SkadooshGG](https://x.com/SkadooshGG) | [帖](https://x.com/SkadooshGG/status/2133528593284374781) | 推廣 |
+| 2026-12-17 19:44:00 | [@TellSearcher](https://x.com/TellSearcher) | [帖](https://x.com/TellSearcher/status/2133528635080331328) | 轉述他人實測 |
+| 2026-12-17 19:44:09 | [@ai_imayui](https://x.com/ai_imayui) | [帖](https://x.com/ai_imayui/status/2133528675685724162) | 無畫面演示 |
+| 2026-12-17 19:44:38 | [@pero_bits](https://x.com/pero_bits) | [帖](https://x.com/pero_bits/status/2133528795877392391) | 觀點 |
+| 2026-12-17 19:44:48 | [@IvankaTrumfa](https://x.com/IvankaTrumfa) | [帖](https://x.com/IvankaTrumfa/status/2133528837782749494) | 轉述他人實測 |
+| 2026-12-17 19:44:55 | [@BNFP2024](https://x.com/BNFP2024) | [帖](https://x.com/BNFP2024/status/2133528865888981484) | 觀點 |
+| 2026-12-17 19:45:00 | [@mash3ry](https://x.com/mash3ry) | [帖](https://x.com/mash3ry/status/2133528887120232540) | 轉述他人實測 |
+| 2026-12-17 19:45:00 | [@OdakTV1](https://x.com/OdakTV1) | [帖](https://x.com/OdakTV1/status/2133528887485243645) | 轉述他人實測 |
+| 2026-12-17 19:45:05 | [@brain_stimulus](https://x.com/brain_stimulus) | [帖](https://x.com/brain_stimulus/status/2133528908179833223) | 轉述他人實測 |
+| 2026-12-17 19:45:17 | [@Baptoshi](https://x.com/Baptoshi) | [帖](https://x.com/Baptoshi/status/2133528957433573506) | 轉述他人作品 |
+| 2026-12-17 19:46:04 | [@Nagihei_isono](https://x.com/Nagihei_isono) | [帖](https://x.com/Nagihei_isono/status/2133529156948537552) | 感想 |
+| 2026-12-17 19:46:10 | [@zcy314](https://x.com/zcy314) | [帖](https://x.com/zcy314/status/2133529180499485108) | 轉述他人作品 |
+| 2026-12-17 19:46:15 | [@spazio_hd](https://x.com/spazio_hd) | [帖](https://x.com/spazio_hd/status/2133529202800386115) | 轉述他人實測 |
+| 2026-12-17 19:46:21 | [@u_0bt](https://x.com/u_0bt) | [帖](https://x.com/u_0bt/status/2133529228150780359) | 觀點 |
+| 2026-12-17 19:46:40 | [@IberBitcoin](https://x.com/IberBitcoin) | [帖](https://x.com/IberBitcoin/status/2133529308132262391) | 觀點 |
+| 2026-12-17 19:46:50 | [@axrbarsic](https://x.com/axrbarsic) | [帖](https://x.com/axrbarsic/status/2133529348019761626) | 轉述他人作品 |
+| 2026-12-17 19:46:54 | [@RadarFuturo](https://x.com/RadarFuturo) | [帖](https://x.com/RadarFuturo/status/2133529365149553008) | 觀點 |
+| 2026-12-17 19:47:04 | [@allen5951](https://x.com/allen5951) | [帖](https://x.com/allen5951/status/2133529408061530246) | 觀點 |
+| 2026-12-17 19:47:15 | [@pacifistbuilds](https://x.com/pacifistbuilds) | [帖](https://x.com/pacifistbuilds/status/2133529453888245872) | 觀點 |
+| 2026-12-17 19:50:04 | [@aeminy6](https://x.com/aeminy6) | [帖](https://x.com/aeminy6/status/2133530164239945950) | 觀點 |
+| 2026-12-17 19:50:29 | [@aiwithadb](https://x.com/aiwithadb) | [帖](https://x.com/aiwithadb/status/2133530268036104234) | 觀點 |
+| 2026-12-17 20:00:00 | [@PrismChemAI](https://x.com/PrismChemAI) | [帖](https://x.com/PrismChemAI/status/2133532661306298529) | 觀點 |
+| 2026-12-17 20:00:01 | [@maywrld01](https://x.com/maywrld01) | [帖](https://x.com/maywrld01/status/2133532665978737063) | 轉述他人實測 |
+| 2026-12-17 20:00:02 | [@artembkk](https://x.com/artembkk) | [帖](https://x.com/artembkk/status/2133532670713831582) | 轉述他人實測 |
+| 2026-12-17 20:00:03 | [@rubenhassid](https://x.com/rubenhassid) | [帖](https://x.com/rubenhassid/status/2133532673863975047) | 觀點 |
+| 2026-12-17 20:00:05 | [@learnwithcheer](https://x.com/learnwithcheer) | [帖](https://x.com/learnwithcheer/status/2133532684861526082) | 轉述他人實測 |
+| 2026-12-17 20:00:06 | [@willwang_xx](https://x.com/willwang_xx) | [帖](https://x.com/willwang_xx/status/2133532687239373092) | 觀點 |
+| 2026-12-17 20:00:14 | [@nikkuv5787](https://x.com/nikkuv5787) | [帖](https://x.com/nikkuv5787/status/2133532722849280231) | 轉述他人實測 |
+| 2026-12-17 20:00:17 | [@LeninUGReal](https://x.com/LeninUGReal) | [帖](https://x.com/LeninUGReal/status/2133532733104169209) | 觀點 |
+| 2026-12-17 20:00:28 | [@ai_singularitx](https://x.com/ai_singularitx) | [帖](https://x.com/ai_singularitx/status/2133532780646498587) | 教學 |
+| 2026-12-17 20:00:32 | [@AvayIran3](https://x.com/AvayIran3) | [帖](https://x.com/AvayIran3/status/2133532795112656945) | 觀點 |
+| 2026-12-17 20:00:34 | [@BodenViews](https://x.com/BodenViews) | [帖](https://x.com/BodenViews/status/2133532804063633896) | 觀點 |
+| 2026-12-17 20:00:36 | [@stichtechnology](https://x.com/stichtechnology) | [帖](https://x.com/stichtechnology/status/2133532812351529304) | 轉述他人實測 |
+| 2026-12-17 20:00:54 | [@swordBluesy](https://x.com/swordBluesy) | [帖](https://x.com/swordBluesy/status/2133532889073549671) | 轉述他人實測 |
+| 2026-12-17 20:01:02 | [@bobbymorris280](https://x.com/bobbymorris280) | [帖](https://x.com/bobbymorris280/status/2133532923315826748) | 觀點 |
+| 2026-12-17 20:01:07 | [@Jiao669](https://x.com/Jiao669) | [帖](https://x.com/Jiao669/status/2133532945012883945) | 觀點 |
+| 2026-12-17 20:01:15 | [@mary_nekyia](https://x.com/mary_nekyia) | [帖](https://x.com/mary_nekyia/status/2133532977745576009) | 觀點 |
+| 2026-12-17 20:01:37 | [@DeciStrategy](https://x.com/DeciStrategy) | [帖](https://x.com/DeciStrategy/status/2133533071274016850) | 觀點 |
+| 2026-12-17 20:08:05 | [@hakimieiqbal](https://x.com/hakimieiqbal) | [帖](https://x.com/hakimieiqbal/status/2133534695644184996) | 轉述他人作品 |
+| 2026-12-17 20:14:28 | [@imocone](https://x.com/imocone) | [帖](https://x.com/imocone/status/2133536304520470781) | 觀點 |
+| 2026-12-17 20:14:33 | [@feifeifree35750](https://x.com/feifeifree35750) | [帖](https://x.com/feifeifree35750/status/2133536321973195163) | 觀點 |
+| 2026-12-17 20:14:51 | [@g0shxx](https://x.com/g0shxx) | [帖](https://x.com/g0shxx/status/2133536400418955330) | 觀點 |
+| 2026-12-17 20:15:00 | [@WAdam_bossman](https://x.com/WAdam_bossman) | [帖](https://x.com/WAdam_bossman/status/2133536437345882608) | 轉述他人實測 |
+| 2026-12-17 20:15:00 | [@ElliotAlderOnX](https://x.com/ElliotAlderOnX) | [帖](https://x.com/ElliotAlderOnX/status/2133536437685645553) | 轉述他人作品 |
+| 2026-12-17 20:15:03 | [@OriginCoderai](https://x.com/OriginCoderai) | [帖](https://x.com/OriginCoderai/status/2133536451736322064) | 觀點 |
+| 2026-12-17 20:15:41 | [@thefusioncube](https://x.com/thefusioncube) | [帖](https://x.com/thefusioncube/status/2133536608930734561) | 觀點 |
+| 2026-12-17 20:15:42 | [@Alex_dc](https://x.com/Alex_dc) | [帖](https://x.com/Alex_dc/status/2133536614764929043) | 觀點 |
+| 2026-12-17 20:15:45 | [@mud_it24](https://x.com/mud_it24) | [帖](https://x.com/mud_it24/status/2133536624701309219) | 轉述他人實測 |
+| 2026-12-17 20:15:47 | [@PonyNull](https://x.com/PonyNull) | [帖](https://x.com/PonyNull/status/2133536635916787899) | 觀點 |
+| 2026-12-17 20:15:55 | [@mkoneth](https://x.com/mkoneth) | [帖](https://x.com/mkoneth/status/2133536668452028686) | 觀點 |
+| 2026-12-17 20:16:09 | [@jevonsweekly](https://x.com/jevonsweekly) | [帖](https://x.com/jevonsweekly/status/2133536725880496201) | 觀點 |
+| 2026-12-17 20:16:11 | [@KonanNow1](https://x.com/KonanNow1) | [帖](https://x.com/KonanNow1/status/2133536734419857423) | 觀點 |
+| 2026-12-17 20:16:15 | [@Ethan_xhlin](https://x.com/Ethan_xhlin) | [帖](https://x.com/Ethan_xhlin/status/2133536750048104768) | 轉述他人實測 |
+| 2026-12-17 20:16:17 | [@imocone](https://x.com/imocone) | [帖](https://x.com/imocone/status/2133536759459832267) | 觀點 |
+| 2026-12-17 20:16:21 | [@valhist](https://x.com/valhist) | [帖](https://x.com/valhist/status/2133536775159050400) | 觀點 |
+| 2026-12-17 20:30:00 | [@HumanAndAI_](https://x.com/HumanAndAI_) | [帖](https://x.com/HumanAndAI_/status/2133540213989441820) | 轉述基準 |
+| 2026-12-17 20:30:01 | [@R0h1t_Sharma_](https://x.com/R0h1t_Sharma_) | [帖](https://x.com/R0h1t_Sharma_/status/2133540217428853138) | 轉述他人實測 |
+| 2026-12-17 20:30:01 | [@bottleneckia](https://x.com/bottleneckia) | [帖](https://x.com/bottleneckia/status/2133540218435166493) | 觀點 |
+| 2026-12-17 20:30:02 | [@tutuMochi](https://x.com/tutuMochi) | [帖](https://x.com/tutuMochi/status/2133540221027483828) | 觀點 |
+| 2026-12-17 20:30:07 | [@abus3oud](https://x.com/abus3oud) | [帖](https://x.com/abus3oud/status/2133540240174329976) | 觀點 |
+| 2026-12-17 20:30:41 | [@ozones1](https://x.com/ozones1) | [帖](https://x.com/ozones1/status/2133540382390771718) | 觀點 |
+| 2026-12-17 20:30:47 | [@Surendar__05](https://x.com/Surendar__05) | [帖](https://x.com/Surendar__05/status/2133540411075358902) | 觀點 |
+| 2026-12-17 20:30:51 | [@0xDxtrX](https://x.com/0xDxtrX) | [帖](https://x.com/0xDxtrX/status/2133540425122320790) | 觀點 |
+| 2026-12-17 20:30:53 | [@techniahq](https://x.com/techniahq) | [帖](https://x.com/techniahq/status/2133540436195094965) | 觀點 |
+| 2026-12-17 20:30:56 | [@xgq8ju](https://x.com/xgq8ju) | [帖](https://x.com/xgq8ju/status/2133540448484704507) | 轉述他人實測 |
+| 2026-12-17 20:30:59 | [@stefbuildsai](https://x.com/stefbuildsai) | [帖](https://x.com/stefbuildsai/status/2133540461369237959) | 轉述他人作品 |
+| 2026-12-17 20:31:06 | [@DiazCohenJulio](https://x.com/DiazCohenJulio) | [帖](https://x.com/DiazCohenJulio/status/2133540488212811821) | 觀點 |
+| 2026-12-17 20:31:08 | [@tropical_ai](https://x.com/tropical_ai) | [帖](https://x.com/tropical_ai/status/2133540496190660820) | 觀點 |
+| 2026-12-17 20:31:23 | [@TheDeep_State6](https://x.com/TheDeep_State6) | [帖](https://x.com/TheDeep_State6/status/2133540561093378387) | 觀點 |
+| 2026-12-17 20:31:30 | [@duoyun_77](https://x.com/duoyun_77) | [帖](https://x.com/duoyun_77/status/2133540587706184151) | 觀點 |
+| 2026-12-17 20:31:31 | [@Trulabstudio](https://x.com/Trulabstudio) | [帖](https://x.com/Trulabstudio/status/2133540592500019547) | 教學 |
+| 2026-12-17 20:31:35 | [@JianWeiSignal](https://x.com/JianWeiSignal) | [帖](https://x.com/JianWeiSignal/status/2133540609071997064) | 觀點 |
+| 2026-12-17 20:31:52 | [@DSV___](https://x.com/DSV___) | [帖](https://x.com/DSV___/status/2133540683176956265) | 觀點 |
+| 2026-12-17 20:31:56 | [@Aadhya_0](https://x.com/Aadhya_0) | [帖](https://x.com/Aadhya_0/status/2133540696791679018) | 觀點 |
+| 2026-12-17 20:32:00 | [@EmonData](https://x.com/EmonData) | [帖](https://x.com/EmonData/status/2133540715174977964) | 觀點 |
+| 2026-12-17 20:32:04 | [@dream_dugan](https://x.com/dream_dugan) | [帖](https://x.com/dream_dugan/status/2133540732996857948) | 觀點 |
+| 2026-12-17 20:42:49 | [@WilliamLamkin](https://x.com/WilliamLamkin) | [帖](https://x.com/WilliamLamkin/status/2133543436288475559) | 觀點 |
+| 2026-12-17 20:43:00 | [@ShanRemix33035](https://x.com/ShanRemix33035) | [帖](https://x.com/ShanRemix33035/status/2133543482715476161) | 觀點 |
+| 2026-12-17 20:43:00 | [@yayajj666](https://x.com/yayajj666) | [帖](https://x.com/yayajj666/status/2133543484980396236) | 觀點 |
+| 2026-12-17 20:43:03 | [@jayakavuru](https://x.com/jayakavuru) | [帖](https://x.com/jayakavuru/status/2133543497169039406) | 觀點 |
+| 2026-12-17 20:43:21 | [@BrandonStMartin](https://x.com/BrandonStMartin) | [帖](https://x.com/BrandonStMartin/status/2133543571043106846) | 觀點 |
+| 2026-12-17 20:44:06 | [@kled](https://x.com/kled) | [帖](https://x.com/kled/status/2133543758733918568) | 觀點 |
+| 2026-12-17 20:44:18 | [@MaxVoyage100](https://x.com/MaxVoyage100) | [帖](https://x.com/MaxVoyage100/status/2133543811636679020) | 觀點 |
+| 2026-12-17 20:44:50 | [@daveylan2](https://x.com/daveylan2) | [帖](https://x.com/daveylan2/status/2133543943531102640) | 轉述他人作品 |
+| 2026-12-17 20:45:12 | [@0xForce_](https://x.com/0xForce_) | [帖](https://x.com/0xForce_/status/2133544038024269828) | 觀點 |
+| 2026-12-17 20:45:13 | [@AiEhud19615](https://x.com/AiEhud19615) | [帖](https://x.com/AiEhud19615/status/2133544040964509984) | 推廣 |
+| 2026-12-17 20:45:59 | [@Aurora_4042](https://x.com/Aurora_4042) | [帖](https://x.com/Aurora_4042/status/2133544236561928635) | 觀點 |
+| 2026-12-17 20:46:00 | [@Airf83](https://x.com/Airf83) | [帖](https://x.com/Airf83/status/2133544237396349157) | 觀點 |
+| 2026-12-17 20:46:01 | [@KaceeRAllen](https://x.com/KaceeRAllen) | [帖](https://x.com/KaceeRAllen/status/2133544241016057872) | 觀點 |
+| 2026-12-17 20:46:23 | [@Autum0331](https://x.com/Autum0331) | [帖](https://x.com/Autum0331/status/2133544336713551931) | 觀點 |
+| 2026-12-17 21:00:01 | [@psyhiris](https://x.com/psyhiris) | [帖](https://x.com/psyhiris/status/2133547767503151258) | 無關 |
+| 2026-12-17 21:00:01 | [@humzaakhalid](https://x.com/humzaakhalid) | [帖](https://x.com/humzaakhalid/status/2133547767511585034) | 觀點 |
+| 2026-12-17 21:00:02 | [@Hayes_Cui](https://x.com/Hayes_Cui) | [帖](https://x.com/Hayes_Cui/status/2133547768626966578) | 無關 |
+| 2026-12-17 21:00:03 | [@dorszafranski](https://x.com/dorszafranski) | [帖](https://x.com/dorszafranski/status/2133547773257748859) | 觀點 |
+| 2026-12-17 21:00:03 | [@hualulinyun](https://x.com/hualulinyun) | [帖](https://x.com/hualulinyun/status/2133547775966974012) | 觀點 |
+| 2026-12-17 21:00:04 | [@mii4Web3](https://x.com/mii4Web3) | [帖](https://x.com/mii4Web3/status/2133547778911437026) | 觀點 |
+| 2026-12-17 21:00:04 | [@bingbing2j2n](https://x.com/bingbing2j2n) | [帖](https://x.com/bingbing2j2n/status/2133547779503042694) | 觀點 |
+| 2026-12-17 21:00:10 | [@i_am_Kaycee03](https://x.com/i_am_Kaycee03) | [帖](https://x.com/i_am_Kaycee03/status/2133547803251007597) | 轉述他人實測 |
+| 2026-12-17 21:00:10 | [@ResetTor](https://x.com/ResetTor) | [帖](https://x.com/ResetTor/status/2133547805172240694) | 轉述他人實測 |
+| 2026-12-17 21:00:12 | [@seeconvm](https://x.com/seeconvm) | [帖](https://x.com/seeconvm/status/2133547813069840505) | 觀點 |
+| 2026-12-17 21:00:23 | [@ai_gojo1](https://x.com/ai_gojo1) | [帖](https://x.com/ai_gojo1/status/2133547857625915873) | 觀點 |
+| 2026-12-17 21:00:55 | [@redmarktr](https://x.com/redmarktr) | [帖](https://x.com/redmarktr/status/2133547992103989468) | 觀點 |
+| 2026-12-17 21:00:58 | [@CodeByPoonam](https://x.com/CodeByPoonam) | [帖](https://x.com/CodeByPoonam/status/2133548007123714366) | 觀點 |
+| 2026-12-17 21:01:02 | [@Amnaaach_](https://x.com/Amnaaach_) | [帖](https://x.com/Amnaaach_/status/2133548023594582206) | 轉述他人作品 |
+| 2026-12-17 21:01:09 | [@allenhe168](https://x.com/allenhe168) | [帖](https://x.com/allenhe168/status/2133548050203455887) | 轉述他人實測 |
+| 2026-12-17 21:01:20 | [@TxCyberNet](https://x.com/TxCyberNet) | [帖](https://x.com/TxCyberNet/status/2133548099465282015) | 觀點 |
+| 2026-12-17 21:01:42 | [@uu0510_btc](https://x.com/uu0510_btc) | [帖](https://x.com/uu0510_btc/status/2133548188422566346) | 觀點 |
+| 2026-12-17 21:01:51 | [@NullNekoAI](https://x.com/NullNekoAI) | [帖](https://x.com/NullNekoAI/status/2133548226305544628) | 觀點 |
+| 2026-12-17 21:01:57 | [@alishohadaee](https://x.com/alishohadaee) | [帖](https://x.com/alishohadaee/status/2133548253295661068) | 觀點 |
+| 2026-12-17 21:14:38 | [@darkwebhaber](https://x.com/darkwebhaber) | [帖](https://x.com/darkwebhaber/status/2133551446008234090) | 轉述他人實測 |
+| 2026-12-17 21:14:47 | [@Rakel076](https://x.com/Rakel076) | [帖](https://x.com/Rakel076/status/2133551482704195957) | 觀點 |
+| 2026-12-17 21:14:49 | [@GrahamHod56](https://x.com/GrahamHod56) | [帖](https://x.com/GrahamHod56/status/2133551490249707888) | 轉述他人實測 |
+| 2026-12-17 21:14:57 | [@techtasium](https://x.com/techtasium) | [帖](https://x.com/techtasium/status/2133551523044929999) | 觀點 |
+| 2026-12-17 21:15:00 | [@paleknight](https://x.com/paleknight) | [帖](https://x.com/paleknight/status/2133551535733018945) | 轉述他人實測 |
+| 2026-12-17 21:15:03 | [@alex_prompter](https://x.com/alex_prompter) | [帖](https://x.com/alex_prompter/status/2133551549117002099) | 觀點 |
+| 2026-12-17 21:15:10 | [@MOSCOW_EN](https://x.com/MOSCOW_EN) | [帖](https://x.com/MOSCOW_EN/status/2133551576753357207) | 轉述他人實測 |
+| 2026-12-17 21:15:13 | [@Stargridcompass](https://x.com/Stargridcompass) | [帖](https://x.com/Stargridcompass/status/2133551592657842456) | 轉述他人實測 |
+| 2026-12-17 21:15:14 | [@sonuv_dev](https://x.com/sonuv_dev) | [帖](https://x.com/sonuv_dev/status/2133551593987674448) | 觀點 |
+| 2026-12-17 21:15:23 | [@qhov3k](https://x.com/qhov3k) | [帖](https://x.com/qhov3k/status/2133551631652577704) | 觀點 |
+| 2026-12-17 21:15:23 | [@adhirajranjann](https://x.com/adhirajranjann) | [帖](https://x.com/adhirajranjann/status/2133551633460265197) | 觀點 |
+| 2026-12-17 21:15:29 | [@duoyun_77](https://x.com/duoyun_77) | [帖](https://x.com/duoyun_77/status/2133551658189885654) | 觀點 |
+| 2026-12-17 21:15:33 | [@samuel_nnaeto](https://x.com/samuel_nnaeto) | [帖](https://x.com/samuel_nnaeto/status/2133551676447461417) | 轉述他人實測 |
+| 2026-12-17 21:15:36 | [@friendlyglyph](https://x.com/friendlyglyph) | [帖](https://x.com/friendlyglyph/status/2133551685968781490) | 觀點 |
+| 2026-12-17 21:15:40 | [@pallapw1](https://x.com/pallapw1) | [帖](https://x.com/pallapw1/status/2133551703798747388) | 觀點 |
+| 2026-12-17 21:15:50 | [@fang_laoshi](https://x.com/fang_laoshi) | [帖](https://x.com/fang_laoshi/status/2133551745892864457) | 轉述基準 |
+| 2026-12-17 21:16:08 | [@KRONIKInsights](https://x.com/KRONIKInsights) | [帖](https://x.com/KRONIKInsights/status/2133551820656308444) | 轉述他人實測 |
+| 2026-12-17 21:16:16 | [@morpphhhaw](https://x.com/morpphhhaw) | [帖](https://x.com/morpphhhaw/status/2133551857494569059) | 推廣 |
+| 2026-12-17 21:16:28 | [@AdelDeveloperX](https://x.com/AdelDeveloperX) | [帖](https://x.com/AdelDeveloperX/status/2133551904659501500) | 觀點 |
+| 2026-12-17 21:16:32 | [@mixpot](https://x.com/mixpot) | [帖](https://x.com/mixpot/status/2133551923035050480) | 觀點 |
+| 2026-12-17 21:16:45 | [@kt_bnb](https://x.com/kt_bnb) | [帖](https://x.com/kt_bnb/status/2133551975421894841) | 觀點 |
+| 2026-12-17 21:18:00 | [@burnedcore](https://x.com/burnedcore) | [帖](https://x.com/burnedcore/status/2133552291722489993) | 觀點 |
+| 2026-12-17 21:30:01 | [@linqi601](https://x.com/linqi601) | [帖](https://x.com/linqi601/status/2133555317581496579) | 觀點 |
+| 2026-12-17 21:30:02 | [@RustyOnLife](https://x.com/RustyOnLife) | [帖](https://x.com/RustyOnLife/status/2133555318244233603) | 無關 |
+| 2026-12-17 21:30:10 | [@GK_Trustee](https://x.com/GK_Trustee) | [帖](https://x.com/GK_Trustee/status/2133555353061109814) | 轉述他人作品 |
+| 2026-12-17 21:30:13 | [@MaoShiLao](https://x.com/MaoShiLao) | [帖](https://x.com/MaoShiLao/status/2133555365652635658) | 觀點 |
+| 2026-12-17 21:30:19 | [@marfinxx](https://x.com/marfinxx) | [帖](https://x.com/marfinxx/status/2133555391434768447) | 轉述他人實測 |
+| 2026-12-17 21:30:20 | [@KattySynder](https://x.com/KattySynder) | [帖](https://x.com/KattySynder/status/2133555394593087922) | 轉述他人實測 |
+| 2026-12-17 21:30:31 | [@GemsofViral](https://x.com/GemsofViral) | [帖](https://x.com/GemsofViral/status/2133555441364054512) | 轉述他人實測 |
+| 2026-12-17 21:30:32 | [@medya3tr](https://x.com/medya3tr) | [帖](https://x.com/medya3tr/status/2133555445390328258) | 轉述他人實測 |
+| 2026-12-17 21:30:38 | [@DataChaz](https://x.com/DataChaz) | [帖](https://x.com/DataChaz/status/2133555471252611208) | 同一作品重複 |
+| 2026-12-17 21:30:41 | [@sk1851792](https://x.com/sk1851792) | [帖](https://x.com/sk1851792/status/2133555481788715123) | 轉述他人實測 |
+| 2026-12-17 21:30:46 | [@OmaDiamond](https://x.com/OmaDiamond) | [帖](https://x.com/OmaDiamond/status/2133555502642512133) | 觀點 |
+| 2026-12-17 21:30:48 | [@1111w5e6](https://x.com/1111w5e6) | [帖](https://x.com/1111w5e6/status/2133555511375347999) | 轉述他人實測 |
+| 2026-12-17 21:30:57 | [@DataChaz](https://x.com/DataChaz) | [帖](https://x.com/DataChaz/status/2133555550122291252) | 轉述他人實測 |
+| 2026-12-17 21:31:02 | [@tetumemo](https://x.com/tetumemo) | [帖](https://x.com/tetumemo/status/2133555571815337986) | 轉述他人實測 |
+| 2026-12-17 21:31:03 | [@yorimichiCafe00](https://x.com/yorimichiCafe00) | [帖](https://x.com/yorimichiCafe00/status/2133555576093520172) | 觀點 |
+| 2026-12-17 21:31:20 | [@NitroFullActu](https://x.com/NitroFullActu) | [帖](https://x.com/NitroFullActu/status/2133555648570789927) | 觀點 |
+| 2026-12-17 21:31:33 | [@MCharles55230](https://x.com/MCharles55230) | [帖](https://x.com/MCharles55230/status/2133555703377973727) | 轉述他人作品 |
+| 2026-12-17 21:31:35 | [@aisignaldrift](https://x.com/aisignaldrift) | [帖](https://x.com/aisignaldrift/status/2133555711619830017) | 觀點 |
+| 2026-12-17 21:44:00 | [@gshota666](https://x.com/gshota666) | [帖](https://x.com/gshota666/status/2133558833993986378) | 觀點 |
+| 2026-12-17 21:44:02 | [@MaoShiLao](https://x.com/MaoShiLao) | [帖](https://x.com/MaoShiLao/status/2133558843854782905) | 觀點 |
+| 2026-12-17 21:44:13 | [@Lxt911](https://x.com/Lxt911) | [帖](https://x.com/Lxt911/status/2133558889224491147) | 觀點 |
+| 2026-12-17 21:44:14 | [@neonxhigh](https://x.com/neonxhigh) | [帖](https://x.com/neonxhigh/status/2133558894441926965) | 觀點 |
+| 2026-12-17 21:45:00 | [@YecaiHub](https://x.com/YecaiHub) | [帖](https://x.com/YecaiHub/status/2133559086512005613) | 觀點 |
+| 2026-12-17 21:45:02 | [@tetumemo](https://x.com/tetumemo) | [帖](https://x.com/tetumemo/status/2133559096737718343) | 轉述他人實測 |
+| 2026-12-17 21:45:08 | [@GilaAwakening](https://x.com/GilaAwakening) | [帖](https://x.com/GilaAwakening/status/2133559119277638009) | 轉述他人實測 |
+| 2026-12-17 21:45:27 | [@kakerumarketer](https://x.com/kakerumarketer) | [帖](https://x.com/kakerumarketer/status/2133559198604812574) | 感想 |
+| 2026-12-17 21:45:32 | [@pratyush_r8](https://x.com/pratyush_r8) | [帖](https://x.com/pratyush_r8/status/2133559222176829837) | 觀點 |
+| 2026-12-17 21:45:36 | [@SuppressedMan](https://x.com/SuppressedMan) | [帖](https://x.com/SuppressedMan/status/2133559236600950998) | 轉述他人實測 |
+| 2026-12-17 21:45:57 | [@Lalykehtehrb](https://x.com/Lalykehtehrb) | [帖](https://x.com/Lalykehtehrb/status/2133559324836241685) | 轉述他人實測 |
+| 2026-12-17 21:46:13 | [@Aurora0x3f](https://x.com/Aurora0x3f) | [帖](https://x.com/Aurora0x3f/status/2133559391429537872) | 觀點 |
+| 2026-12-17 21:46:25 | [@vushold](https://x.com/vushold) | [帖](https://x.com/vushold/status/2133559441350070553) | 轉述他人實測 |
+| 2026-12-17 21:59:59 | [@liutx0312](https://x.com/liutx0312) | [帖](https://x.com/liutx0312/status/2133562859036823842) | 轉述他人實測 |
+| 2026-12-17 22:00:00 | [@BuildMotions](https://x.com/BuildMotions) | [帖](https://x.com/BuildMotions/status/2133562863382036771) | 提示詞 |
+| 2026-12-17 22:00:01 | [@The_DailyAi](https://x.com/The_DailyAi) | [帖](https://x.com/The_DailyAi/status/2133562865034686902) | 轉述他人實測 |
+| 2026-12-17 22:00:01 | [@kazawkaAInyawka](https://x.com/kazawkaAInyawka) | [帖](https://x.com/kazawkaAInyawka/status/2133562865076371624) | 轉述他人實測 |
+| 2026-12-17 22:00:02 | [@GoldkrakenAI](https://x.com/GoldkrakenAI) | [帖](https://x.com/GoldkrakenAI/status/2133562869413228984) | 觀點 |
+| 2026-12-17 22:00:02 | [@d3centralizer](https://x.com/d3centralizer) | [帖](https://x.com/d3centralizer/status/2133562870700912943) | 觀點 |
+| 2026-12-17 22:00:03 | [@george28lw](https://x.com/george28lw) | [帖](https://x.com/george28lw/status/2133562876090785885) | 觀點 |
+| 2026-12-17 22:00:04 | [@aitechtrend](https://x.com/aitechtrend) | [帖](https://x.com/aitechtrend/status/2133562878045360536) | 轉述他人實測 |
+| 2026-12-17 22:00:04 | [@benoitraphael](https://x.com/benoitraphael) | [帖](https://x.com/benoitraphael/status/2133562879542518224) | 觀點 |
+| 2026-12-17 22:00:05 | [@scrollpatrolhq](https://x.com/scrollpatrolhq) | [帖](https://x.com/scrollpatrolhq/status/2133562881497354546) | 轉述他人實測 |
+| 2026-12-17 22:00:42 | [@flxrnc](https://x.com/flxrnc) | [帖](https://x.com/flxrnc/status/2133563036283588998) | 推廣 |
+| 2026-12-17 22:00:44 | [@aiqing616919](https://x.com/aiqing616919) | [帖](https://x.com/aiqing616919/status/2133563046068969745) | 觀點 |
+| 2026-12-17 22:01:06 | [@RahulDahre](https://x.com/RahulDahre) | [帖](https://x.com/RahulDahre/status/2133563137270149207) | 觀點 |
+| 2026-12-17 22:01:21 | [@khiimori1012](https://x.com/khiimori1012) | [帖](https://x.com/khiimori1012/status/2133563202424258695) | 觀點 |
+| 2026-12-17 22:01:28 | [@KAMALinTV](https://x.com/KAMALinTV) | [帖](https://x.com/KAMALinTV/status/2133563230538563937) | 觀點 |
+| 2026-12-17 22:01:28 | [@acmedia_co_kr](https://x.com/acmedia_co_kr) | [帖](https://x.com/acmedia_co_kr/status/2133563232501760391) | 轉述他人實測 |
+| 2026-12-17 22:01:30 | [@rajendralexco](https://x.com/rajendralexco) | [帖](https://x.com/rajendralexco/status/2133563238927450412) | 推廣 |
+| 2026-12-17 22:01:32 | [@jainprayush9](https://x.com/jainprayush9) | [帖](https://x.com/jainprayush9/status/2133563245495779514) | 轉述他人實測 |
+| 2026-12-17 22:13:30 | [@anjanytwts](https://x.com/anjanytwts) | [帖](https://x.com/anjanytwts/status/2133566260550197427) | 感想 |
+| 2026-12-17 22:13:42 | [@KahuangJ](https://x.com/KahuangJ) | [帖](https://x.com/KahuangJ/status/2133566308222382250) | 新聞 |
+| 2026-12-17 22:13:49 | [@Ppatelfact](https://x.com/Ppatelfact) | [帖](https://x.com/Ppatelfact/status/2133566337683513378) | 觀點 |
+| 2026-12-17 22:14:38 | [@darrenintr](https://x.com/darrenintr) | [帖](https://x.com/darrenintr/status/2133566542201909349) | 觀點 |
+| 2026-12-17 22:15:03 | [@tetumemo](https://x.com/tetumemo) | [帖](https://x.com/tetumemo/status/2133566646929539278) | 轉述他人實測 |
+| 2026-12-17 22:15:05 | [@proofhaber](https://x.com/proofhaber) | [帖](https://x.com/proofhaber/status/2133566655766868177) | 觀點 |
+| 2026-12-17 22:15:24 | [@dmitrygnesny](https://x.com/dmitrygnesny) | [帖](https://x.com/dmitrygnesny/status/2133566738562261074) | 觀點 |
+| 2026-12-17 22:15:40 | [@KabirrTaj](https://x.com/KabirrTaj) | [帖](https://x.com/KabirrTaj/status/2133566804371128712) | 觀點 |
+| 2026-12-17 22:15:43 | [@zzd5906](https://x.com/zzd5906) | [帖](https://x.com/zzd5906/status/2133566815502803302) | 觀點 |
+| 2026-12-17 22:15:50 | [@vefa_yurekli](https://x.com/vefa_yurekli) | [帖](https://x.com/vefa_yurekli/status/2133566848004132952) | 觀點 |
+| 2026-12-17 22:15:59 | [@FoundryNewsOrg](https://x.com/FoundryNewsOrg) | [帖](https://x.com/FoundryNewsOrg/status/2133566885736096065) | 觀點 |
+| 2026-12-17 22:16:01 | [@koltregaskes2](https://x.com/koltregaskes2) | [帖](https://x.com/koltregaskes2/status/2133566892703150506) | 轉述他人實測 |
+| 2026-12-17 22:16:09 | [@SoyKokii](https://x.com/SoyKokii) | [帖](https://x.com/SoyKokii/status/2133566924768289256) | 觀點 |
+| 2026-12-17 22:16:21 | [@sonuv_dev](https://x.com/sonuv_dev) | [帖](https://x.com/sonuv_dev/status/2133566974253023363) | 轉述他人實測 |
+| 2026-12-17 22:16:23 | [@wang_yida25231](https://x.com/wang_yida25231) | [帖](https://x.com/wang_yida25231/status/2133566986336805315) | 觀點 |
+| 2026-12-17 22:17:40 | [@MuralistRNow](https://x.com/MuralistRNow) | [帖](https://x.com/MuralistRNow/status/2133567309126184991) | 轉述他人作品 |
+| 2026-12-17 22:29:04 | [@Ai_Vaidehi](https://x.com/Ai_Vaidehi) | [帖](https://x.com/Ai_Vaidehi/status/2133570178353103058) | 轉述他人實測 |
+| 2026-12-17 22:29:07 | [@Jack_BigBigha](https://x.com/Jack_BigBigha) | [帖](https://x.com/Jack_BigBigha/status/2133570190160134500) | 觀點 |
+| 2026-12-17 22:29:20 | [@Aiminithoughts](https://x.com/Aiminithoughts) | [帖](https://x.com/Aiminithoughts/status/2133570243620749605) | 轉述他人實測 |
+| 2026-12-17 22:29:25 | [@nimamaipi886](https://x.com/nimamaipi886) | [帖](https://x.com/nimamaipi886/status/2133570263174516846) | 觀點 |
+| 2026-12-17 22:29:38 | [@RainG999](https://x.com/RainG999) | [帖](https://x.com/RainG999/status/2133570320158392575) | 觀點 |
+| 2026-12-17 22:29:42 | [@Aiminithoughts](https://x.com/Aiminithoughts) | [帖](https://x.com/Aiminithoughts/status/2133570333689135465) | 轉述他人實測 |
+| 2026-12-17 22:30:00 | [@loo2mAAA](https://x.com/loo2mAAA) | [帖](https://x.com/loo2mAAA/status/2133570412223004866) | 轉述他人實測 |
+| 2026-12-17 22:30:00 | [@twibuzeizou](https://x.com/twibuzeizou) | [帖](https://x.com/twibuzeizou/status/2133570412294582709) | 轉述他人實測 |
+| 2026-12-17 22:30:00 | [@LadyMariaAI](https://x.com/LadyMariaAI) | [帖](https://x.com/LadyMariaAI/status/2133570413187694956) | 觀點 |
+| 2026-12-17 22:30:01 | [@arayishaber](https://x.com/arayishaber) | [帖](https://x.com/arayishaber/status/2133570415821750564) | 轉述他人實測 |
+| 2026-12-17 22:30:01 | [@JamesMalsawm](https://x.com/JamesMalsawm) | [帖](https://x.com/JamesMalsawm/status/2133570417033896058) | 觀點 |
+| 2026-12-17 22:30:18 | [@MonkeyEconomy](https://x.com/MonkeyEconomy) | [帖](https://x.com/MonkeyEconomy/status/2133570484902211721) | 觀點 |
+| 2026-12-17 22:30:25 | [@qg7777](https://x.com/qg7777) | [帖](https://x.com/qg7777/status/2133570514140680609) | 觀點 |
+| 2026-12-17 22:30:30 | [@GoSailGlobal](https://x.com/GoSailGlobal) | [帖](https://x.com/GoSailGlobal/status/2133570534973767771) | 合集 |
+| 2026-12-17 22:30:31 | [@DaSheng1030](https://x.com/DaSheng1030) | [帖](https://x.com/DaSheng1030/status/2133570539738337310) | 轉述他人實測 |
+| 2026-12-17 22:30:50 | [@LindseyWhi24267](https://x.com/LindseyWhi24267) | [帖](https://x.com/LindseyWhi24267/status/2133570618876629116) | 觀點 |
+| 2026-12-17 22:30:58 | [@RenaRoze_doll](https://x.com/RenaRoze_doll) | [帖](https://x.com/RenaRoze_doll/status/2133570654943494581) | 觀點 |
+| 2026-12-17 22:31:00 | [@chlovelyn](https://x.com/chlovelyn) | [帖](https://x.com/chlovelyn/status/2133570662367404349) | 轉述他人實測 |
+| 2026-12-17 22:31:06 | [@coperral_ko](https://x.com/coperral_ko) | [帖](https://x.com/coperral_ko/status/2133570688065982616) | 推廣 |
+| 2026-12-17 22:31:12 | [@CausMoney](https://x.com/CausMoney) | [帖](https://x.com/CausMoney/status/2133570711264378892) | 轉述他人實測 |
+| 2026-12-17 22:39:40 | [@Tagtoo_TW](https://x.com/Tagtoo_TW) | [帖](https://x.com/Tagtoo_TW/status/2133572842176545075) | 觀點 |
+| 2026-12-17 22:42:58 | [@rollnumder21](https://x.com/rollnumder21) | [帖](https://x.com/rollnumder21/status/2133573673957376472) | 觀點 |
+| 2026-12-17 22:43:13 | [@QFEX_ES](https://x.com/QFEX_ES) | [帖](https://x.com/QFEX_ES/status/2133573737907974531) | 轉述他人作品 |
+| 2026-12-17 22:43:19 | [@abocrypto2](https://x.com/abocrypto2) | [帖](https://x.com/abocrypto2/status/2133573763019247933) | 觀點 |
+| 2026-12-17 22:43:20 | [@Tagtoo_THI](https://x.com/Tagtoo_THI) | [帖](https://x.com/Tagtoo_THI/status/2133573766735356410) | 轉述他人實測 |
+| 2026-12-17 22:43:23 | [@zhichaotech](https://x.com/zhichaotech) | [帖](https://x.com/zhichaotech/status/2133573779607708033) | 觀點 |
+| 2026-12-17 22:43:27 | [@PixVerse](https://x.com/PixVerse) | [帖](https://x.com/PixVerse/status/2133573798003986873) | 推廣 |
+| 2026-12-17 22:43:30 | [@0xForce_](https://x.com/0xForce_) | [帖](https://x.com/0xForce_/status/2133573808766201948) | 推廣 |
+| 2026-12-17 22:43:31 | [@python_xxt](https://x.com/python_xxt) | [帖](https://x.com/python_xxt/status/2133573812709105840) | 轉述他人實測 |
+| 2026-12-17 22:44:26 | [@wladefant](https://x.com/wladefant) | [帖](https://x.com/wladefant/status/2133574042711888372) | 觀點 |
+| 2026-12-17 22:44:49 | [@xiangwei36](https://x.com/xiangwei36) | [帖](https://x.com/xiangwei36/status/2133574141601362210) | 觀點 |
+| 2026-12-17 22:44:53 | [@21stRobotics](https://x.com/21stRobotics) | [帖](https://x.com/21stRobotics/status/2133574157271232707) | 轉述他人實測 |
+| 2026-12-17 22:45:00 | [@Csccbt5](https://x.com/Csccbt5) | [帖](https://x.com/Csccbt5/status/2133574185058545765) | 觀點 |
+| 2026-12-17 22:45:00 | [@PulseM_AI](https://x.com/PulseM_AI) | [帖](https://x.com/PulseM_AI/status/2133574186287432012) | 觀點 |
+| 2026-12-17 22:45:03 | [@Tagtoo_ID](https://x.com/Tagtoo_ID) | [帖](https://x.com/Tagtoo_ID/status/2133574198383776045) | 轉述他人實測 |
+| 2026-12-17 22:45:07 | [@WandererFF](https://x.com/WandererFF) | [帖](https://x.com/WandererFF/status/2133574216742318468) | 觀點 |
+| 2026-12-17 22:45:24 | [@r_mayank_sen](https://x.com/r_mayank_sen) | [帖](https://x.com/r_mayank_sen/status/2133574288586547492) | 觀點 |
+| 2026-12-17 22:45:25 | [@Trumpusa1A1](https://x.com/Trumpusa1A1) | [帖](https://x.com/Trumpusa1A1/status/2133574291266351407) | 觀點 |
+| 2026-12-17 22:45:27 | [@BlindSpotQ](https://x.com/BlindSpotQ) | [帖](https://x.com/BlindSpotQ/status/2133574297515946193) | 觀點 |
+| 2026-12-17 22:45:45 | [@row_bot_ai](https://x.com/row_bot_ai) | [帖](https://x.com/row_bot_ai/status/2133574376461041694) | 推廣 |
+| 2026-12-17 22:46:04 | [@7_viral__](https://x.com/7_viral__) | [帖](https://x.com/7_viral__/status/2133574453280067793) | 觀點 |
+| 2026-12-17 22:53:33 | [@theihtishaam](https://x.com/theihtishaam) | [帖](https://x.com/theihtishaam/status/2133576336149225811) | 觀點 |
+| 2026-12-17 23:00:00 | [@ChrisHKAI](https://x.com/ChrisHKAI) | [帖](https://x.com/ChrisHKAI/status/2133577960900768098) | 合集 |
+| 2026-12-17 23:00:03 | [@Heybrainio](https://x.com/Heybrainio) | [帖](https://x.com/Heybrainio/status/2133577972447601008) | 觀點 |
+| 2026-12-17 23:00:03 | [@masterhooks_](https://x.com/masterhooks_) | [帖](https://x.com/masterhooks_/status/2133577973030609233) | 觀點 |
+| 2026-12-17 23:00:03 | [@jamsideAIbeast](https://x.com/jamsideAIbeast) | [帖](https://x.com/jamsideAIbeast/status/2133577973513257315) | 觀點 |
+| 2026-12-17 23:00:04 | [@TRTArabi](https://x.com/TRTArabi) | [帖](https://x.com/TRTArabi/status/2133577978533548310) | 觀點 |
+| 2026-12-17 23:00:05 | [@x_sanjin](https://x.com/x_sanjin) | [帖](https://x.com/x_sanjin/status/2133577979850899870) | 觀點 |
+| 2026-12-17 23:00:05 | [@MuralistRNow](https://x.com/MuralistRNow) | [帖](https://x.com/MuralistRNow/status/2133577980949463439) | 轉述他人作品 |
+| 2026-12-17 23:00:07 | [@joneyubr](https://x.com/joneyubr) | [帖](https://x.com/joneyubr/status/2133577990093320626) | 觀點 |
+| 2026-12-17 23:00:09 | [@0xPromptz](https://x.com/0xPromptz) | [帖](https://x.com/0xPromptz/status/2133577997420548137) | 教學 |
+| 2026-12-17 23:00:12 | [@Byblos_AI](https://x.com/Byblos_AI) | [帖](https://x.com/Byblos_AI/status/2133578009298850194) | 觀點 |
+| 2026-12-17 23:00:12 | [@ia_medias](https://x.com/ia_medias) | [帖](https://x.com/ia_medias/status/2133578011840594054) | 觀點 |
+| 2026-12-17 23:00:17 | [@MUO_official](https://x.com/MUO_official) | [帖](https://x.com/MUO_official/status/2133578032631759271) | 觀點 |
+| 2026-12-17 23:00:18 | [@MPhuong609](https://x.com/MPhuong609) | [帖](https://x.com/MPhuong609/status/2133578035261497553) | 觀點 |
+| 2026-12-17 23:00:18 | [@khushii_yaar](https://x.com/khushii_yaar) | [帖](https://x.com/khushii_yaar/status/2133578035861356943) | 觀點 |
+| 2026-12-17 23:00:22 | [@lucky46017](https://x.com/lucky46017) | [帖](https://x.com/lucky46017/status/2133578052571398186) | 觀點 |
+| 2026-12-17 23:00:32 | [@SecMOMOAI](https://x.com/SecMOMOAI) | [帖](https://x.com/SecMOMOAI/status/2133578096897143060) | 觀點 |
+| 2026-12-17 23:00:46 | [@Green_LeafBD](https://x.com/Green_LeafBD) | [帖](https://x.com/Green_LeafBD/status/2133578152249008596) | 觀點 |
+| 2026-12-17 23:01:12 | [@iiamjeph](https://x.com/iiamjeph) | [帖](https://x.com/iiamjeph/status/2133578262613795225) | 轉述他人實測 |
+| 2026-12-17 23:01:13 | [@x_tojihiru](https://x.com/x_tojihiru) | [帖](https://x.com/x_tojihiru/status/2133578266443395073) | 轉述他人實測 |
+| 2026-12-17 23:01:14 | [@IPGuangdong](https://x.com/IPGuangdong) | [帖](https://x.com/IPGuangdong/status/2133578271145300166) | 觀點 |
+| 2026-12-17 23:01:27 | [@moritzkremb](https://x.com/moritzkremb) | [帖](https://x.com/moritzkremb/status/2133578323964166446) | 轉述他人實測 |
+| 2026-12-17 23:05:45 | [@WeAreLegora](https://x.com/WeAreLegora) | [帖](https://x.com/WeAreLegora/status/2133579406534746128) | 觀點 |
+| 2026-12-17 23:14:05 | [@czmbt666](https://x.com/czmbt666) | [帖](https://x.com/czmbt666/status/2133581505524048174) | 轉述他人實測 |
+| 2026-12-17 23:14:09 | [@310techlab](https://x.com/310techlab) | [帖](https://x.com/310techlab/status/2133581523127554246) | 觀點 |
+| 2026-12-17 23:14:35 | [@khushii_yaar](https://x.com/khushii_yaar) | [帖](https://x.com/khushii_yaar/status/2133581628941410567) | 轉述他人實測 |
+| 2026-12-17 23:14:40 | [@XiaoYanWlcm](https://x.com/XiaoYanWlcm) | [帖](https://x.com/XiaoYanWlcm/status/2133581651104174415) | 推廣 |
+| 2026-12-17 23:14:50 | [@KurodaTech](https://x.com/KurodaTech) | [帖](https://x.com/KurodaTech/status/2133581692279697423) | 觀點 |
+| 2026-12-17 23:14:53 | [@Februar_dd](https://x.com/Februar_dd) | [帖](https://x.com/Februar_dd/status/2133581705386823738) | 觀點 |
+| 2026-12-17 23:15:00 | [@themathpulse](https://x.com/themathpulse) | [帖](https://x.com/themathpulse/status/2133581735229071693) | 觀點 |
+| 2026-12-17 23:15:00 | [@muchatlu_](https://x.com/muchatlu_) | [帖](https://x.com/muchatlu_/status/2133581735380369450) | 觀點 |
+| 2026-12-17 23:15:13 | [@HeyItsShizuka](https://x.com/HeyItsShizuka) | [帖](https://x.com/HeyItsShizuka/status/2133581789142921369) | 轉述他人實測 |
+| 2026-12-17 23:15:33 | [@wladefant](https://x.com/wladefant) | [帖](https://x.com/wladefant/status/2133581873196482631) | 觀點 |
+| 2026-12-17 23:15:50 | [@wladefant](https://x.com/wladefant) | [帖](https://x.com/wladefant/status/2133581946009583942) | 觀點 |
+| 2026-12-17 23:15:50 | [@ZamHaberAjans](https://x.com/ZamHaberAjans) | [帖](https://x.com/ZamHaberAjans/status/2133581947121144036) | 轉述他人實測 |
+| 2026-12-17 23:16:09 | [@DearHua2025](https://x.com/DearHua2025) | [帖](https://x.com/DearHua2025/status/2133582026724765864) | 觀點 |
+| 2026-12-17 23:16:11 | [@FakePsyho](https://x.com/FakePsyho) | [帖](https://x.com/FakePsyho/status/2133582032429002943) | 觀點 |
+| 2026-12-17 23:16:20 | [@pitown89](https://x.com/pitown89) | [帖](https://x.com/pitown89/status/2133582069968327076) | 轉述他人實測 |
+| 2026-12-17 23:16:21 | [@Yongongx](https://x.com/Yongongx) | [帖](https://x.com/Yongongx/status/2133582074929975783) | 轉述他人實測 |
+| 2026-12-17 23:19:22 | [@NullNekoAI](https://x.com/NullNekoAI) | [帖](https://x.com/NullNekoAI/status/2133582833398825208) | 觀點 |
+| 2026-12-17 23:25:19 | [@AskSangi0x](https://x.com/AskSangi0x) | [帖](https://x.com/AskSangi0x/status/2133584333567062325) | 觀點 |
+| 2026-12-17 23:28:29 | [@Amarnehx](https://x.com/Amarnehx) | [帖](https://x.com/Amarnehx/status/2133585127250735511) | 觀點 |
+| 2026-12-17 23:28:37 | [@PowerNaShary](https://x.com/PowerNaShary) | [帖](https://x.com/PowerNaShary/status/2133585164391338455) | 觀點 |
+| 2026-12-17 23:28:54 | [@imh_habib](https://x.com/imh_habib) | [帖](https://x.com/imh_habib/status/2133585234134524216) | 觀點 |
+| 2026-12-17 23:29:19 | [@Ananth7e](https://x.com/Ananth7e) | [帖](https://x.com/Ananth7e/status/2133585337683529962) | 轉述他人實測 |
+| 2026-12-17 23:29:41 | [@malikejder](https://x.com/malikejder) | [帖](https://x.com/malikejder/status/2133585431031582978) | 轉述他人實測 |
+| 2026-12-17 23:29:42 | [@hiddenbuy](https://x.com/hiddenbuy) | [帖](https://x.com/hiddenbuy/status/2133585436882653444) | 轉述他人作品 |
+| 2026-12-17 23:29:52 | [@yangsanqia28377](https://x.com/yangsanqia28377) | [帖](https://x.com/yangsanqia28377/status/2133585475244023986) | 觀點 |
+| 2026-12-17 23:30:00 | [@BoxDo_](https://x.com/BoxDo_) | [帖](https://x.com/BoxDo_/status/2133585509637108162) | 轉述他人作品 |
+| 2026-12-17 23:30:00 | [@aitechtrend](https://x.com/aitechtrend) | [帖](https://x.com/aitechtrend/status/2133585510144635025) | 觀點 |
+| 2026-12-17 23:30:00 | [@Coinaute_en](https://x.com/Coinaute_en) | [帖](https://x.com/Coinaute_en/status/2133585510891470859) | 觀點 |
+| 2026-12-17 23:30:00 | [@DanPMorgan](https://x.com/DanPMorgan) | [帖](https://x.com/DanPMorgan/status/2133585511256297979) | 觀點 |
+| 2026-12-17 23:30:01 | [@AIslayer444](https://x.com/AIslayer444) | [帖](https://x.com/AIslayer444/status/2133585513231593494) | 轉述他人實測 |
+| 2026-12-17 23:30:01 | [@coinaute](https://x.com/coinaute) | [帖](https://x.com/coinaute/status/2133585513567117688) | 觀點 |
+| 2026-12-17 23:30:19 | [@JunTJTang](https://x.com/JunTJTang) | [帖](https://x.com/JunTJTang/status/2133585591031988468) | 觀點 |
+| 2026-12-17 23:30:21 | [@LIYUNLONG1111](https://x.com/LIYUNLONG1111) | [帖](https://x.com/LIYUNLONG1111/status/2133585597776449721) | 觀點 |
+| 2026-12-17 23:30:33 | [@every](https://x.com/every) | [帖](https://x.com/every/status/2133585649643200930) | 轉述他人作品 |
+| 2026-12-17 23:30:46 | [@Dustbintheory](https://x.com/Dustbintheory) | [帖](https://x.com/Dustbintheory/status/2133585702902534362) | 轉述他人實測 |
+| 2026-12-17 23:30:47 | [@justsayabhi](https://x.com/justsayabhi) | [帖](https://x.com/justsayabhi/status/2133585705922441710) | 觀點 |
+| 2026-12-17 23:31:14 | [@SignalNewsDaily](https://x.com/SignalNewsDaily) | [帖](https://x.com/SignalNewsDaily/status/2133585821966258249) | 觀點 |
+| 2026-12-17 23:42:22 | [@0x_alen](https://x.com/0x_alen) | [帖](https://x.com/0x_alen/status/2133588622804697507) | 觀點 |
+| 2026-12-17 23:42:49 | [@sammyXXIV](https://x.com/sammyXXIV) | [帖](https://x.com/sammyXXIV/status/2133588735254040906) | 觀點 |
+| 2026-12-17 23:43:14 | [@calc_guy](https://x.com/calc_guy) | [帖](https://x.com/calc_guy/status/2133588842506539056) | 觀點 |
+| 2026-12-17 23:43:22 | [@Tealun](https://x.com/Tealun) | [帖](https://x.com/Tealun/status/2133588875184673277) | 觀點 |
+| 2026-12-17 23:43:28 | [@elormkdaniel](https://x.com/elormkdaniel) | [帖](https://x.com/elormkdaniel/status/2133588898521497728) | 觀點 |
+| 2026-12-17 23:43:41 | [@Aatifkhattak5](https://x.com/Aatifkhattak5) | [帖](https://x.com/Aatifkhattak5/status/2133588954318340399) | 觀點 |
+| 2026-12-17 23:44:06 | [@HoneyUtopium](https://x.com/HoneyUtopium) | [帖](https://x.com/HoneyUtopium/status/2133589059226485111) | 觀點 |
+| 2026-12-17 23:44:08 | [@ambexlv](https://x.com/ambexlv) | [帖](https://x.com/ambexlv/status/2133589067845521794) | 觀點 |
+| 2026-12-17 23:44:38 | [@AIReleaseAlert](https://x.com/AIReleaseAlert) | [帖](https://x.com/AIReleaseAlert/status/2133589191883739219) | 觀點 |
+| 2026-12-17 23:44:39 | [@SAN_AI_FACTS](https://x.com/SAN_AI_FACTS) | [帖](https://x.com/SAN_AI_FACTS/status/2133589199161024578) | 轉述他人實測 |
+| 2026-12-17 23:45:00 | [@MuralistRNow](https://x.com/MuralistRNow) | [帖](https://x.com/MuralistRNow/status/2133589284594852186) | 轉述他人作品 |
+| 2026-12-17 23:45:00 | [@MarkBaii](https://x.com/MarkBaii) | [帖](https://x.com/MarkBaii/status/2133589285399842883) | 轉述他人作品 |
+| 2026-12-17 23:45:16 | [@_heyastro](https://x.com/_heyastro) | [帖](https://x.com/_heyastro/status/2133589351703667170) | 觀點 |
+| 2026-12-17 23:45:26 | [@eu_roman_ia](https://x.com/eu_roman_ia) | [帖](https://x.com/eu_roman_ia/status/2133589392694342001) | 觀點 |
+| 2026-12-17 23:45:39 | [@D_Revelation](https://x.com/D_Revelation) | [帖](https://x.com/D_Revelation/status/2133589450877702536) | 觀點 |
+| 2026-12-17 23:45:40 | [@KevinZbtc](https://x.com/KevinZbtc) | [帖](https://x.com/KevinZbtc/status/2133589453138727177) | 觀點 |
+| 2026-12-17 23:45:43 | [@yuqiongxi](https://x.com/yuqiongxi) | [帖](https://x.com/yuqiongxi/status/2133589466791207053) | 觀點 |
+| 2026-12-17 23:45:53 | [@UttarExplains](https://x.com/UttarExplains) | [帖](https://x.com/UttarExplains/status/2133589507866087678) | 觀點 |
+| 2026-12-17 23:46:05 | [@Argonovapp](https://x.com/Argonovapp) | [帖](https://x.com/Argonovapp/status/2133589557052408184) | 玩笑 |
+| 2026-12-17 23:58:50 | [@Tesla_Optimus_K](https://x.com/Tesla_Optimus_K) | [帖](https://x.com/Tesla_Optimus_K/status/2133592767637188917) | 轉述他人實測 |
+| 2026-12-17 23:58:56 | [@0xAdmired](https://x.com/0xAdmired) | [帖](https://x.com/0xAdmired/status/2133592792412668050) | 轉述他人實測 |
+| 2026-12-17 23:58:58 | [@kulichRS](https://x.com/kulichRS) | [帖](https://x.com/kulichRS/status/2133592799874363465) | 轉述他人實測 |
+| 2026-12-17 23:59:20 | [@Bizarrements](https://x.com/Bizarrements) | [帖](https://x.com/Bizarrements/status/2133592892165771547) | 觀點 |
+| 2026-12-18 00:00:01 | [@solyatic](https://x.com/solyatic) | [帖](https://x.com/solyatic/status/2133593065680240737) | 觀點 |
+| 2026-12-18 00:00:02 | [@HaberTersTR](https://x.com/HaberTersTR) | [帖](https://x.com/HaberTersTR/status/2133593066824962516) | 觀點 |
+| 2026-12-18 00:00:02 | [@day7dev](https://x.com/day7dev) | [帖](https://x.com/day7dev/status/2133593067810615323) | 觀點 |
+| 2026-12-18 00:00:03 | [@he56rg](https://x.com/he56rg) | [帖](https://x.com/he56rg/status/2133593072848282055) | 觀點 |
+| 2026-12-18 00:00:03 | [@MarkBaii](https://x.com/MarkBaii) | [帖](https://x.com/MarkBaii/status/2133593074463056191) | 觀點 |
+| 2026-12-18 00:00:58 | [@Badlabulletin](https://x.com/Badlabulletin) | [帖](https://x.com/Badlabulletin/status/2133593304881352943) | 觀點 |
+| 2026-12-18 00:01:00 | [@vladzhirnov](https://x.com/vladzhirnov) | [帖](https://x.com/vladzhirnov/status/2133593312569499734) | 觀點 |
+| 2026-12-18 00:01:01 | [@ITConnect_fr](https://x.com/ITConnect_fr) | [帖](https://x.com/ITConnect_fr/status/2133593317480747398) | 觀點 |
+| 2026-12-18 00:05:21 | [@ethanaill](https://x.com/ethanaill) | [帖](https://x.com/ethanaill/status/2133594405122814278) | 轉述他人實測 |
+| 2026-12-18 00:13:41 | [@BlueLeeAI](https://x.com/BlueLeeAI) | [帖](https://x.com/BlueLeeAI/status/2133596501985403008) | 轉述他人作品 |
+| 2026-12-18 00:13:41 | [@PeterDiamandis](https://x.com/PeterDiamandis) | [帖](https://x.com/PeterDiamandis/status/2133596503759310919) | 觀點 |
+| 2026-12-18 00:13:43 | [@Game_Of_BJP](https://x.com/Game_Of_BJP) | [帖](https://x.com/Game_Of_BJP/status/2133596510772433111) | 轉述他人實測 |
+| 2026-12-18 00:13:47 | [@apprentice17](https://x.com/apprentice17) | [帖](https://x.com/apprentice17/status/2133596527860027548) | 同一作品重複 |
+| 2026-12-18 00:13:49 | [@DamianoNotes](https://x.com/DamianoNotes) | [帖](https://x.com/DamianoNotes/status/2133596535904485451) | 觀點 |
+| 2026-12-18 00:13:49 | [@tariqtramboo](https://x.com/tariqtramboo) | [帖](https://x.com/tariqtramboo/status/2133596537917952248) | 轉述他人實測 |
+| 2026-12-18 00:14:00 | [@AshIsh_xAI](https://x.com/AshIsh_xAI) | [帖](https://x.com/AshIsh_xAI/status/2133596582356607106) | 轉述他人實測 |
+| 2026-12-18 00:14:01 | [@BasetaTube](https://x.com/BasetaTube) | [帖](https://x.com/BasetaTube/status/2133596587687371201) | 轉述他人作品 |
+| 2026-12-18 00:14:13 | [@Aurora0x3f](https://x.com/Aurora0x3f) | [帖](https://x.com/Aurora0x3f/status/2133596638908395734) | 觀點 |
+| 2026-12-18 00:14:15 | [@Maxq5xs](https://x.com/Maxq5xs) | [帖](https://x.com/Maxq5xs/status/2133596644998586507) | 觀點 |
+| 2026-12-18 00:14:28 | [@Yulong_97](https://x.com/Yulong_97) | [帖](https://x.com/Yulong_97/status/2133596702494056855) | 推廣 |
+| 2026-12-18 00:14:35 | [@hamoked_il](https://x.com/hamoked_il) | [帖](https://x.com/hamoked_il/status/2133596730327290212) | 觀點 |
+| 2026-12-18 00:15:07 | [@Maidaboii](https://x.com/Maidaboii) | [帖](https://x.com/Maidaboii/status/2133596865539043332) | 轉述他人實測 |
+| 2026-12-18 00:15:11 | [@SOU_BTC](https://x.com/SOU_BTC) | [帖](https://x.com/SOU_BTC/status/2133596880651292943) | 轉述他人實測 |
+| 2026-12-18 00:16:05 | [@ChengyuJin6](https://x.com/ChengyuJin6) | [帖](https://x.com/ChengyuJin6/status/2133597108930531659) | 轉述基準 |
+| 2026-12-18 00:27:51 | [@OracleNYSE](https://x.com/OracleNYSE) | [帖](https://x.com/OracleNYSE/status/2133600070738014708) | 觀點 |
+| 2026-12-18 00:28:32 | [@IndiraPojda](https://x.com/IndiraPojda) | [帖](https://x.com/IndiraPojda/status/2133600240980857202) | 觀點 |
+| 2026-12-18 00:28:32 | [@Judesz](https://x.com/Judesz) | [帖](https://x.com/Judesz/status/2133600241740095720) | 轉述他人作品 |
+| 2026-12-18 00:28:45 | [@cheukkim](https://x.com/cheukkim) | [帖](https://x.com/cheukkim/status/2133600294202470551) | 觀點 |
+| 2026-12-18 00:28:50 | [@lukastencer](https://x.com/lukastencer) | [帖](https://x.com/lukastencer/status/2133600318504223174) | 觀點 |
+| 2026-12-18 00:29:11 | [@gabi_fores35942](https://x.com/gabi_fores35942) | [帖](https://x.com/gabi_fores35942/status/2133600404738912522) | 同一作品重複 |
+| 2026-12-18 00:29:20 | [@tgd_duu](https://x.com/tgd_duu) | [帖](https://x.com/tgd_duu/status/2133600444211741085) | 觀點 |
+| 2026-12-18 00:29:39 | [@Tothemoonandhol](https://x.com/Tothemoonandhol) | [帖](https://x.com/Tothemoonandhol/status/2133600523572158544) | 轉述他人實測 |
+| 2026-12-18 00:30:00 | [@learnwithcheer](https://x.com/learnwithcheer) | [帖](https://x.com/learnwithcheer/status/2133600609307967774) | 觀點 |
+| 2026-12-18 00:30:00 | [@unboxdailyhq](https://x.com/unboxdailyhq) | [帖](https://x.com/unboxdailyhq/status/2133600609723142478) | 推廣 |
+| 2026-12-18 00:30:01 | [@MuralistRNow](https://x.com/MuralistRNow) | [帖](https://x.com/MuralistRNow/status/2133600612915028421) | 轉述他人作品 |
+| 2026-12-18 00:30:01 | [@HaibingT48420](https://x.com/HaibingT48420) | [帖](https://x.com/HaibingT48420/status/2133600613317681258) | 轉述他人實測 |
+| 2026-12-18 00:30:06 | [@realtek12345](https://x.com/realtek12345) | [帖](https://x.com/realtek12345/status/2133600635660480889) | 觀點 |
+| 2026-12-18 00:30:11 | [@Aura_Explora](https://x.com/Aura_Explora) | [帖](https://x.com/Aura_Explora/status/2133600657902907903) | 轉述他人實測 |
+| 2026-12-18 00:30:13 | [@mog_russEN](https://x.com/mog_russEN) | [帖](https://x.com/mog_russEN/status/2133600664555262461) | 轉述他人實測 |
+| 2026-12-18 00:30:15 | [@1nhkjltx](https://x.com/1nhkjltx) | [帖](https://x.com/1nhkjltx/status/2133600672025285118) | 觀點 |
+| 2026-12-18 00:30:50 | [@Terry79747623](https://x.com/Terry79747623) | [帖](https://x.com/Terry79747623/status/2133600820432093513) | 轉述他人作品 |
+| 2026-12-18 00:42:43 | [@LittleEgoToken](https://x.com/LittleEgoToken) | [帖](https://x.com/LittleEgoToken/status/2133603808785859068) | 觀點 |
+| 2026-12-18 00:42:53 | [@4rblaber](https://x.com/4rblaber) | [帖](https://x.com/4rblaber/status/2133603850732929494) | 觀點 |
+| 2026-12-18 00:43:00 | [@itsquaisar](https://x.com/itsquaisar) | [帖](https://x.com/itsquaisar/status/2133603880923488676) | 觀點 |
+| 2026-12-18 00:43:14 | [@breakingUAnews](https://x.com/breakingUAnews) | [帖](https://x.com/breakingUAnews/status/2133603938909753479) | 觀點 |
+| 2026-12-18 00:43:24 | [@YizongLuek](https://x.com/YizongLuek) | [帖](https://x.com/YizongLuek/status/2133603981482205368) | 轉述他人實測 |
+| 2026-12-18 00:43:40 | [@wladefant](https://x.com/wladefant) | [帖](https://x.com/wladefant/status/2133604049932968217) | 觀點 |
+| 2026-12-18 00:43:47 | [@sonuv_dev](https://x.com/sonuv_dev) | [帖](https://x.com/sonuv_dev/status/2133604077527581118) | 觀點 |
+| 2026-12-18 00:43:58 | [@sdfggg123456](https://x.com/sdfggg123456) | [帖](https://x.com/sdfggg123456/status/2133604126483489140) | 觀點 |
+| 2026-12-18 00:44:27 | [@defileo](https://x.com/defileo) | [帖](https://x.com/defileo/status/2133604246834577854) | 轉述他人實測 |
+| 2026-12-18 00:44:28 | [@ahmadkhaaan11](https://x.com/ahmadkhaaan11) | [帖](https://x.com/ahmadkhaaan11/status/2133604252564254876) | 轉述他人實測 |
+| 2026-12-18 00:44:57 | [@zachware](https://x.com/zachware) | [帖](https://x.com/zachware/status/2133604370562310460) | 觀點 |
+| 2026-12-18 00:45:11 | [@pydantic](https://x.com/pydantic) | [帖](https://x.com/pydantic/status/2133604431241380305) | 推廣 |
+| 2026-12-18 00:45:15 | [@mrfacecheck](https://x.com/mrfacecheck) | [帖](https://x.com/mrfacecheck/status/2133604448715088272) | 無關 |
+| 2026-12-18 00:45:18 | [@mr_kozh](https://x.com/mr_kozh) | [帖](https://x.com/mr_kozh/status/2133604461125746712) | 推廣 |
+| 2026-12-18 00:45:22 | [@mihircurovana](https://x.com/mihircurovana) | [帖](https://x.com/mihircurovana/status/2133604477416710329) | 觀點 |
+| 2026-12-18 00:45:51 | [@RakanCrypto](https://x.com/RakanCrypto) | [帖](https://x.com/RakanCrypto/status/2133604597880996040) | 觀點 |
+| 2026-12-18 00:45:54 | [@ChineseXAI](https://x.com/ChineseXAI) | [帖](https://x.com/ChineseXAI/status/2133604611575718304) | 觀點 |
+| 2026-12-18 00:46:00 | [@XLiang5699](https://x.com/XLiang5699) | [帖](https://x.com/XLiang5699/status/2133604635663290486) | 觀點 |
+| 2026-12-18 00:53:59 | [@Token360AI](https://x.com/Token360AI) | [帖](https://x.com/Token360AI/status/2133606646366810222) | 推廣 |
+| 2026-12-18 00:59:57 | [@manishmali0126](https://x.com/manishmali0126) | [帖](https://x.com/manishmali0126/status/2133608147785023917) | 轉述他人實測 |
+| 2026-12-18 01:00:00 | [@shin11227](https://x.com/shin11227) | [帖](https://x.com/shin11227/status/2133608161856659695) | 轉述他人作品 |
+| 2026-12-18 01:00:01 | [@Jomolos](https://x.com/Jomolos) | [帖](https://x.com/Jomolos/status/2133608163249443314) | 轉述他人實測 |
+| 2026-12-18 01:00:01 | [@antisleepmode](https://x.com/antisleepmode) | [帖](https://x.com/antisleepmode/status/2133608163371049058) | 觀點 |
+| 2026-12-18 01:00:01 | [@Mr_Vallenz](https://x.com/Mr_Vallenz) | [帖](https://x.com/Mr_Vallenz/status/2133608164029501784) | 轉述他人實測 |
+| 2026-12-18 01:00:02 | [@listen2uncle](https://x.com/listen2uncle) | [帖](https://x.com/listen2uncle/status/2133608166562648377) | 觀點 |
+| 2026-12-18 01:00:02 | [@AnswerInData](https://x.com/AnswerInData) | [帖](https://x.com/AnswerInData/status/2133608167061823940) | 合集 |
+| 2026-12-18 01:00:02 | [@jacquesfreyjke](https://x.com/jacquesfreyjke) | [帖](https://x.com/jacquesfreyjke/status/2133608168773374426) | 觀點 |
+| 2026-12-18 01:00:03 | [@pradyum1916](https://x.com/pradyum1916) | [帖](https://x.com/pradyum1916/status/2133608171042115911) | 觀點 |
+| 2026-12-18 01:00:03 | [@AIVideoGaming](https://x.com/AIVideoGaming) | [帖](https://x.com/AIVideoGaming/status/2133608171696693466) | 轉述他人作品 |
+| 2026-12-18 01:00:03 | [@laomi_ai](https://x.com/laomi_ai) | [帖](https://x.com/laomi_ai/status/2133608173881954323) | 合集 |
+| 2026-12-18 01:00:16 | [@shiparena](https://x.com/shiparena) | [帖](https://x.com/shiparena/status/2133608226562453886) | 無關 |
+| 2026-12-18 01:00:40 | [@neulandki](https://x.com/neulandki) | [帖](https://x.com/neulandki/status/2133608328202731545) | 轉述他人實測 |
+| 2026-12-18 01:00:46 | [@woodxbt](https://x.com/woodxbt) | [帖](https://x.com/woodxbt/status/2133608351875391525) | 教學 |
+| 2026-12-18 01:00:56 | [@azizo3072](https://x.com/azizo3072) | [帖](https://x.com/azizo3072/status/2133608394275668131) | 轉述他人實測 |
+| 2026-12-18 01:11:25 | [@Jammydevo](https://x.com/Jammydevo) | [帖](https://x.com/Jammydevo/status/2133611032836792377) | 轉述他人作品 |
+| 2026-12-18 01:11:27 | [@solopribuilds](https://x.com/solopribuilds) | [帖](https://x.com/solopribuilds/status/2133611041506697466) | 轉述他人作品 |
+| 2026-12-18 01:11:30 | [@Y0urDumble](https://x.com/Y0urDumble) | [帖](https://x.com/Y0urDumble/status/2133611052323541323) | 教學 |
+| 2026-12-18 01:11:35 | [@JohnFBarrMAGA](https://x.com/JohnFBarrMAGA) | [帖](https://x.com/JohnFBarrMAGA/status/2133611074062585955) | 轉述他人作品 |
+| 2026-12-18 01:11:37 | [@pdurdenj](https://x.com/pdurdenj) | [帖](https://x.com/pdurdenj/status/2133611081612353637) | 新聞 |
+| 2026-12-18 01:11:37 | [@Shieldmetax](https://x.com/Shieldmetax) | [帖](https://x.com/Shieldmetax/status/2133611083621376266) | 轉述他人作品 |
+| 2026-12-18 01:11:54 | [@mrpool_legacy](https://x.com/mrpool_legacy) | [帖](https://x.com/mrpool_legacy/status/2133611154568323502) | 轉述他人作品 |
+| 2026-12-18 01:11:56 | [@HCP_2026](https://x.com/HCP_2026) | [帖](https://x.com/HCP_2026/status/2133611161203732918) | 轉述他人作品 |
+| 2026-12-18 01:13:06 | [@TheGambizz](https://x.com/TheGambizz) | [帖](https://x.com/TheGambizz/status/2133611456210084166) | 無關 |
+| 2026-12-18 01:14:10 | [@MdMannan748890](https://x.com/MdMannan748890) | [帖](https://x.com/MdMannan748890/status/2133611724045730164) | 轉述他人作品 |
+| 2026-12-18 01:14:41 | [@archived_TYLER](https://x.com/archived_TYLER) | [帖](https://x.com/archived_TYLER/status/2133611855176401273) | 轉述他人作品 |
+| 2026-12-18 01:15:00 | [@soymaulozano](https://x.com/soymaulozano) | [帖](https://x.com/soymaulozano/status/2133611933806756063) | 新聞 |
+| 2026-12-18 01:15:00 | [@MuralistRNow](https://x.com/MuralistRNow) | [帖](https://x.com/MuralistRNow/status/2133611934637597135) | 轉述他人作品 |
+| 2026-12-18 01:15:00 | [@WholeYe22302](https://x.com/WholeYe22302) | [帖](https://x.com/WholeYe22302/status/2133611934834737396) | 轉述他人作品 |
+| 2026-12-18 01:15:01 | [@super_zeka0](https://x.com/super_zeka0) | [帖](https://x.com/super_zeka0/status/2133611939699765436) | 同一作品重複 |
+| 2026-12-18 01:15:48 | [@slant555](https://x.com/slant555) | [帖](https://x.com/slant555/status/2133612134718419083) | 無關 |
+| 2026-12-18 01:22:22 | [@N01ennn](https://x.com/N01ennn) | [帖](https://x.com/N01ennn/status/2133613786636448140) | 教學 |
+| 2026-12-18 01:26:47 | [@yyyole](https://x.com/yyyole) | [帖](https://x.com/yyyole/status/2133614899356217375) | 推廣 |
+| 2026-12-18 01:26:59 | [@CritiqueMinds](https://x.com/CritiqueMinds) | [帖](https://x.com/CritiqueMinds/status/2133614948529926416) | 觀點 |
+| 2026-12-18 01:27:00 | [@garacsound](https://x.com/garacsound) | [帖](https://x.com/garacsound/status/2133614953374351364) | 新聞 |
+| 2026-12-18 01:27:21 | [@RealMarvelX](https://x.com/RealMarvelX) | [帖](https://x.com/RealMarvelX/status/2133615040804614563) | 教學 |
+| 2026-12-18 01:27:26 | [@kamilgorgulu1](https://x.com/kamilgorgulu1) | [帖](https://x.com/kamilgorgulu1/status/2133615061981872291) | 轉述他人實測 |
+| 2026-12-18 01:28:09 | [@HenryY54001](https://x.com/HenryY54001) | [帖](https://x.com/HenryY54001/status/2133615245923111145) | 感想 |
+| 2026-12-18 01:28:12 | [@Mahan_Shakti](https://x.com/Mahan_Shakti) | [帖](https://x.com/Mahan_Shakti/status/2133615255674867933) | 轉述他人作品 |
+| 2026-12-18 01:29:16 | [@hamm_ixx](https://x.com/hamm_ixx) | [帖](https://x.com/hamm_ixx/status/2133615523292119140) | 轉述他人作品 |
+| 2026-12-18 01:29:20 | [@8eightballz8](https://x.com/8eightballz8) | [帖](https://x.com/8eightballz8/status/2133615541441155580) | 無關 |
+| 2026-12-18 01:29:47 | [@allchronology](https://x.com/allchronology) | [帖](https://x.com/allchronology/status/2133615655802782151) | 轉述他人作品 |
+| 2026-12-18 01:30:00 | [@johnfoval](https://x.com/johnfoval) | [帖](https://x.com/johnfoval/status/2133615708428751147) | 轉述他人實測 |
+| 2026-12-18 01:30:00 | [@0xstalker](https://x.com/0xstalker) | [帖](https://x.com/0xstalker/status/2133615709016236318) | 轉述他人實測 |
+| 2026-12-18 01:30:01 | [@M144aa](https://x.com/M144aa) | [帖](https://x.com/M144aa/status/2133615711931257024) | 轉述他人實測 |
+| 2026-12-18 01:30:01 | [@itsfazley](https://x.com/itsfazley) | [帖](https://x.com/itsfazley/status/2133615714036551838) | 轉述他人作品 |
+| 2026-12-18 01:30:46 | [@DivyanshT91162](https://x.com/DivyanshT91162) | [帖](https://x.com/DivyanshT91162/status/2133615904647004260) | 新聞 |
+| 2026-12-18 01:30:47 | [@OneHumanIO](https://x.com/OneHumanIO) | [帖](https://x.com/OneHumanIO/status/2133615904847978792) | 觀點 |
+| 2026-12-18 01:31:46 | [@mmchendian](https://x.com/mmchendian) | [帖](https://x.com/mmchendian/status/2133616153239109888) | 新聞 |
+| 2026-12-18 01:40:00 | [@ikai_freedom](https://x.com/ikai_freedom) | [帖](https://x.com/ikai_freedom/status/2133618225132761335) | 轉述他人實測 |
+| 2026-12-18 01:40:41 | [@Gogndr5](https://x.com/Gogndr5) | [帖](https://x.com/Gogndr5/status/2133618398265594246) | 轉述他人作品 |
+| 2026-12-18 01:40:49 | [@genclikgastesi](https://x.com/genclikgastesi) | [帖](https://x.com/genclikgastesi/status/2133618432818205068) | 轉述他人作品 |
+| 2026-12-18 01:41:02 | [@pennycheck](https://x.com/pennycheck) | [帖](https://x.com/pennycheck/status/2133618486928720202) | 無關 |
+| 2026-12-18 01:41:19 | [@foreverFree1314](https://x.com/foreverFree1314) | [帖](https://x.com/foreverFree1314/status/2133618558978724085) | 轉述他人實測 |
+| 2026-12-18 01:41:59 | [@longxiulin_deng](https://x.com/longxiulin_deng) | [帖](https://x.com/longxiulin_deng/status/2133618723638706506) | 無關 |
+| 2026-12-18 01:42:08 | [@DhwqKlmat82766](https://x.com/DhwqKlmat82766) | [帖](https://x.com/DhwqKlmat82766/status/2133618764642193904) | 轉述他人作品 |
+| 2026-12-18 01:42:36 | [@inherence_labs](https://x.com/inherence_labs) | [帖](https://x.com/inherence_labs/status/2133618880484364462) | 合集 |
+| 2026-12-18 01:42:42 | [@kv1nsiii](https://x.com/kv1nsiii) | [帖](https://x.com/kv1nsiii/status/2133618907428659602) | 推廣 |
+| 2026-12-18 01:42:54 | [@Hajedan](https://x.com/Hajedan) | [帖](https://x.com/Hajedan/status/2133618954388066575) | 觀點 |
+| 2026-12-18 01:43:15 | [@0xDepressionn](https://x.com/0xDepressionn) | [帖](https://x.com/0xDepressionn/status/2133619046180397233) | 教學 |
+| 2026-12-18 01:43:27 | [@rombiz_ai](https://x.com/rombiz_ai) | [帖](https://x.com/rombiz_ai/status/2133619094834250110) | 轉述他人作品 |
+| 2026-12-18 01:43:36 | [@JustupIn](https://x.com/JustupIn) | [帖](https://x.com/JustupIn/status/2133619132902080554) | 轉述他人實測 |
+| 2026-12-18 01:44:08 | [@cndyhaha](https://x.com/cndyhaha) | [帖](https://x.com/cndyhaha/status/2133619268201967817) | 轉述他人實測 |
+| 2026-12-18 01:44:55 | [@MrsNovaaaa](https://x.com/MrsNovaaaa) | [帖](https://x.com/MrsNovaaaa/status/2133619464629518804) | 轉述他人作品 |
+| 2026-12-18 01:45:00 | [@AbubakerDev](https://x.com/AbubakerDev) | [帖](https://x.com/AbubakerDev/status/2133619484321841662) | 觀點 |
+| 2026-12-18 01:45:07 | [@gettles](https://x.com/gettles) | [帖](https://x.com/gettles/status/2133619515770405364) | 玩笑 |
+| 2026-12-18 01:45:16 | [@IKaramzov](https://x.com/IKaramzov) | [帖](https://x.com/IKaramzov/status/2133619549908168860) | 無關 |
+| 2026-12-18 01:45:46 | [@ELSIA_AI](https://x.com/ELSIA_AI) | [帖](https://x.com/ELSIA_AI/status/2133619677423390841) | 轉述他人實測 |
+| 2026-12-18 01:57:03 | [@MirjiRahul](https://x.com/MirjiRahul) | [帖](https://x.com/MirjiRahul/status/2133622518636490822) | 感想 |
+| 2026-12-18 01:57:10 | [@Goura_vk](https://x.com/Goura_vk) | [帖](https://x.com/Goura_vk/status/2133622545090003243) | 轉述他人作品 |
+| 2026-12-18 01:58:02 | [@Mnilax](https://x.com/Mnilax) | [帖](https://x.com/Mnilax/status/2133622764494004540) | 教學 |
+| 2026-12-18 01:58:51 | [@speakbharat37](https://x.com/speakbharat37) | [帖](https://x.com/speakbharat37/status/2133622971835334919) | 轉述他人作品 |
+| 2026-12-18 01:58:55 | [@alexmichael](https://x.com/alexmichael) | [帖](https://x.com/alexmichael/status/2133622986481828062) | 轉述他人作品 |
+| 2026-12-18 01:59:48 | [@n0emat1c](https://x.com/n0emat1c) | [帖](https://x.com/n0emat1c/status/2133623207664169195) | 觀點 |
+| 2026-12-18 01:59:53 | [@0xVeepul](https://x.com/0xVeepul) | [帖](https://x.com/0xVeepul/status/2133623231546581352) | 轉述他人作品 |
+| 2026-12-18 02:00:00 | [@MuralistRNow](https://x.com/MuralistRNow) | [帖](https://x.com/MuralistRNow/status/2133623258000036206) | 轉述他人作品 |
+| 2026-12-18 02:00:00 | [@sue_ac_](https://x.com/sue_ac_) | [帖](https://x.com/sue_ac_/status/2133623259174142152) | 教學 |
+| 2026-12-18 02:00:00 | [@cometwtf](https://x.com/cometwtf) | [帖](https://x.com/cometwtf/status/2133623259803398496) | 轉述他人實測 |
+| 2026-12-18 02:00:01 | [@nabendu82](https://x.com/nabendu82) | [帖](https://x.com/nabendu82/status/2133623262236057955) | 轉述他人作品 |
+| 2026-12-18 02:00:01 | [@mmm_kasim](https://x.com/mmm_kasim) | [帖](https://x.com/mmm_kasim/status/2133623265398554898) | 轉述他人實測 |
+| 2026-12-18 02:00:02 | [@ChinaAIProduct](https://x.com/ChinaAIProduct) | [帖](https://x.com/ChinaAIProduct/status/2133623267567263997) | 轉述基準 |
+| 2026-12-18 02:00:03 | [@LFGAction](https://x.com/LFGAction) | [帖](https://x.com/LFGAction/status/2133623271283134972) | 轉述他人實測 |
+| 2026-12-18 02:00:05 | [@Sssssaossss](https://x.com/Sssssaossss) | [帖](https://x.com/Sssssaossss/status/2133623279672086827) | 感想 |
+| 2026-12-18 02:00:05 | [@SunimoriStudio](https://x.com/SunimoriStudio) | [帖](https://x.com/SunimoriStudio/status/2133623281957863776) | 新聞 |
+| 2026-12-18 02:00:39 | [@yvlabs](https://x.com/yvlabs) | [帖](https://x.com/yvlabs/status/2133623421862838516) | 合集 |
+| 2026-12-18 02:00:40 | [@0x_nightpaw](https://x.com/0x_nightpaw) | [帖](https://x.com/0x_nightpaw/status/2133623427164774661) | 教學 |
+| 2026-12-18 02:01:05 | [@vexkern](https://x.com/vexkern) | [帖](https://x.com/vexkern/status/2133623530889609326) | 轉述他人作品 |
+| 2026-12-18 02:10:00 | [@guochen622](https://x.com/guochen622) | [帖](https://x.com/guochen622/status/2133625774767030531) | 感想 |
+| 2026-12-18 02:11:00 | [@Betaer](https://x.com/Betaer) | [帖](https://x.com/Betaer/status/2133626026622357914) | 轉述基準 |
+| 2026-12-18 02:11:17 | [@Reuvenleaks](https://x.com/Reuvenleaks) | [帖](https://x.com/Reuvenleaks/status/2133626098709676150) | 轉述他人實測 |
+| 2026-12-18 02:11:29 | [@rb_walter_ai](https://x.com/rb_walter_ai) | [帖](https://x.com/rb_walter_ai/status/2133626147577683971) | 教學 |
+| 2026-12-18 02:11:54 | [@BasetaTube](https://x.com/BasetaTube) | [帖](https://x.com/BasetaTube/status/2133626255702381019) | 轉述他人作品 |
+| 2026-12-18 02:12:00 | [@aiedge_](https://x.com/aiedge_) | [帖](https://x.com/aiedge_/status/2133626278083215566) | 教學 |
+| 2026-12-18 02:12:20 | [@Web3Sadiia](https://x.com/Web3Sadiia) | [帖](https://x.com/Web3Sadiia/status/2133626362531614870) | 轉述他人實測 |
+| 2026-12-18 02:15:00 | [@zentriaceq](https://x.com/zentriaceq) | [帖](https://x.com/zentriaceq/status/2133627033540304987) | 新聞 |
+| 2026-12-18 02:15:00 | [@SamiBizConsult](https://x.com/SamiBizConsult) | [帖](https://x.com/SamiBizConsult/status/2133627034286899697) | 轉述他人實測 |
+| 2026-12-18 02:15:00 | [@oguzsai](https://x.com/oguzsai) | [帖](https://x.com/oguzsai/status/2133627035448955140) | 轉述他人作品 |
+| 2026-12-18 02:15:02 | [@aiwithzaka](https://x.com/aiwithzaka) | [帖](https://x.com/aiwithzaka/status/2133627044223394204) | 推廣 |
+| 2026-12-18 02:15:22 | [@Ithielix](https://x.com/Ithielix) | [帖](https://x.com/Ithielix/status/2133627126767140935) | 教學 |
+| 2026-12-18 02:15:37 | [@ugaboooogaa](https://x.com/ugaboooogaa) | [帖](https://x.com/ugaboooogaa/status/2133627188050329630) | 新聞 |
+| 2026-12-18 02:15:38 | [@PRPT06](https://x.com/PRPT06) | [帖](https://x.com/PRPT06/status/2133627191976161772) | 無關 |
+| 2026-12-18 02:25:47 | [@RohOnChain](https://x.com/RohOnChain) | [帖](https://x.com/RohOnChain/status/2133629749658546351) | 推廣 |
+| 2026-12-18 02:26:03 | [@biektive](https://x.com/biektive) | [帖](https://x.com/biektive/status/2133629813202002215) | 教學 |
+| 2026-12-18 02:26:08 | [@SenaXBT](https://x.com/SenaXBT) | [帖](https://x.com/SenaXBT/status/2133629836790731243) | 轉述他人作品 |
+| 2026-12-18 02:26:17 | [@UnByteInfo](https://x.com/UnByteInfo) | [帖](https://x.com/UnByteInfo/status/2133629875860676906) | 新聞 |
+| 2026-12-18 02:26:23 | [@marketcallsHQ](https://x.com/marketcallsHQ) | [帖](https://x.com/marketcallsHQ/status/2133629896941519325) | 同一作品重複 |
+| 2026-12-18 02:26:56 | [@OskarLillo](https://x.com/OskarLillo) | [帖](https://x.com/OskarLillo/status/2133630038507479468) | 轉述他人實測 |
+| 2026-12-18 02:27:16 | [@GrumpyGuidoTV](https://x.com/GrumpyGuidoTV) | [帖](https://x.com/GrumpyGuidoTV/status/2133630120619323454) | 玩笑 |
+| 2026-12-18 02:27:31 | [@lukan217](https://x.com/lukan217) | [帖](https://x.com/lukan217/status/2133630183366377504) | 無關 |
+| 2026-12-18 02:27:42 | [@Joonp8i](https://x.com/Joonp8i) | [帖](https://x.com/Joonp8i/status/2133630232032665714) | 轉述他人作品 |
+| 2026-12-18 02:27:46 | [@1jrwills99](https://x.com/1jrwills99) | [帖](https://x.com/1jrwills99/status/2133630248373866867) | 轉述基準 |
+| 2026-12-18 02:28:16 | [@kamibooks1192](https://x.com/kamibooks1192) | [帖](https://x.com/kamibooks1192/status/2133630373678739622) | 無畫面 |
+| 2026-12-18 02:29:00 | [@learnwithazhar](https://x.com/learnwithazhar) | [帖](https://x.com/learnwithazhar/status/2133630556328128971) | 轉述他人作品 |
+| 2026-12-18 02:29:13 | [@Gizmodo](https://x.com/Gizmodo) | [帖](https://x.com/Gizmodo/status/2133630611227033621) | 新聞 |
+| 2026-12-18 02:30:01 | [@Aiinplan](https://x.com/Aiinplan) | [帖](https://x.com/Aiinplan/status/2133630812905996631) | 轉述他人實測 |
+| 2026-12-18 02:30:05 | [@Emberxbt](https://x.com/Emberxbt) | [帖](https://x.com/Emberxbt/status/2133630830308126724) | 轉述他人實測 |
+| 2026-12-18 02:30:09 | [@PatrickRuffini](https://x.com/PatrickRuffini) | [帖](https://x.com/PatrickRuffini/status/2133630846921744756) | 感想 |
+| 2026-12-18 02:30:20 | [@internacion_Arg](https://x.com/internacion_Arg) | [帖](https://x.com/internacion_Arg/status/2133630894330007845) | 轉述他人實測 |
+| 2026-12-18 02:41:20 | [@brobiAI](https://x.com/brobiAI) | [帖](https://x.com/brobiAI/status/2133633662549705117) | 轉述基準 |
+| 2026-12-18 02:41:38 | [@MiguelCaine](https://x.com/MiguelCaine) | [帖](https://x.com/MiguelCaine/status/2133633735685816741) | 玩笑 |
+| 2026-12-18 02:42:00 | [@IntCyberDigest](https://x.com/IntCyberDigest) | [帖](https://x.com/IntCyberDigest/status/2133633827960439223) | 新聞 |
+| 2026-12-18 02:42:00 | [@8Stae](https://x.com/8Stae) | [帖](https://x.com/8Stae/status/2133633827968790984) | 新聞 |
+| 2026-12-18 02:43:35 | [@Kiiiiira777](https://x.com/Kiiiiira777) | [帖](https://x.com/Kiiiiira777/status/2133634227807641870) | 轉述他人作品 |
+| 2026-12-18 02:43:43 | [@Ginasassyass](https://x.com/Ginasassyass) | [帖](https://x.com/Ginasassyass/status/2133634259810165178) | 轉述他人實測 |
+| 2026-12-18 02:44:00 | [@2Reaju](https://x.com/2Reaju) | [帖](https://x.com/2Reaju/status/2133634331314917433) | 新聞 |
+| 2026-12-18 02:44:08 | [@BretKerr](https://x.com/BretKerr) | [帖](https://x.com/BretKerr/status/2133634367662473688) | 無關 |
+| 2026-12-18 02:44:30 | [@Dav338876](https://x.com/Dav338876) | [帖](https://x.com/Dav338876/status/2133634457961984221) | 轉述他人實測 |
+| 2026-12-18 02:44:33 | [@yftzpl](https://x.com/yftzpl) | [帖](https://x.com/yftzpl/status/2133634470192509209) | 轉述他人作品 |
+| 2026-12-18 02:44:39 | [@sas1kkk](https://x.com/sas1kkk) | [帖](https://x.com/sas1kkk/status/2133634493970088191) | 推廣 |
+| 2026-12-18 02:45:00 | [@MuralistRNow](https://x.com/MuralistRNow) | [帖](https://x.com/MuralistRNow/status/2133634583258394664) | 轉述他人作品 |
+| 2026-12-18 02:45:00 | [@AIXSIXRI](https://x.com/AIXSIXRI) | [帖](https://x.com/AIXSIXRI/status/2133634583312695785) | 轉述他人作品 |
+| 2026-12-18 02:45:16 | [@buhbuhbuhbadger](https://x.com/buhbuhbuhbadger) | [帖](https://x.com/buhbuhbuhbadger/status/2133634652690882741) | 感想 |
+| 2026-12-18 02:45:32 | [@gabi_fores35942](https://x.com/gabi_fores35942) | [帖](https://x.com/gabi_fores35942/status/2133634716150460649) | 同一作品重複 |
+| 2026-12-18 02:47:04 | [@NetBizanu](https://x.com/NetBizanu) | [帖](https://x.com/NetBizanu/status/2133635104463524310) | 觀點 |
+| 2026-12-18 02:56:01 | [@axvara_tech](https://x.com/axvara_tech) | [帖](https://x.com/axvara_tech/status/2133637356934848594) | 轉述他人實測 |
+| 2026-12-18 02:56:05 | [@koki7o](https://x.com/koki7o) | [帖](https://x.com/koki7o/status/2133637372537676229) | 轉述他人實測 |
+| 2026-12-18 02:56:30 | [@edinaldo_olive](https://x.com/edinaldo_olive) | [帖](https://x.com/edinaldo_olive/status/2133637476077937127) | 轉述他人實測 |
+| 2026-12-18 02:56:49 | [@Raymond1103SD](https://x.com/Raymond1103SD) | [帖](https://x.com/Raymond1103SD/status/2133637558693466206) | 感想 |
+| 2026-12-18 02:57:21 | [@Tokyox2215](https://x.com/Tokyox2215) | [帖](https://x.com/Tokyox2215/status/2133637691963310191) | 轉述他人作品 |
+| 2026-12-18 02:57:34 | [@wladefant](https://x.com/wladefant) | [帖](https://x.com/wladefant/status/2133637744564048292) | 新聞 |
+| 2026-12-18 02:58:09 | [@21stRobotics](https://x.com/21stRobotics) | [帖](https://x.com/21stRobotics/status/2133637892169986218) | 轉述他人實測 |
+| 2026-12-18 02:58:13 | [@itsyarvis](https://x.com/itsyarvis) | [帖](https://x.com/itsyarvis/status/2133637910369116169) | 轉述他人作品 |
+| 2026-12-18 02:58:18 | [@poidowl](https://x.com/poidowl) | [帖](https://x.com/poidowl/status/2133637929448943761) | 感想 |
+| 2026-12-18 02:58:39 | [@KRONIKInsights](https://x.com/KRONIKInsights) | [帖](https://x.com/KRONIKInsights/status/2133638019064250479) | 轉述他人作品 |
+| 2026-12-18 02:59:09 | [@jayhenry2277](https://x.com/jayhenry2277) | [帖](https://x.com/jayhenry2277/status/2133638145107255518) | 轉述他人作品 |
+| 2026-12-18 02:59:51 | [@wenhaocha1](https://x.com/wenhaocha1) | [帖](https://x.com/wenhaocha1/status/2133638322123944185) | 觀點 |
+| 2026-12-18 02:59:51 | [@WHashX](https://x.com/WHashX) | [帖](https://x.com/WHashX/status/2133638322249470211) | 轉述他人實測 |
+| 2026-12-18 03:00:00 | [@GreatCreations_](https://x.com/GreatCreations_) | [帖](https://x.com/GreatCreations_/status/2133638359348043998) | 新聞 |
+| 2026-12-18 03:00:01 | [@neoldu](https://x.com/neoldu) | [帖](https://x.com/neoldu/status/2133638363114622984) | 轉述他人實測 |
+| 2026-12-18 03:00:02 | [@learnwithcheer](https://x.com/learnwithcheer) | [帖](https://x.com/learnwithcheer/status/2133638367527288971) | 轉述他人作品 |
+| 2026-12-18 03:00:13 | [@doodlestein](https://x.com/doodlestein) | [帖](https://x.com/doodlestein/status/2133638411420344718) | 觀點 |
+| 2026-12-18 03:00:21 | [@kenn](https://x.com/kenn) | [帖](https://x.com/kenn/status/2133638448636641540) | 觀點 |
+| 2026-12-18 03:12:15 | [@itoryuuto](https://x.com/itoryuuto) | [帖](https://x.com/itoryuuto/status/2133641440421159387) | 傳聞 |
+| 2026-12-18 03:12:51 | [@JasonRink](https://x.com/JasonRink) | [帖](https://x.com/JasonRink/status/2133641592980295907) | 推廣 |
+| 2026-12-18 03:13:00 | [@Betaer](https://x.com/Betaer) | [帖](https://x.com/Betaer/status/2133641629198360845) | 轉述基準 |
+| 2026-12-18 03:13:09 | [@Dredd0x](https://x.com/Dredd0x) | [帖](https://x.com/Dredd0x/status/2133641670290034892) | 轉述他人作品 |
+| 2026-12-18 03:13:17 | [@dropsTom](https://x.com/dropsTom) | [帖](https://x.com/dropsTom/status/2133641702099570703) | 轉述他人實測 |
+| 2026-12-18 03:13:25 | [@vushold](https://x.com/vushold) | [帖](https://x.com/vushold/status/2133641734638948729) | 轉述他人實測 |
+| 2026-12-18 03:13:28 | [@OBICO_25](https://x.com/OBICO_25) | [帖](https://x.com/OBICO_25/status/2133641749692334347) | 觀點 |
+| 2026-12-18 03:13:45 | [@sammy_capital](https://x.com/sammy_capital) | [帖](https://x.com/sammy_capital/status/2133641820928135230) | 轉述他人作品 |
+| 2026-12-18 03:14:02 | [@ilikenewcoin](https://x.com/ilikenewcoin) | [帖](https://x.com/ilikenewcoin/status/2133641892025815317) | 轉述他人實測 |
+| 2026-12-18 03:14:18 | [@pastorbobj76228](https://x.com/pastorbobj76228) | [帖](https://x.com/pastorbobj76228/status/2133641959696650486) | 轉述他人實測 |
+| 2026-12-18 03:15:07 | [@Adzeusss](https://x.com/Adzeusss) | [帖](https://x.com/Adzeusss/status/2133642164093788434) | 轉述他人實測 |
+| 2026-12-18 03:15:21 | [@Keyeske](https://x.com/Keyeske) | [帖](https://x.com/Keyeske/status/2133642223875207466) | 同一作品重複 |
+| 2026-12-18 03:25:56 | [@axonqq](https://x.com/axonqq) | [帖](https://x.com/axonqq/status/2133644883176956243) | 提示詞 |
+| 2026-12-18 03:26:00 | [@jkjkjk3821889](https://x.com/jkjkjk3821889) | [帖](https://x.com/jkjkjk3821889/status/2133644900679950793) | 玩笑 |
+| 2026-12-18 03:27:20 | [@homereadysupply](https://x.com/homereadysupply) | [帖](https://x.com/homereadysupply/status/2133645237427879941) | 推廣 |
+| 2026-12-18 03:27:29 | [@F1sT](https://x.com/F1sT) | [帖](https://x.com/F1sT/status/2133645275852124506) | 轉述他人作品 |
+| 2026-12-18 03:27:34 | [@KRISLOPERJAMES](https://x.com/KRISLOPERJAMES) | [帖](https://x.com/KRISLOPERJAMES/status/2133645297578565641) | 轉述他人實測 |
+| 2026-12-18 03:27:55 | [@cndyhaha](https://x.com/cndyhaha) | [帖](https://x.com/cndyhaha/status/2133645386246217928) | 轉述他人實測 |
+| 2026-12-18 03:28:01 | [@theshubh77](https://x.com/theshubh77) | [帖](https://x.com/theshubh77/status/2133645408861872590) | 合集 |
+| 2026-12-18 03:28:08 | [@TimJayas](https://x.com/TimJayas) | [帖](https://x.com/TimJayas/status/2133645438616264995) | 轉述他人作品 |
+| 2026-12-18 03:28:19 | [@iam_elias1](https://x.com/iam_elias1) | [帖](https://x.com/iam_elias1/status/2133645484288078303) | 轉述他人作品 |
+| 2026-12-18 03:28:20 | [@Anewlad](https://x.com/Anewlad) | [帖](https://x.com/Anewlad/status/2133645488616530187) | 觀點 |
+| 2026-12-18 03:28:24 | [@shohdi2](https://x.com/shohdi2) | [帖](https://x.com/shohdi2/status/2133645503971643693) | 無關 |
+| 2026-12-18 03:29:28 | [@trenchixbt](https://x.com/trenchixbt) | [帖](https://x.com/trenchixbt/status/2133645776169640008) | 同一作品重複 |
+| 2026-12-18 03:29:45 | [@hanakoxbt](https://x.com/hanakoxbt) | [帖](https://x.com/hanakoxbt/status/2133645845090185271) | 教學 |
+| 2026-12-18 03:29:46 | [@ONLY_D_KING](https://x.com/ONLY_D_KING) | [帖](https://x.com/ONLY_D_KING/status/2133645848747847775) | 轉述他人作品 |
+| 2026-12-18 03:29:47 | [@0xDelor](https://x.com/0xDelor) | [帖](https://x.com/0xDelor/status/2133645855206814104) | 轉述他人實測 |
+| 2026-12-18 03:30:00 | [@MuralistRNow](https://x.com/MuralistRNow) | [帖](https://x.com/MuralistRNow/status/2133645909632160057) | 轉述他人作品 |
+| 2026-12-18 03:30:01 | [@basementbrainai](https://x.com/basementbrainai) | [帖](https://x.com/basementbrainai/status/2133645911700148710) | 新聞 |
+| 2026-12-18 03:30:09 | [@molodoykiskaeb](https://x.com/molodoykiskaeb) | [帖](https://x.com/molodoykiskaeb/status/2133645948081299524) | 教學 |
+| 2026-12-18 03:30:18 | [@AIAIAIfyi](https://x.com/AIAIAIfyi) | [帖](https://x.com/AIAIAIfyi/status/2133645986111099039) | 新聞 |
+| 2026-12-18 03:41:13 | [@Abstudiobrand](https://x.com/Abstudiobrand) | [帖](https://x.com/Abstudiobrand/status/2133648730452865161) | 觀點 |
+| 2026-12-18 03:41:16 | [@CiberaOficial](https://x.com/CiberaOficial) | [帖](https://x.com/CiberaOficial/status/2133648743253889462) | 教學 |
+| 2026-12-18 03:41:31 | [@notslivers](https://x.com/notslivers) | [帖](https://x.com/notslivers/status/2133648807246115102) | 觀點 |
+| 2026-12-18 03:41:44 | [@fayezalanazi](https://x.com/fayezalanazi) | [帖](https://x.com/fayezalanazi/status/2133648860425662823) | 轉述他人作品 |
+| 2026-12-18 03:41:50 | [@bazodev](https://x.com/bazodev) | [帖](https://x.com/bazodev/status/2133648886757576718) | 觀點 |
+| 2026-12-18 03:41:59 | [@SAN_AI_FACTS](https://x.com/SAN_AI_FACTS) | [帖](https://x.com/SAN_AI_FACTS/status/2133648925878047099) | 轉述他人實測 |
+| 2026-12-18 03:42:57 | [@Manifest6Luck](https://x.com/Manifest6Luck) | [帖](https://x.com/Manifest6Luck/status/2133649165800657178) | 無關 |
+| 2026-12-18 03:43:40 | [@MelGibson58w](https://x.com/MelGibson58w) | [帖](https://x.com/MelGibson58w/status/2133649349053997115) | 轉述他人作品 |
+| 2026-12-18 03:43:49 | [@SolidniyAI](https://x.com/SolidniyAI) | [帖](https://x.com/SolidniyAI/status/2133649386773069938) | 轉述基準 |
+| 2026-12-18 03:45:00 | [@KTLA](https://x.com/KTLA) | [帖](https://x.com/KTLA/status/2133649682299576686) | 新聞 |
+| 2026-12-18 03:45:08 | [@hardwarebench](https://x.com/hardwarebench) | [帖](https://x.com/hardwarebench/status/2133649715065417946) | 轉述基準 |
+| 2026-12-18 03:57:21 | [@every](https://x.com/every) | [帖](https://x.com/every/status/2133652789406699860) | 觀點 |
+| 2026-12-18 03:57:49 | [@Yegvenick](https://x.com/Yegvenick) | [帖](https://x.com/Yegvenick/status/2133652909501944082) | 轉述他人作品 |
+| 2026-12-18 03:57:51 | [@EpochAIResearch](https://x.com/EpochAIResearch) | [帖](https://x.com/EpochAIResearch/status/2133652915692912813) | 轉述基準 |
+| 2026-12-18 03:58:03 | [@pparik__](https://x.com/pparik__) | [帖](https://x.com/pparik__/status/2133652967605891471) | 觀點 |
+| 2026-12-18 03:58:14 | [@Chandan_blaster](https://x.com/Chandan_blaster) | [帖](https://x.com/Chandan_blaster/status/2133653014770860187) | 轉述他人實測 |
+| 2026-12-18 03:58:55 | [@TavaanaTech](https://x.com/TavaanaTech) | [帖](https://x.com/TavaanaTech/status/2133653184342004096) | 轉述他人實測 |
+| 2026-12-18 03:59:10 | [@insight_alchemy](https://x.com/insight_alchemy) | [帖](https://x.com/insight_alchemy/status/2133653246900142417) | 轉述他人作品 |
+| 2026-12-18 03:59:20 | [@NeuralSpaceIO](https://x.com/NeuralSpaceIO) | [帖](https://x.com/NeuralSpaceIO/status/2133653290004951478) | 轉述他人實測 |
+| 2026-12-18 03:59:38 | [@arena](https://x.com/arena) | [帖](https://x.com/arena/status/2133653364080771423) | 新聞 |
+| 2026-12-18 04:00:00 | [@zhuzihao6651921](https://x.com/zhuzihao6651921) | [帖](https://x.com/zhuzihao6651921/status/2133653459429654612) | 轉述基準 |
+| 2026-12-18 04:09:31 | [@GH4LL](https://x.com/GH4LL) | [帖](https://x.com/GH4LL/status/2133655851617656844) | 轉述他人作品 |
+| 2026-12-18 04:11:05 | [@huckiyang](https://x.com/huckiyang) | [帖](https://x.com/huckiyang/status/2133656248008716314) | 推廣 |
+| 2026-12-18 04:11:29 | [@TechRoboX_](https://x.com/TechRoboX_) | [帖](https://x.com/TechRoboX_/status/2133656347589968376) | 轉述他人實測 |
+| 2026-12-18 04:13:09 | [@Afrin016](https://x.com/Afrin016) | [帖](https://x.com/Afrin016/status/2133656766689001753) | 轉述他人作品 |
+| 2026-12-18 04:13:15 | [@DanDr1s](https://x.com/DanDr1s) | [帖](https://x.com/DanDr1s/status/2133656791208604067) | 觀點 |
+| 2026-12-18 04:13:45 | [@yus88358](https://x.com/yus88358) | [帖](https://x.com/yus88358/status/2133656920091242499) | 觀點 |
+| 2026-12-18 04:14:25 | [@HueyHuston](https://x.com/HueyHuston) | [帖](https://x.com/HueyHuston/status/2133657084923400334) | 無關 |
+| 2026-12-18 04:14:37 | [@Lukas_Last_](https://x.com/Lukas_Last_) | [帖](https://x.com/Lukas_Last_/status/2133657136009781271) | 新聞 |
+| 2026-12-18 04:15:00 | [@MuralistRNow](https://x.com/MuralistRNow) | [帖](https://x.com/MuralistRNow/status/2133657231996428326) | 轉述他人作品 |
+| 2026-12-18 04:15:00 | [@NotInYourFeed](https://x.com/NotInYourFeed) | [帖](https://x.com/NotInYourFeed/status/2133657232747237857) | 轉述他人作品 |
+| 2026-12-18 04:15:16 | [@danshipper](https://x.com/danshipper) | [帖](https://x.com/danshipper/status/2133657300233748901) | 轉述基準 |
+| 2026-12-18 04:24:43 | [@Vivrelhistoire](https://x.com/Vivrelhistoire) | [帖](https://x.com/Vivrelhistoire/status/2133659677896716369) | 轉述他人作品 |
+| 2026-12-18 04:24:49 | [@realEstateTrent](https://x.com/realEstateTrent) | [帖](https://x.com/realEstateTrent/status/2133659702995116181) | 無關 |
+| 2026-12-18 04:25:46 | [@imryven](https://x.com/imryven) | [帖](https://x.com/imryven/status/2133659942032998506) | 提示詞 |
+| 2026-12-18 04:25:50 | [@abqx0abqx08e5](https://x.com/abqx0abqx08e5) | [帖](https://x.com/abqx0abqx08e5/status/2133659961247125694) | 無關 |
+| 2026-12-18 04:26:37 | [@microDesignn](https://x.com/microDesignn) | [帖](https://x.com/microDesignn/status/2133660157385285922) | 轉述他人實測 |
+| 2026-12-18 04:26:46 | [@zentrues](https://x.com/zentrues) | [帖](https://x.com/zentrues/status/2133660195117220155) | 提示詞 |
+| 2026-12-18 04:26:48 | [@hayatomaruu](https://x.com/hayatomaruu) | [帖](https://x.com/hayatomaruu/status/2133660202369200574) | 教學 |
+| 2026-12-18 04:28:08 | [@planetoftechs](https://x.com/planetoftechs) | [帖](https://x.com/planetoftechs/status/2133660539721023746) | 轉述他人實測 |
+| 2026-12-18 04:28:18 | [@SolidniyAI](https://x.com/SolidniyAI) | [帖](https://x.com/SolidniyAI/status/2133660579512631494) | 教學 |
+| 2026-12-18 04:28:43 | [@DEEPREDr](https://x.com/DEEPREDr) | [帖](https://x.com/DEEPREDr/status/2133660685762797578) | 轉述他人作品 |
+| 2026-12-18 04:28:58 | [@gabi_fores35942](https://x.com/gabi_fores35942) | [帖](https://x.com/gabi_fores35942/status/2133660746735353860) | 同一作品重複 |
+| 2026-12-18 04:29:59 | [@solenxbt](https://x.com/solenxbt) | [帖](https://x.com/solenxbt/status/2133661005603610738) | 轉述他人作品 |
+| 2026-12-18 04:30:00 | [@SadAlbert10](https://x.com/SadAlbert10) | [帖](https://x.com/SadAlbert10/status/2133661006845079647) | 轉述他人作品 |
+| 2026-12-18 04:30:00 | [@jessenowlin](https://x.com/jessenowlin) | [帖](https://x.com/jessenowlin/status/2133661008560627712) | 新聞 |
+| 2026-12-18 04:30:00 | [@donstop4886](https://x.com/donstop4886) | [帖](https://x.com/donstop4886/status/2133661009382670576) | 感想 |
+| 2026-12-18 04:30:00 | [@rootcausefyi](https://x.com/rootcausefyi) | [帖](https://x.com/rootcausefyi/status/2133661010083066139) | 轉述他人實測 |
+| 2026-12-18 04:30:01 | [@LinkModel_ai](https://x.com/LinkModel_ai) | [帖](https://x.com/LinkModel_ai/status/2133661011261440101) | 推廣 |
+| 2026-12-18 04:39:18 | [@vanillamuffn](https://x.com/vanillamuffn) | [帖](https://x.com/vanillamuffn/status/2133663350529626261) | 玩笑 |
+| 2026-12-18 04:39:20 | [@cogent_security](https://x.com/cogent_security) | [帖](https://x.com/cogent_security/status/2133663358717215173) | 無關 |
+| 2026-12-18 04:39:51 | [@Spleatrr](https://x.com/Spleatrr) | [帖](https://x.com/Spleatrr/status/2133663487008399509) | 轉述他人實測 |
+| 2026-12-18 04:40:00 | [@BrRelator](https://x.com/BrRelator) | [帖](https://x.com/BrRelator/status/2133663523591143749) | 玩笑 |
+| 2026-12-18 04:41:17 | [@ShogoNu](https://x.com/ShogoNu) | [帖](https://x.com/ShogoNu/status/2133663848725094697) | 轉述他人作品 |
+| 2026-12-18 04:41:21 | [@SteelcurtainTV](https://x.com/SteelcurtainTV) | [帖](https://x.com/SteelcurtainTV/status/2133663864898081157) | 感想 |
+| 2026-12-18 04:41:29 | [@Sayajiiinz](https://x.com/Sayajiiinz) | [帖](https://x.com/Sayajiiinz/status/2133663899639804403) | 觀點 |
+| 2026-12-18 04:41:39 | [@EngMoElgaraihy](https://x.com/EngMoElgaraihy) | [帖](https://x.com/EngMoElgaraihy/status/2133663940550750660) | 轉述他人作品 |
+| 2026-12-18 04:41:39 | [@UnCorped](https://x.com/UnCorped) | [帖](https://x.com/UnCorped/status/2133663941847126044) | 無關 |
+| 2026-12-18 04:42:03 | [@TheCuckCoder](https://x.com/TheCuckCoder) | [帖](https://x.com/TheCuckCoder/status/2133664041218494518) | 新聞 |
+| 2026-12-18 04:43:00 | [@Betaer](https://x.com/Betaer) | [帖](https://x.com/Betaer/status/2133664278464831997) | 轉述他人作品 |
+| 2026-12-18 04:43:11 | [@GOAL24Main](https://x.com/GOAL24Main) | [帖](https://x.com/GOAL24Main/status/2133664324765749333) | 轉述他人實測 |
+| 2026-12-18 04:44:07 | [@aixnul](https://x.com/aixnul) | [帖](https://x.com/aixnul/status/2133664561173823941) | 轉述他人作品 |
+| 2026-12-18 04:44:09 | [@Sedrak1010](https://x.com/Sedrak1010) | [帖](https://x.com/Sedrak1010/status/2133664567116833246) | 感想 |
+| 2026-12-18 04:44:13 | [@planetoftechs](https://x.com/planetoftechs) | [帖](https://x.com/planetoftechs/status/2133664586691731595) | 轉述他人作品 |
+| 2026-12-18 04:44:29 | [@shikamarutsai](https://x.com/shikamarutsai) | [帖](https://x.com/shikamarutsai/status/2133664651154202780) | 提示詞 |
+| 2026-12-18 04:44:45 | [@mittooney](https://x.com/mittooney) | [帖](https://x.com/mittooney/status/2133664720871997807) | 無關 |
+| 2026-12-18 04:45:29 | [@pankajkumar_dev](https://x.com/pankajkumar_dev) | [帖](https://x.com/pankajkumar_dev/status/2133664903710097639) | 新聞 |
+| 2026-12-18 04:55:20 | [@L34342Lin](https://x.com/L34342Lin) | [帖](https://x.com/L34342Lin/status/2133667383546130853) | 轉述他人作品 |
+| 2026-12-18 04:56:00 | [@zwb44](https://x.com/zwb44) | [帖](https://x.com/zwb44/status/2133667550122627389) | 觀點 |
+| 2026-12-18 04:56:35 | [@ephraim_jerdy](https://x.com/ephraim_jerdy) | [帖](https://x.com/ephraim_jerdy/status/2133667699129721034) | 轉述他人實測 |
+| 2026-12-18 04:56:42 | [@toshin_kodama](https://x.com/toshin_kodama) | [帖](https://x.com/toshin_kodama/status/2133667726468248035) | 感想 |
+| 2026-12-18 04:56:57 | [@thenameisMufasa](https://x.com/thenameisMufasa) | [帖](https://x.com/thenameisMufasa/status/2133667789613244915) | 推廣 |
+| 2026-12-18 04:57:07 | [@Cora64189920179](https://x.com/Cora64189920179) | [帖](https://x.com/Cora64189920179/status/2133667832370213250) | 提示詞 |
+| 2026-12-18 04:57:15 | [@amatsuda7](https://x.com/amatsuda7) | [帖](https://x.com/amatsuda7/status/2133667864804737164) | 轉述他人實測 |
+| 2026-12-18 04:57:22 | [@Dav338876](https://x.com/Dav338876) | [帖](https://x.com/Dav338876/status/2133667896496914747) | 轉述他人實測 |
+| 2026-12-18 04:57:40 | [@nwtseira](https://x.com/nwtseira) | [帖](https://x.com/nwtseira/status/2133667969431675190) | 感想 |
+| 2026-12-18 04:57:48 | [@MacroMatrix1](https://x.com/MacroMatrix1) | [帖](https://x.com/MacroMatrix1/status/2133668005267824994) | 轉述他人作品 |
+| 2026-12-18 04:58:08 | [@amatsuda7](https://x.com/amatsuda7) | [帖](https://x.com/amatsuda7/status/2133668087635607916) | 轉述他人實測 |
+| 2026-12-18 04:58:19 | [@dadsabr](https://x.com/dadsabr) | [帖](https://x.com/dadsabr/status/2133668136318841086) | 轉述他人作品 |
+| 2026-12-18 04:58:43 | [@gta6portalbr](https://x.com/gta6portalbr) | [帖](https://x.com/gta6portalbr/status/2133668235186991524) | 轉述他人作品 |
+| 2026-12-18 04:59:27 | [@mika_systems](https://x.com/mika_systems) | [帖](https://x.com/mika_systems/status/2133668420612678119) | 提示詞 |
+| 2026-12-18 04:59:43 | [@aryankulkarni03](https://x.com/aryankulkarni03) | [帖](https://x.com/aryankulkarni03/status/2133668485318463666) | 感想 |
+| 2026-12-18 04:59:43 | [@amatsuda7](https://x.com/amatsuda7) | [帖](https://x.com/amatsuda7/status/2133668487386255430) | 轉述他人實測 |
+| 2026-12-18 05:02:18 | [@rodolphek](https://x.com/rodolphek) | [帖](https://x.com/rodolphek/status/2133669138228728200) | 無關 |
+| 2026-12-18 05:07:27 | [@0xChaseTM](https://x.com/0xChaseTM) | [帖](https://x.com/0xChaseTM/status/2133670432922386457) | 教學 |
+| 2026-12-18 05:07:34 | [@onyxspin](https://x.com/onyxspin) | [帖](https://x.com/onyxspin/status/2133670462869713098) | 轉述他人作品 |
+| 2026-12-18 05:08:02 | [@davidmasino1](https://x.com/davidmasino1) | [帖](https://x.com/davidmasino1/status/2133670579135811968) | 無關 |
+| 2026-12-18 05:08:15 | [@eluchocha](https://x.com/eluchocha) | [帖](https://x.com/eluchocha/status/2133670635910135811) | 教學 |
+| 2026-12-18 05:09:33 | [@Kevcorenstein](https://x.com/Kevcorenstein) | [帖](https://x.com/Kevcorenstein/status/2133670959286722788) | 轉述他人實測 |
+| 2026-12-18 05:10:16 | [@Alwakeel_am](https://x.com/Alwakeel_am) | [帖](https://x.com/Alwakeel_am/status/2133671142418186324) | 轉述他人實測 |
+| 2026-12-18 05:10:37 | [@mstrYoda_](https://x.com/mstrYoda_) | [帖](https://x.com/mstrYoda_/status/2133671229894840761) | 無關 |
+| 2026-12-18 05:11:39 | [@NeuralSpaceIO](https://x.com/NeuralSpaceIO) | [帖](https://x.com/NeuralSpaceIO/status/2133671490755440973) | 轉述他人實測 |
+| 2026-12-18 05:11:40 | [@muslimum5y](https://x.com/muslimum5y) | [帖](https://x.com/muslimum5y/status/2133671494287057048) | 轉述他人作品 |
+| 2026-12-18 05:11:44 | [@rvaniaaaa](https://x.com/rvaniaaaa) | [帖](https://x.com/rvaniaaaa/status/2133671510464471406) | 教學 |
+| 2026-12-18 05:12:33 | [@Eagleman17760](https://x.com/Eagleman17760) | [帖](https://x.com/Eagleman17760/status/2133671715754701265) | 轉述他人作品 |
+| 2026-12-18 05:12:36 | [@blakefakhoury](https://x.com/blakefakhoury) | [帖](https://x.com/blakefakhoury/status/2133671730648682852) | 玩笑 |
+| 2026-12-18 05:13:05 | [@CruziaGovSim](https://x.com/CruziaGovSim) | [帖](https://x.com/CruziaGovSim/status/2133671851696201971) | 轉述他人作品 |
+| 2026-12-18 05:14:00 | [@duoyun_77](https://x.com/duoyun_77) | [帖](https://x.com/duoyun_77/status/2133672079782207643) | 轉述他人實測 |
+| 2026-12-18 05:14:05 | [@pat052](https://x.com/pat052) | [帖](https://x.com/pat052/status/2133672100355531086) | 轉述他人實測 |
+| 2026-12-18 05:17:49 | [@crlaze](https://x.com/crlaze) | [帖](https://x.com/crlaze/status/2133673040831533057) | 教學 |
+| 2026-12-18 05:23:25 | [@Ositadimma112](https://x.com/Ositadimma112) | [帖](https://x.com/Ositadimma112/status/2133674449652056249) | 轉述他人實測 |
+| 2026-12-18 05:24:14 | [@VeyroAI](https://x.com/VeyroAI) | [帖](https://x.com/VeyroAI/status/2133674655894683913) | 轉述他人實測 |
+| 2026-12-18 05:24:43 | [@bin_simrah_ksa](https://x.com/bin_simrah_ksa) | [帖](https://x.com/bin_simrah_ksa/status/2133674776514244912) | 轉述他人實測 |
+| 2026-12-18 05:25:00 | [@artembkk](https://x.com/artembkk) | [帖](https://x.com/artembkk/status/2133674848329113895) | 轉述他人實測 |
+| 2026-12-18 05:25:32 | [@Demflki](https://x.com/Demflki) | [帖](https://x.com/Demflki/status/2133674984220278916) | 教學 |
+| 2026-12-18 05:25:49 | [@neoldu](https://x.com/neoldu) | [帖](https://x.com/neoldu/status/2133675055557017736) | 轉述他人實測 |
+| 2026-12-18 05:26:13 | [@xiaoji0377](https://x.com/xiaoji0377) | [帖](https://x.com/xiaoji0377/status/2133675157378269446) | 轉述他人作品 |
+| 2026-12-18 05:26:48 | [@eldannyvergel](https://x.com/eldannyvergel) | [帖](https://x.com/eldannyvergel/status/2133675302610214923) | 感想 |
+| 2026-12-18 05:27:51 | [@kurara_ai_news](https://x.com/kurara_ai_news) | [帖](https://x.com/kurara_ai_news/status/2133675567496962069) | 新聞 |
+| 2026-12-18 05:27:54 | [@The_Observer00X](https://x.com/The_Observer00X) | [帖](https://x.com/The_Observer00X/status/2133675580889657823) | 合集 |
+| 2026-12-18 05:28:26 | [@manson_hq](https://x.com/manson_hq) | [帖](https://x.com/manson_hq/status/2133675713303663014) | 轉述他人作品 |
+| 2026-12-18 05:28:58 | [@xjli1972](https://x.com/xjli1972) | [帖](https://x.com/xjli1972/status/2133675845810303242) | 無關 |
+| 2026-12-18 05:32:24 | [@VANDAL_777_1](https://x.com/VANDAL_777_1) | [帖](https://x.com/VANDAL_777_1/status/2133676711753523592) | 新聞 |
+| 2026-12-18 05:33:39 | [@Taylorciqo](https://x.com/Taylorciqo) | [帖](https://x.com/Taylorciqo/status/2133677026091626520) | 轉述他人實測 |
+| 2026-12-18 05:36:47 | [@QubbleOfficial](https://x.com/QubbleOfficial) | [帖](https://x.com/QubbleOfficial/status/2133677815451009253) | 新聞 |
+| 2026-12-18 05:37:52 | [@DrHusseinAlsafi](https://x.com/DrHusseinAlsafi) | [帖](https://x.com/DrHusseinAlsafi/status/2133678087975932304) | 感想 |
+| 2026-12-18 05:38:10 | [@H65109Satvir](https://x.com/H65109Satvir) | [帖](https://x.com/H65109Satvir/status/2133678164865880118) | 新聞 |
+| 2026-12-18 05:38:41 | [@shreo_dev](https://x.com/shreo_dev) | [帖](https://x.com/shreo_dev/status/2133678293022867537) | 教學 |
+| 2026-12-18 05:38:46 | [@VANDAL_777_1](https://x.com/VANDAL_777_1) | [帖](https://x.com/VANDAL_777_1/status/2133678313629417573) | 轉述他人實測 |
+| 2026-12-18 05:38:53 | [@BestForAndroid_](https://x.com/BestForAndroid_) | [帖](https://x.com/BestForAndroid_/status/2133678343249863109) | 轉述他人實測 |
+| 2026-12-18 05:40:51 | [@noxxxwill](https://x.com/noxxxwill) | [帖](https://x.com/noxxxwill/status/2133678839217680813) | 轉述他人作品 |
+| 2026-12-18 05:41:00 | [@BrandonKHill](https://x.com/BrandonKHill) | [帖](https://x.com/BrandonKHill/status/2133678874643107982) | 轉述他人實測 |
+| 2026-12-18 05:41:42 | [@Grahamhodsdon15](https://x.com/Grahamhodsdon15) | [帖](https://x.com/Grahamhodsdon15/status/2133679051697263037) | 轉述他人作品 |
+| 2026-12-18 05:42:23 | [@baranckz](https://x.com/baranckz) | [帖](https://x.com/baranckz/status/2133679222841290793) | 感想 |
+| 2026-12-18 05:43:01 | [@tisgambino](https://x.com/tisgambino) | [帖](https://x.com/tisgambino/status/2133679382510367175) | 無關 |
+| 2026-12-18 05:54:32 | [@CodeRiyaa](https://x.com/CodeRiyaa) | [帖](https://x.com/CodeRiyaa/status/2133682279591645548) | 轉述他人作品 |
+| 2026-12-18 05:54:49 | [@PaulKlayVC](https://x.com/PaulKlayVC) | [帖](https://x.com/PaulKlayVC/status/2133682351347495209) | 轉述他人作品 |
+| 2026-12-18 05:54:55 | [@NFT_Chen](https://x.com/NFT_Chen) | [帖](https://x.com/NFT_Chen/status/2133682376157065531) | 轉述他人實測 |
+| 2026-12-18 05:55:16 | [@TheAILadder](https://x.com/TheAILadder) | [帖](https://x.com/TheAILadder/status/2133682467173544198) | 轉述他人作品 |
+| 2026-12-18 05:55:53 | [@getafIx07](https://x.com/getafIx07) | [帖](https://x.com/getafIx07/status/2133682620571541613) | 感想 |
+| 2026-12-18 05:56:32 | [@Patriotism47024](https://x.com/Patriotism47024) | [帖](https://x.com/Patriotism47024/status/2133682785303019741) | 轉述他人作品 |
+| 2026-12-18 05:56:55 | [@poof_eth](https://x.com/poof_eth) | [帖](https://x.com/poof_eth/status/2133682879934668968) | 無關 |
+| 2026-12-18 05:57:18 | [@LionAndSun_News](https://x.com/LionAndSun_News) | [帖](https://x.com/LionAndSun_News/status/2133682976219336707) | 轉述他人實測 |
+| 2026-12-18 05:57:29 | [@bosqui](https://x.com/bosqui) | [帖](https://x.com/bosqui/status/2133683025150177325) | 轉述基準 |
+| 2026-12-18 05:57:46 | [@Discussing_AI](https://x.com/Discussing_AI) | [帖](https://x.com/Discussing_AI/status/2133683095845192007) | 轉述他人作品 |
+| 2026-12-18 05:57:48 | [@Jiao669](https://x.com/Jiao669) | [帖](https://x.com/Jiao669/status/2133683104917209094) | 玩笑 |
+| 2026-12-18 05:58:02 | [@YourName2255](https://x.com/YourName2255) | [帖](https://x.com/YourName2255/status/2133683161129189449) | 轉述他人作品 |
+| 2026-12-18 05:58:17 | [@entyper](https://x.com/entyper) | [帖](https://x.com/entyper/status/2133683226472575421) | 轉述他人作品 |
+| 2026-12-18 05:58:37 | [@Elix22M](https://x.com/Elix22M) | [帖](https://x.com/Elix22M/status/2133683307808178250) | 轉述他人作品 |
+| 2026-12-18 05:59:05 | [@sobradob](https://x.com/sobradob) | [帖](https://x.com/sobradob/status/2133683427513880791) | 轉述他人實測 |
+| 2026-12-18 06:08:56 | [@sorenxet](https://x.com/sorenxet) | [帖](https://x.com/sorenxet/status/2133685905000935651) | 教學 |
+| 2026-12-18 06:09:43 | [@n01askedu](https://x.com/n01askedu) | [帖](https://x.com/n01askedu/status/2133686103378886662) | 無關 |
+| 2026-12-18 06:09:50 | [@Nabil_bk43](https://x.com/Nabil_bk43) | [帖](https://x.com/Nabil_bk43/status/2133686132034482510) | 轉述他人實測 |
+| 2026-12-18 06:10:17 | [@BeshearStan](https://x.com/BeshearStan) | [帖](https://x.com/BeshearStan/status/2133686245922320831) | 轉述他人作品 |
+| 2026-12-18 06:10:18 | [@andrewallday](https://x.com/andrewallday) | [帖](https://x.com/andrewallday/status/2133686249680420984) | 無關 |
+| 2026-12-18 06:10:34 | [@femateco](https://x.com/femateco) | [帖](https://x.com/femateco/status/2133686318635081915) | 無關 |
+| 2026-12-18 06:10:35 | [@ivanainai](https://x.com/ivanainai) | [帖](https://x.com/ivanainai/status/2133686318752465143) | 觀點 |
+| 2026-12-18 06:10:48 | [@femateco](https://x.com/femateco) | [帖](https://x.com/femateco/status/2133686375962517522) | 同一作品重複 |
+| 2026-12-18 06:10:50 | [@QGongfang](https://x.com/QGongfang) | [帖](https://x.com/QGongfang/status/2133686381893620090) | 轉述他人實測 |
+| 2026-12-18 06:10:56 | [@BlockSulta](https://x.com/BlockSulta) | [帖](https://x.com/BlockSulta/status/2133686409177571375) | 推廣 |
+| 2026-12-18 06:11:00 | [@kirillk_web3](https://x.com/kirillk_web3) | [帖](https://x.com/kirillk_web3/status/2133686424603881684) | 教學 |
+| 2026-12-18 06:11:05 | [@noctversion](https://x.com/noctversion) | [帖](https://x.com/noctversion/status/2133686447945441450) | 感想 |
+| 2026-12-18 06:11:10 | [@WVicroty30971](https://x.com/WVicroty30971) | [帖](https://x.com/WVicroty30971/status/2133686468287853042) | 轉述他人實測 |
+| 2026-12-18 06:11:23 | [@aibowang2018](https://x.com/aibowang2018) | [帖](https://x.com/aibowang2018/status/2133686520649548131) | 轉述他人實測 |
+| 2026-12-18 06:12:02 | [@edinaldo_olive](https://x.com/edinaldo_olive) | [帖](https://x.com/edinaldo_olive/status/2133686687507132498) | 轉述他人實測 |
+| 2026-12-18 06:12:18 | [@XieJackie](https://x.com/XieJackie) | [帖](https://x.com/XieJackie/status/2133686754817483170) | 轉述他人實測 |
+| 2026-12-18 06:13:35 | [@TheSimpsonzPunk](https://x.com/TheSimpsonzPunk) | [帖](https://x.com/TheSimpsonzPunk/status/2133687077057548680) | 玩笑 |
+| 2026-12-18 06:14:02 | [@VaibhavSisinty](https://x.com/VaibhavSisinty) | [帖](https://x.com/VaibhavSisinty/status/2133687187669705147) | 新聞 |
+| 2026-12-18 06:20:21 | [@gabi_fores35942](https://x.com/gabi_fores35942) | [帖](https://x.com/gabi_fores35942/status/2133688779181330651) | 同一作品重複 |
+| 2026-12-18 06:23:00 | [@stellargent_lab](https://x.com/stellargent_lab) | [帖](https://x.com/stellargent_lab/status/2133689444712726674) | 轉述他人實測 |
+| 2026-12-18 06:23:48 | [@Ars7513](https://x.com/Ars7513) | [帖](https://x.com/Ars7513/status/2133689647293165773) | 轉述他人作品 |
+| 2026-12-18 06:25:30 | [@MyWestLord](https://x.com/MyWestLord) | [帖](https://x.com/MyWestLord/status/2133690075653550340) | 轉述他人實測 |
+| 2026-12-18 06:25:42 | [@sne_hil](https://x.com/sne_hil) | [帖](https://x.com/sne_hil/status/2133690123334340749) | 無關 |
+| 2026-12-18 06:25:56 | [@RabbiOfPeace](https://x.com/RabbiOfPeace) | [帖](https://x.com/RabbiOfPeace/status/2133690185565249672) | 轉述他人實測 |
+| 2026-12-18 06:26:10 | [@jwprosje](https://x.com/jwprosje) | [帖](https://x.com/jwprosje/status/2133690243761234164) | 轉述他人作品 |
+| 2026-12-18 06:27:47 | [@davidslosttt](https://x.com/davidslosttt) | [帖](https://x.com/davidslosttt/status/2133690650134769767) | 轉述他人作品 |
+| 2026-12-18 06:27:49 | [@icanberk](https://x.com/icanberk) | [帖](https://x.com/icanberk/status/2133690656107487639) | 轉述他人實測 |
+| 2026-12-18 06:28:06 | [@Tsubame33785667](https://x.com/Tsubame33785667) | [帖](https://x.com/Tsubame33785667/status/2133690726928224605) | 轉述他人實測 |
+| 2026-12-18 06:28:45 | [@kptshk](https://x.com/kptshk) | [帖](https://x.com/kptshk/status/2133690891495723459) | 教學 |
+| 2026-12-18 06:28:53 | [@pike_capit3704](https://x.com/pike_capit3704) | [帖](https://x.com/pike_capit3704/status/2133690924404478008) | 轉述他人實測 |
+| 2026-12-18 06:29:16 | [@AGIRanker](https://x.com/AGIRanker) | [帖](https://x.com/AGIRanker/status/2133691022358315412) | 觀點 |
+| 2026-12-18 06:29:25 | [@Yuki0_0Maru](https://x.com/Yuki0_0Maru) | [帖](https://x.com/Yuki0_0Maru/status/2133691059578511397) | 教學 |
+| 2026-12-18 06:29:29 | [@LinHaoyueYun](https://x.com/LinHaoyueYun) | [帖](https://x.com/LinHaoyueYun/status/2133691079136338293) | 感想 |
+| 2026-12-18 06:36:50 | [@CMFInsured](https://x.com/CMFInsured) | [帖](https://x.com/CMFInsured/status/2133692926974640619) | 觀點 |
+| 2026-12-18 06:36:56 | [@Rocketesla_KR](https://x.com/Rocketesla_KR) | [帖](https://x.com/Rocketesla_KR/status/2133692952602189853) | 轉述他人實測 |
+| 2026-12-18 06:37:15 | [@MarkQuallsBooks](https://x.com/MarkQuallsBooks) | [帖](https://x.com/MarkQuallsBooks/status/2133693032881066391) | 轉述他人實測 |
+| 2026-12-18 06:37:29 | [@MarkQuallsBooks](https://x.com/MarkQuallsBooks) | [帖](https://x.com/MarkQuallsBooks/status/2133693090263089257) | 同一作品重複 |
+| 2026-12-18 06:37:31 | [@zerqfer](https://x.com/zerqfer) | [帖](https://x.com/zerqfer/status/2133693100207878249) | 轉述他人實測 |
+| 2026-12-18 06:38:37 | [@Clayton68168064](https://x.com/Clayton68168064) | [帖](https://x.com/Clayton68168064/status/2133693376809550215) | 新聞 |
+| 2026-12-18 06:39:24 | [@566svera](https://x.com/566svera) | [帖](https://x.com/566svera/status/2133693573434671418) | 轉述他人實測 |
+| 2026-12-18 06:39:36 | [@_robtimus_](https://x.com/_robtimus_) | [帖](https://x.com/_robtimus_/status/2133693621341737206) | 轉述他人實測 |
+| 2026-12-18 06:40:36 | [@Gorv51](https://x.com/Gorv51) | [帖](https://x.com/Gorv51/status/2133693876716404867) | 無畫面 |
+| 2026-12-18 06:41:16 | [@HgiSELYIMsBS0Mj](https://x.com/HgiSELYIMsBS0Mj) | [帖](https://x.com/HgiSELYIMsBS0Mj/status/2133694043150496028) | 轉述基準 |
+| 2026-12-18 06:41:21 | [@ordicta](https://x.com/ordicta) | [帖](https://x.com/ordicta/status/2133694063777902880) | 無關 |
+| 2026-12-18 06:41:40 | [@melodyisbarbie](https://x.com/melodyisbarbie) | [帖](https://x.com/melodyisbarbie/status/2133694143289577517) | 轉述他人作品 |
+| 2026-12-18 06:41:57 | [@bigdadyALEXWEST](https://x.com/bigdadyALEXWEST) | [帖](https://x.com/bigdadyALEXWEST/status/2133694216022663579) | 轉述他人作品 |
+| 2026-12-18 06:42:20 | [@chi____ken](https://x.com/chi____ken) | [帖](https://x.com/chi____ken/status/2133694312689066419) | 轉述他人實測 |
+| 2026-12-18 06:42:35 | [@javierbits](https://x.com/javierbits) | [帖](https://x.com/javierbits/status/2133694374097682667) | 玩笑 |
+| 2026-12-18 06:43:07 | [@sylph_blast](https://x.com/sylph_blast) | [帖](https://x.com/sylph_blast/status/2133694506050654397) | 感想 |
+| 2026-12-18 06:43:17 | [@MarioNawfal](https://x.com/MarioNawfal) | [帖](https://x.com/MarioNawfal/status/2133694549973246427) | 轉述他人實測 |
+| 2026-12-18 06:50:59 | [@andreysuperior](https://x.com/andreysuperior) | [帖](https://x.com/andreysuperior/status/2133696486382649505) | 轉述他人實測 |
+| 2026-12-18 06:51:34 | [@danielmckinn0n](https://x.com/danielmckinn0n) | [帖](https://x.com/danielmckinn0n/status/2133696632969674974) | 無關 |
+| 2026-12-18 06:51:36 | [@hajimetwi3](https://x.com/hajimetwi3) | [帖](https://x.com/hajimetwi3/status/2133696643883270177) | 提示詞 |
+| 2026-12-18 06:52:11 | [@SamGCoder](https://x.com/SamGCoder) | [帖](https://x.com/SamGCoder/status/2133696789400416746) | 無關 |
+| 2026-12-18 06:53:12 | [@Dev_Mrph](https://x.com/Dev_Mrph) | [帖](https://x.com/Dev_Mrph/status/2133697043570831861) | 感想 |
+| 2026-12-18 06:54:39 | [@rohanpaul_ai](https://x.com/rohanpaul_ai) | [帖](https://x.com/rohanpaul_ai/status/2133697412187541717) | 轉述他人實測 |
+| 2026-12-18 06:55:08 | [@dwarffy_](https://x.com/dwarffy_) | [帖](https://x.com/dwarffy_/status/2133697531762659668) | 轉述他人作品 |
+| 2026-12-18 06:55:14 | [@slashui](https://x.com/slashui) | [帖](https://x.com/slashui/status/2133697557289177449) | 轉述他人作品 |
+| 2026-12-18 06:55:40 | [@AngrySysOpsHQ](https://x.com/AngrySysOpsHQ) | [帖](https://x.com/AngrySysOpsHQ/status/2133697666240430265) | 轉述他人實測 |
+| 2026-12-18 06:55:54 | [@genneelcool](https://x.com/genneelcool) | [帖](https://x.com/genneelcool/status/2133697723006071072) | 教學 |
+| 2026-12-18 06:56:04 | [@HomieofAlford](https://x.com/HomieofAlford) | [帖](https://x.com/HomieofAlford/status/2133697767793193071) | 轉述他人作品 |
+| 2026-12-18 06:56:46 | [@pEy69B9Aest8VRT](https://x.com/pEy69B9Aest8VRT) | [帖](https://x.com/pEy69B9Aest8VRT/status/2133697941961679273) | 新聞 |
+| 2026-12-18 06:57:22 | [@duck_crypt0](https://x.com/duck_crypt0) | [帖](https://x.com/duck_crypt0/status/2133698093971607862) | 轉述他人實測 |
+| 2026-12-18 06:57:47 | [@0xPinu](https://x.com/0xPinu) | [帖](https://x.com/0xPinu/status/2133698198334292054) | 轉述他人實測 |
+| 2026-12-18 06:57:54 | [@creatorslop](https://x.com/creatorslop) | [帖](https://x.com/creatorslop/status/2133698228382036115) | 轉述他人作品 |
+| 2026-12-18 06:58:31 | [@jasteinerman](https://x.com/jasteinerman) | [帖](https://x.com/jasteinerman/status/2133698385668620589) | 無關 |
+| 2026-12-18 07:08:01 | [@kekiustop](https://x.com/kekiustop) | [帖](https://x.com/kekiustop/status/2133700773154603303) | 轉述他人實測 |
+| 2026-12-18 07:08:33 | [@sne_hil](https://x.com/sne_hil) | [帖](https://x.com/sne_hil/status/2133700909959975266) | 無關 |
+| 2026-12-18 07:08:34 | [@karasukami_ai](https://x.com/karasukami_ai) | [帖](https://x.com/karasukami_ai/status/2133700911122035198) | 轉述他人作品 |
+| 2026-12-18 07:08:55 | [@toyotamasan](https://x.com/toyotamasan) | [帖](https://x.com/toyotamasan/status/2133701000716489129) | 轉述他人作品 |
+| 2026-12-18 07:09:00 | [@PolyFlipAPP](https://x.com/PolyFlipAPP) | [帖](https://x.com/PolyFlipAPP/status/2133701020844974324) | 推廣 |
+| 2026-12-18 07:10:33 | [@ukarywator](https://x.com/ukarywator) | [帖](https://x.com/ukarywator/status/2133701410906595609) | 玩笑 |
+| 2026-12-18 07:11:58 | [@argofowl](https://x.com/argofowl) | [帖](https://x.com/argofowl/status/2133701767271759911) | 觀點 |
+| 2026-12-18 07:13:37 | [@EricJJJJJJJ](https://x.com/EricJJJJJJJ) | [帖](https://x.com/EricJJJJJJJ/status/2133702183359238334) | 轉述他人實測 |
+| 2026-12-18 07:13:43 | [@hunterbidenDem](https://x.com/hunterbidenDem) | [帖](https://x.com/hunterbidenDem/status/2133702210336743872) | 轉述他人作品 |
+| 2026-12-18 07:14:23 | [@ngnicky](https://x.com/ngnicky) | [帖](https://x.com/ngnicky/status/2133702377316450581) | 轉述基準 |
+| 2026-12-18 07:25:17 | [@DenisMediaMVP21](https://x.com/DenisMediaMVP21) | [帖](https://x.com/DenisMediaMVP21/status/2133705120785592635) | 同一作品重複 |
+| 2026-12-18 07:25:17 | [@pike_capit3704](https://x.com/pike_capit3704) | [帖](https://x.com/pike_capit3704/status/2133705121628615092) | 轉述他人實測 |
+| 2026-12-18 07:25:25 | [@Shahjees](https://x.com/Shahjees) | [帖](https://x.com/Shahjees/status/2133705154939453516) | 觀點 |
+| 2026-12-18 07:25:53 | [@dummerspast39](https://x.com/dummerspast39) | [帖](https://x.com/dummerspast39/status/2133705271058809285) | 轉述基準 |
+| 2026-12-18 07:26:01 | [@le0xet](https://x.com/le0xet) | [帖](https://x.com/le0xet/status/2133705302310600771) | 提示詞 |
+| 2026-12-18 07:27:02 | [@_montagnes_](https://x.com/_montagnes_) | [帖](https://x.com/_montagnes_/status/2133705560755507535) | 感想 |
+| 2026-12-18 07:28:00 | [@max358japan](https://x.com/max358japan) | [帖](https://x.com/max358japan/status/2133705802016022798) | 轉述他人實測 |
+| 2026-12-18 07:28:01 | [@BuilderDeploy](https://x.com/BuilderDeploy) | [帖](https://x.com/BuilderDeploy/status/2133705805614481656) | 觀點 |
+| 2026-12-18 07:28:16 | [@quietoraclex](https://x.com/quietoraclex) | [帖](https://x.com/quietoraclex/status/2133705871620292718) | 提示詞 |
+| 2026-12-18 07:28:45 | [@BuilderDeploy](https://x.com/BuilderDeploy) | [帖](https://x.com/BuilderDeploy/status/2133705990671401099) | 同一作品重複 |
+| 2026-12-18 07:28:47 | [@Max_Crypt13](https://x.com/Max_Crypt13) | [帖](https://x.com/Max_Crypt13/status/2133706001887228383) | 無關 |
+| 2026-12-18 07:28:52 | [@doublenickk](https://x.com/doublenickk) | [帖](https://x.com/doublenickk/status/2133706022439051271) | 轉述他人實測 |
+| 2026-12-18 07:28:55 | [@junssi1982](https://x.com/junssi1982) | [帖](https://x.com/junssi1982/status/2133706032098812346) | 轉述他人實測 |
+| 2026-12-18 07:29:09 | [@JustFly110](https://x.com/JustFly110) | [帖](https://x.com/JustFly110/status/2133706091083244025) | 轉述他人實測 |
+| 2026-12-18 07:29:09 | [@0xCortexl](https://x.com/0xCortexl) | [帖](https://x.com/0xCortexl/status/2133706091959656677) | 轉述他人作品 |
+| 2026-12-18 07:30:01 | [@fedemushi](https://x.com/fedemushi) | [帖](https://x.com/fedemushi/status/2133706310952611897) | 新聞 |
+| 2026-12-18 07:37:38 | [@iwantlambo](https://x.com/iwantlambo) | [帖](https://x.com/iwantlambo/status/2133708228802621932) | 玩笑 |
+| 2026-12-18 07:37:58 | [@sherwinwu](https://x.com/sherwinwu) | [帖](https://x.com/sherwinwu/status/2133708312311202209) | 新聞 |
+| 2026-12-18 07:38:33 | [@jing_hua88221](https://x.com/jing_hua88221) | [帖](https://x.com/jing_hua88221/status/2133708457090126149) | 感想 |
+| 2026-12-18 07:38:50 | [@mauos_kokisin](https://x.com/mauos_kokisin) | [帖](https://x.com/mauos_kokisin/status/2133708531199324540) | 新聞 |
+| 2026-12-18 07:39:00 | [@cfenghub](https://x.com/cfenghub) | [帖](https://x.com/cfenghub/status/2133708570353106972) | 轉述他人作品 |
+| 2026-12-18 07:39:15 | [@ShivamYadavjii](https://x.com/ShivamYadavjii) | [帖](https://x.com/ShivamYadavjii/status/2133708634437947859) | 轉述他人實測 |
+| 2026-12-18 07:39:17 | [@vibe_itji](https://x.com/vibe_itji) | [帖](https://x.com/vibe_itji/status/2133708642667139079) | 轉述他人作品 |
+| 2026-12-18 07:39:21 | [@Abyzonn](https://x.com/Abyzonn) | [帖](https://x.com/Abyzonn/status/2133708659116924964) | 轉述他人作品 |
+| 2026-12-18 07:39:42 | [@Ldataengineer](https://x.com/Ldataengineer) | [帖](https://x.com/Ldataengineer/status/2133708747092418639) | 轉述他人實測 |
+| 2026-12-18 07:40:00 | [@HangingContext](https://x.com/HangingContext) | [帖](https://x.com/HangingContext/status/2133708822522826836) | 無關 |
+| 2026-12-18 07:40:09 | [@xQcRealm](https://x.com/xQcRealm) | [帖](https://x.com/xQcRealm/status/2133708863039775140) | 轉述他人作品 |
+| 2026-12-18 07:40:53 | [@Ldataengineer](https://x.com/Ldataengineer) | [帖](https://x.com/Ldataengineer/status/2133709044690899357) | 同一作品重複 |
+| 2026-12-18 07:41:28 | [@ManLogic4ya](https://x.com/ManLogic4ya) | [帖](https://x.com/ManLogic4ya/status/2133709194301944088) | 轉述他人作品 |
+| 2026-12-18 07:41:32 | [@UBotika](https://x.com/UBotika) | [帖](https://x.com/UBotika/status/2133709207782248580) | 轉述他人實測 |
+| 2026-12-18 07:42:00 | [@kabumaru555](https://x.com/kabumaru555) | [帖](https://x.com/kabumaru555/status/2133709325516324981) | 無關 |
+| 2026-12-18 07:42:06 | [@xQcRealm](https://x.com/xQcRealm) | [帖](https://x.com/xQcRealm/status/2133709349654610377) | 轉述他人作品 |
+| 2026-12-18 07:42:21 | [@xxxaryadi](https://x.com/xxxaryadi) | [帖](https://x.com/xxxaryadi/status/2133709414360334571) | 轉述他人作品 |
+| 2026-12-18 07:42:34 | [@SteveFrosh60708](https://x.com/SteveFrosh60708) | [帖](https://x.com/SteveFrosh60708/status/2133709469821305198) | 觀點 |
+| 2026-12-18 07:42:39 | [@Inxiolchile](https://x.com/Inxiolchile) | [帖](https://x.com/Inxiolchile/status/2133709491149410656) | 轉述他人實測 |
+| 2026-12-18 07:42:57 | [@TheAmericahyl3](https://x.com/TheAmericahyl3) | [帖](https://x.com/TheAmericahyl3/status/2133709567523778609) | 轉述他人作品 |
+| 2026-12-18 07:43:33 | [@balabalaXUYI](https://x.com/balabalaXUYI) | [帖](https://x.com/balabalaXUYI/status/2133709717914657277) | 轉述他人作品 |
+| 2026-12-18 07:43:46 | [@HPokrovskoe](https://x.com/HPokrovskoe) | [帖](https://x.com/HPokrovskoe/status/2133709769038762210) | 觀點 |
+| 2026-12-18 07:44:11 | [@Unnato_0x](https://x.com/Unnato_0x) | [帖](https://x.com/Unnato_0x/status/2133709877935485387) | 轉述他人實測 |
+| 2026-12-18 07:45:00 | [@NotInYourFeed](https://x.com/NotInYourFeed) | [帖](https://x.com/NotInYourFeed/status/2133710080705171520) | 轉述他人作品 |
+| 2026-12-18 07:53:06 | [@den_spirin](https://x.com/den_spirin) | [帖](https://x.com/den_spirin/status/2133712118969192793) | 感想 |
+| 2026-12-18 07:53:19 | [@arlogilbert](https://x.com/arlogilbert) | [帖](https://x.com/arlogilbert/status/2133712175352938536) | 無關 |
+| 2026-12-18 07:54:01 | [@Cinnabee96](https://x.com/Cinnabee96) | [帖](https://x.com/Cinnabee96/status/2133712352239297014) | 無關 |
+| 2026-12-18 07:54:42 | [@LilyNorven](https://x.com/LilyNorven) | [帖](https://x.com/LilyNorven/status/2133712521081036939) | 無關 |
+| 2026-12-18 07:54:44 | [@iuddsl](https://x.com/iuddsl) | [帖](https://x.com/iuddsl/status/2133712529906167982) | 感想 |
+| 2026-12-18 07:54:46 | [@InsightsnR](https://x.com/InsightsnR) | [帖](https://x.com/InsightsnR/status/2133712539779518940) | 轉述他人實測 |
+| 2026-12-18 07:54:58 | [@svskywalker](https://x.com/svskywalker) | [帖](https://x.com/svskywalker/status/2133712591587565702) | 轉述他人實測 |
+| 2026-12-18 07:55:00 | [@566svera](https://x.com/566svera) | [帖](https://x.com/566svera/status/2133712597065330941) | 新聞 |
+| 2026-12-18 07:55:58 | [@yama_boku](https://x.com/yama_boku) | [帖](https://x.com/yama_boku/status/2133712840674672737) | 教學 |
+| 2026-12-18 07:56:23 | [@RUKAy3y](https://x.com/RUKAy3y) | [帖](https://x.com/RUKAy3y/status/2133712944978632834) | 感想 |
+| 2026-12-18 07:56:38 | [@CASTEL_8888](https://x.com/CASTEL_8888) | [帖](https://x.com/CASTEL_8888/status/2133713008346255825) | 轉述他人實測 |
+| 2026-12-18 07:57:17 | [@Max_Crypt13](https://x.com/Max_Crypt13) | [帖](https://x.com/Max_Crypt13/status/2133713172452474965) | 無關 |
+| 2026-12-18 07:58:21 | [@VictorKvert2008](https://x.com/VictorKvert2008) | [帖](https://x.com/VictorKvert2008/status/2133713442381164567) | 轉述他人實測 |
+| 2026-12-18 08:05:43 | [@logbydavid](https://x.com/logbydavid) | [帖](https://x.com/logbydavid/status/2133715295256654084) | 轉述基準 |
+| 2026-12-18 08:06:59 | [@TwistPilotX](https://x.com/TwistPilotX) | [帖](https://x.com/TwistPilotX/status/2133715612254031959) | 轉述他人實測 |
+| 2026-12-18 08:08:01 | [@avenczel](https://x.com/avenczel) | [帖](https://x.com/avenczel/status/2133715873940545728) | 轉述他人實測 |
+| 2026-12-18 08:09:00 | [@mikky_8080](https://x.com/mikky_8080) | [帖](https://x.com/mikky_8080/status/2133716120230396243) | 轉述他人實測 |
+| 2026-12-18 08:09:23 | [@CodeWithArjun](https://x.com/CodeWithArjun) | [帖](https://x.com/CodeWithArjun/status/2133716217051455674) | 轉述他人實測 |
+| 2026-12-18 08:09:33 | [@GenoQuest](https://x.com/GenoQuest) | [帖](https://x.com/GenoQuest/status/2133716259154080178) | 無關 |
+| 2026-12-18 08:10:00 | [@JulianGoldieSEO](https://x.com/JulianGoldieSEO) | [帖](https://x.com/JulianGoldieSEO/status/2133716372098322467) | 新聞 |
+| 2026-12-18 08:10:12 | [@neuraartificial](https://x.com/neuraartificial) | [帖](https://x.com/neuraartificial/status/2133716425357566201) | 教學 |
+| 2026-12-18 08:10:44 | [@just0art](https://x.com/just0art) | [帖](https://x.com/just0art/status/2133716558476149115) | 教學 |
+| 2026-12-18 08:11:50 | [@JustDingIt](https://x.com/JustDingIt) | [帖](https://x.com/JustDingIt/status/2133716832720912694) | 轉述他人實測 |
+| 2026-12-18 08:12:56 | [@bazodev](https://x.com/bazodev) | [帖](https://x.com/bazodev/status/2133717112279482632) | 觀點 |
+| 2026-12-18 08:16:02 | [@Mikedidthat](https://x.com/Mikedidthat) | [帖](https://x.com/Mikedidthat/status/2133717893212786971) | 觀點 |
+| 2026-12-18 08:21:28 | [@asministratur](https://x.com/asministratur) | [帖](https://x.com/asministratur/status/2133719256982491405) | 感想 |
+| 2026-12-18 08:21:42 | [@yszshuaibi](https://x.com/yszshuaibi) | [帖](https://x.com/yszshuaibi/status/2133719315446919652) | 轉述他人作品 |
+| 2026-12-18 08:21:43 | [@IAmMrPerdue](https://x.com/IAmMrPerdue) | [帖](https://x.com/IAmMrPerdue/status/2133719320882475502) | 轉述他人實測 |
+| 2026-12-18 08:22:02 | [@Lester1226582](https://x.com/Lester1226582) | [帖](https://x.com/Lester1226582/status/2133719400712999115) | 玩笑 |
+| 2026-12-18 08:23:37 | [@Amer_Spiderfoot](https://x.com/Amer_Spiderfoot) | [帖](https://x.com/Amer_Spiderfoot/status/2133719801067430008) | 觀點 |
+| 2026-12-18 08:24:43 | [@_AmaraL577](https://x.com/_AmaraL577) | [帖](https://x.com/_AmaraL577/status/2133720076482466000) | 轉述他人作品 |
+| 2026-12-18 08:25:00 | [@EvoLinkAi](https://x.com/EvoLinkAi) | [帖](https://x.com/EvoLinkAi/status/2133720146799731117) | 推廣 |
+| 2026-12-18 08:25:15 | [@AIFinderLab](https://x.com/AIFinderLab) | [帖](https://x.com/AIFinderLab/status/2133720211245482005) | 教學 |
+| 2026-12-18 08:25:42 | [@holden_commodor](https://x.com/holden_commodor) | [帖](https://x.com/holden_commodor/status/2133720323195392227) | 轉述基準 |
+| 2026-12-18 08:25:53 | [@LiangXiong_chat](https://x.com/LiangXiong_chat) | [帖](https://x.com/LiangXiong_chat/status/2133720370247324063) | 新聞 |
+| 2026-12-18 08:26:04 | [@sonuv_dev](https://x.com/sonuv_dev) | [帖](https://x.com/sonuv_dev/status/2133720414497235256) | 觀點 |
+| 2026-12-18 08:26:14 | [@zeuuss_01](https://x.com/zeuuss_01) | [帖](https://x.com/zeuuss_01/status/2133720459262783598) | 推廣 |
+| 2026-12-18 08:26:17 | [@sxcfxj1](https://x.com/sxcfxj1) | [帖](https://x.com/sxcfxj1/status/2133720470453383200) | 轉述他人實測 |
+| 2026-12-18 08:26:30 | [@unsupervisedape](https://x.com/unsupervisedape) | [帖](https://x.com/unsupervisedape/status/2133720526145376279) | 教學 |
+| 2026-12-18 08:38:37 | [@webBananaUniteT](https://x.com/webBananaUniteT) | [帖](https://x.com/webBananaUniteT/status/2133723573588279383) | 轉述基準 |
+| 2026-12-18 08:38:45 | [@ZhaoZhaovfbc](https://x.com/ZhaoZhaovfbc) | [帖](https://x.com/ZhaoZhaovfbc/status/2133723606974923031) | 推廣 |
+| 2026-12-18 08:38:51 | [@Bettybronxton](https://x.com/Bettybronxton) | [帖](https://x.com/Bettybronxton/status/2133723635169018165) | 轉述他人實測 |
+| 2026-12-18 08:39:06 | [@drahirt](https://x.com/drahirt) | [帖](https://x.com/drahirt/status/2133723697508966415) | 轉述他人作品 |
+| 2026-12-18 08:39:18 | [@sonuv_dev](https://x.com/sonuv_dev) | [帖](https://x.com/sonuv_dev/status/2133723745751802045) | 觀點 |
+| 2026-12-18 08:40:02 | [@ikanchan722](https://x.com/ikanchan722) | [帖](https://x.com/ikanchan722/status/2133723929114292244) | 轉述他人實測 |
+| 2026-12-18 08:40:22 | [@EeeeMOJapan](https://x.com/EeeeMOJapan) | [帖](https://x.com/EeeeMOJapan/status/2133724016183496887) | 新聞 |
+| 2026-12-18 08:40:26 | [@shiparena](https://x.com/shiparena) | [帖](https://x.com/shiparena/status/2133724032008900851) | 轉述他人實測 |
+| 2026-12-18 08:40:51 | [@1NuevoOrden](https://x.com/1NuevoOrden) | [帖](https://x.com/1NuevoOrden/status/2133724134936850729) | 轉述他人作品 |
+| 2026-12-18 08:41:54 | [@iamnuckz](https://x.com/iamnuckz) | [帖](https://x.com/iamnuckz/status/2133724399501283565) | 同一作品重複 |
+| 2026-12-18 08:42:59 | [@FumiShingai](https://x.com/FumiShingai) | [帖](https://x.com/FumiShingai/status/2133724675134083302) | 轉述他人實測 |
+| 2026-12-18 08:43:33 | [@SaurabhAshutos3](https://x.com/SaurabhAshutos3) | [帖](https://x.com/SaurabhAshutos3/status/2133724814485651567) | 轉述他人實測 |
+| 2026-12-18 08:43:34 | [@sauuunny](https://x.com/sauuunny) | [帖](https://x.com/sauuunny/status/2133724819309134269) | 轉述他人作品 |
+| 2026-12-18 08:43:58 | [@Loganthef1rst](https://x.com/Loganthef1rst) | [帖](https://x.com/Loganthef1rst/status/2133724919326445869) | 轉述他人作品 |
+| 2026-12-18 08:44:00 | [@syexiansheng](https://x.com/syexiansheng) | [帖](https://x.com/syexiansheng/status/2133724929984188737) | 傳聞 |
+| 2026-12-18 08:50:00 | [@Gianl1974](https://x.com/Gianl1974) | [帖](https://x.com/Gianl1974/status/2133726438343782639) | 轉述他人作品 |
+| 2026-12-18 08:50:03 | [@dhwani_io](https://x.com/dhwani_io) | [帖](https://x.com/dhwani_io/status/2133726453208592488) | 觀點 |
+| 2026-12-18 08:50:28 | [@akashp1712](https://x.com/akashp1712) | [帖](https://x.com/akashp1712/status/2133726558661874139) | 教學 |
+| 2026-12-18 08:53:04 | [@MaximLevoshin](https://x.com/MaximLevoshin) | [帖](https://x.com/MaximLevoshin/status/2133727211995660718) | 玩笑 |
+| 2026-12-18 08:53:24 | [@HEIS_Tswvlis](https://x.com/HEIS_Tswvlis) | [帖](https://x.com/HEIS_Tswvlis/status/2133727293923274884) | 無關 |
+| 2026-12-18 08:53:51 | [@WhatToWatchBlog](https://x.com/WhatToWatchBlog) | [帖](https://x.com/WhatToWatchBlog/status/2133727406448078901) | 轉述他人作品 |
+| 2026-12-18 08:53:53 | [@StoneWa37313726](https://x.com/StoneWa37313726) | [帖](https://x.com/StoneWa37313726/status/2133727416673882209) | 轉述他人作品 |
+| 2026-12-18 08:54:02 | [@HuangHuang0707](https://x.com/HuangHuang0707) | [帖](https://x.com/HuangHuang0707/status/2133727453772427454) | 觀點 |
+| 2026-12-18 08:54:05 | [@BrenBuilds](https://x.com/BrenBuilds) | [帖](https://x.com/BrenBuilds/status/2133727468422860844) | 觀點 |
+| 2026-12-18 08:54:17 | [@FlowAltDelete](https://x.com/FlowAltDelete) | [帖](https://x.com/FlowAltDelete/status/2133727516175270264) | 新聞 |
+| 2026-12-18 08:54:21 | [@Error_002](https://x.com/Error_002) | [帖](https://x.com/Error_002/status/2133727533971788230) | 轉述他人作品 |
+| 2026-12-18 08:54:28 | [@r__o_n__](https://x.com/r__o_n__) | [帖](https://x.com/r__o_n__/status/2133727563075969212) | 推廣 |
+| 2026-12-18 08:55:22 | [@Kozy_Lucky](https://x.com/Kozy_Lucky) | [帖](https://x.com/Kozy_Lucky/status/2133727791451631947) | 新聞 |
+| 2026-12-18 08:55:42 | [@YqQgLdqOXdskmXr](https://x.com/YqQgLdqOXdskmXr) | [帖](https://x.com/YqQgLdqOXdskmXr/status/2133727872749896059) | 推廣 |
+| 2026-12-18 08:58:42 | [@1024sue](https://x.com/1024sue) | [帖](https://x.com/1024sue/status/2133728628433391819) | 推廣 |
+| 2026-12-18 08:58:52 | [@purpleterea_](https://x.com/purpleterea_) | [帖](https://x.com/purpleterea_/status/2133728672242663692) | 感想 |
+| 2026-12-18 09:08:18 | [@pEy69B9Aest8VRT](https://x.com/pEy69B9Aest8VRT) | [帖](https://x.com/pEy69B9Aest8VRT/status/2133731045195620378) | 轉述他人實測 |
+| 2026-12-18 09:09:00 | [@duoyun_77](https://x.com/duoyun_77) | [帖](https://x.com/duoyun_77/status/2133731219699311088) | 轉述基準 |
+| 2026-12-18 09:09:30 | [@MarioNawfal](https://x.com/MarioNawfal) | [帖](https://x.com/MarioNawfal/status/2133731345926910236) | 轉述他人實測 |
+| 2026-12-18 09:10:00 | [@Lambglassokko](https://x.com/Lambglassokko) | [帖](https://x.com/Lambglassokko/status/2133731471894446486) | 轉述他人作品 |
+| 2026-12-18 09:10:51 | [@sauuunny](https://x.com/sauuunny) | [帖](https://x.com/sauuunny/status/2133731686731108456) | 轉述他人作品 |
+| 2026-12-18 09:11:00 | [@aakkshhayy](https://x.com/aakkshhayy) | [帖](https://x.com/aakkshhayy/status/2133731722852499553) | 轉述他人實測 |
+| 2026-12-18 09:11:00 | [@KeitaroKitano](https://x.com/KeitaroKitano) | [帖](https://x.com/KeitaroKitano/status/2133731725729796324) | 感想 |
+| 2026-12-18 09:11:03 | [@FuturePulse__](https://x.com/FuturePulse__) | [帖](https://x.com/FuturePulse__/status/2133731734847930748) | 轉述他人實測 |
+| 2026-12-18 09:11:16 | [@linda6248130564](https://x.com/linda6248130564) | [帖](https://x.com/linda6248130564/status/2133731789428666678) | 轉述他人實測 |
+| 2026-12-18 09:11:57 | [@ma_sane39](https://x.com/ma_sane39) | [帖](https://x.com/ma_sane39/status/2133731965048369293) | 轉述他人實測 |
+| 2026-12-18 09:12:02 | [@Rakel076](https://x.com/Rakel076) | [帖](https://x.com/Rakel076/status/2133731984480305187) | 轉述基準 |
+| 2026-12-18 09:12:33 | [@MaoXuuwux](https://x.com/MaoXuuwux) | [帖](https://x.com/MaoXuuwux/status/2133732114478887240) | 轉述他人實測 |
+| 2026-12-18 09:12:49 | [@ceckert](https://x.com/ceckert) | [帖](https://x.com/ceckert/status/2133732181004718087) | 無畫面 |
+| 2026-12-18 09:13:35 | [@ElMasGrannde](https://x.com/ElMasGrannde) | [帖](https://x.com/ElMasGrannde/status/2133732376291295372) | 轉述他人作品 |
+| 2026-12-18 09:14:21 | [@ArtificialAnlys](https://x.com/ArtificialAnlys) | [帖](https://x.com/ArtificialAnlys/status/2133732565626531954) | 轉述基準 |
+| 2026-12-18 09:15:24 | [@Y0urDumble](https://x.com/Y0urDumble) | [帖](https://x.com/Y0urDumble/status/2133732830744080475) | 教學 |
+| 2026-12-18 09:21:39 | [@PrinceVajeeta](https://x.com/PrinceVajeeta) | [帖](https://x.com/PrinceVajeeta/status/2133734406179430445) | 轉述他人作品 |
+| 2026-12-18 09:21:45 | [@MarioNawfal](https://x.com/MarioNawfal) | [帖](https://x.com/MarioNawfal/status/2133734428207722877) | 轉述他人作品 |
+| 2026-12-18 09:23:02 | [@worker_algo](https://x.com/worker_algo) | [帖](https://x.com/worker_algo/status/2133734752276631860) | 同一作品重複 |
+| 2026-12-18 09:23:08 | [@startvoyager](https://x.com/startvoyager) | [帖](https://x.com/startvoyager/status/2133734777446683028) | 推廣 |
+| 2026-12-18 09:23:20 | [@srf9c](https://x.com/srf9c) | [帖](https://x.com/srf9c/status/2133734827497312764) | 轉述他人作品 |
+| 2026-12-18 09:23:27 | [@MathiasChu](https://x.com/MathiasChu) | [帖](https://x.com/MathiasChu/status/2133734856924287468) | 無關 |
+| 2026-12-18 09:25:00 | [@George404No](https://x.com/George404No) | [帖](https://x.com/George404No/status/2133735246184988910) | 新聞 |
+| 2026-12-18 09:25:41 | [@bobbymorris280](https://x.com/bobbymorris280) | [帖](https://x.com/bobbymorris280/status/2133735417962786995) | 轉述他人作品 |
+| 2026-12-18 09:25:45 | [@josemaugusto](https://x.com/josemaugusto) | [帖](https://x.com/josemaugusto/status/2133735436652875833) | 轉述基準 |
+| 2026-12-18 09:26:29 | [@huagechen](https://x.com/huagechen) | [帖](https://x.com/huagechen/status/2133735618824073362) | 轉述基準 |
+| 2026-12-18 09:26:43 | [@qijiefan](https://x.com/qijiefan) | [帖](https://x.com/qijiefan/status/2133735680987865324) | 無關 |
+| 2026-12-18 09:27:00 | [@ramonable](https://x.com/ramonable) | [帖](https://x.com/ramonable/status/2133735748826546554) | 同一作品重複 |
+| 2026-12-18 09:27:35 | [@Haleeeemahh](https://x.com/Haleeeemahh) | [帖](https://x.com/Haleeeemahh/status/2133735896478318813) | 轉述基準 |
+| 2026-12-18 09:27:42 | [@NaterMurrell](https://x.com/NaterMurrell) | [帖](https://x.com/NaterMurrell/status/2133735926023028901) | 轉述他人作品 |
+| 2026-12-18 09:28:14 | [@Mooooon1949](https://x.com/Mooooon1949) | [帖](https://x.com/Mooooon1949/status/2133736059120779730) | 新聞 |
+| 2026-12-18 09:28:17 | [@FutureNow2026](https://x.com/FutureNow2026) | [帖](https://x.com/FutureNow2026/status/2133736073809268794) | 轉述他人實測 |
+| 2026-12-18 09:28:32 | [@susumuyamascc](https://x.com/susumuyamascc) | [帖](https://x.com/susumuyamascc/status/2133736136124285135) | 新聞 |
+| 2026-12-18 09:28:35 | [@Haleeeemahh](https://x.com/Haleeeemahh) | [帖](https://x.com/Haleeeemahh/status/2133736150720250087) | 同一作品重複 |
+| 2026-12-18 09:28:45 | [@jjohana](https://x.com/jjohana) | [帖](https://x.com/jjohana/status/2133736191585378355) | 轉述基準 |
+| 2026-12-18 09:33:00 | [@SerhatSoruklu](https://x.com/SerhatSoruklu) | [帖](https://x.com/SerhatSoruklu/status/2133737259736473828) | 感想 |
+| 2026-12-18 09:35:07 | [@PandaRiseUp](https://x.com/PandaRiseUp) | [帖](https://x.com/PandaRiseUp/status/2133737793419727260) | 轉述他人實測 |
+| 2026-12-18 09:35:34 | [@NoraBestAI](https://x.com/NoraBestAI) | [帖](https://x.com/NoraBestAI/status/2133737904983912726) | 合集 |
+| 2026-12-18 09:35:46 | [@swuk_1](https://x.com/swuk_1) | [帖](https://x.com/swuk_1/status/2133737957622165840) | 無關 |
+| 2026-12-18 09:37:05 | [@Xingeai](https://x.com/Xingeai) | [帖](https://x.com/Xingeai/status/2133738288607363506) | 轉述他人實測 |
+| 2026-12-18 09:37:10 | [@bandu001](https://x.com/bandu001) | [帖](https://x.com/bandu001/status/2133738307414896777) | 合集 |
+| 2026-12-18 09:37:44 | [@Sagu571](https://x.com/Sagu571) | [帖](https://x.com/Sagu571/status/2133738452340580599) | 合集 |
+| 2026-12-18 09:37:59 | [@rockwstar](https://x.com/rockwstar) | [帖](https://x.com/rockwstar/status/2133738515871727855) | 無關 |
+| 2026-12-18 09:38:17 | [@tamatama_2025](https://x.com/tamatama_2025) | [帖](https://x.com/tamatama_2025/status/2133738589485949155) | 感想 |
+| 2026-12-18 09:38:44 | [@lupinelab](https://x.com/lupinelab) | [帖](https://x.com/lupinelab/status/2133738705408115089) | 轉述他人作品 |
+| 2026-12-18 09:38:56 | [@rccelera](https://x.com/rccelera) | [帖](https://x.com/rccelera/status/2133738752761864590) | 同一作品重複 |
+| 2026-12-18 09:39:42 | [@Maga_voice56](https://x.com/Maga_voice56) | [帖](https://x.com/Maga_voice56/status/2133738948623032396) | 轉述他人作品 |
+| 2026-12-18 09:39:50 | [@enpitsulin](https://x.com/enpitsulin) | [帖](https://x.com/enpitsulin/status/2133738980395147460) | 觀點 |
+| 2026-12-18 09:41:38 | [@drjingle](https://x.com/drjingle) | [帖](https://x.com/drjingle/status/2133739431400182092) | 玩笑 |
+| 2026-12-18 09:42:21 | [@arjunasinsight](https://x.com/arjunasinsight) | [帖](https://x.com/arjunasinsight/status/2133739615366631808) | 轉述他人作品 |
+| 2026-12-18 09:43:25 | [@bingbogamer](https://x.com/bingbogamer) | [帖](https://x.com/bingbogamer/status/2133739882392826149) | 新聞 |
+| 2026-12-18 09:51:10 | [@gufan911](https://x.com/gufan911) | [帖](https://x.com/gufan911/status/2133741833171919348) | 轉述他人作品 |
+| 2026-12-18 09:51:18 | [@tgd_duu](https://x.com/tgd_duu) | [帖](https://x.com/tgd_duu/status/2133741866747322437) | 轉述他人作品 |
+| 2026-12-18 09:51:35 | [@Tenten_Peng](https://x.com/Tenten_Peng) | [帖](https://x.com/Tenten_Peng/status/2133741936184090683) | 轉述基準 |
+| 2026-12-18 09:53:15 | [@MaximLevoshin](https://x.com/MaximLevoshin) | [帖](https://x.com/MaximLevoshin/status/2133742356793085969) | 推廣 |
+| 2026-12-18 09:54:02 | [@happybenmister](https://x.com/happybenmister) | [帖](https://x.com/happybenmister/status/2133742553149382986) | 新聞 |
+| 2026-12-18 09:54:36 | [@LushSurge](https://x.com/LushSurge) | [帖](https://x.com/LushSurge/status/2133742695088816442) | 轉述他人作品 |
+| 2026-12-18 09:55:09 | [@ClaireCinema](https://x.com/ClaireCinema) | [帖](https://x.com/ClaireCinema/status/2133742835459661969) | 無關 |
+| 2026-12-18 09:56:00 | [@Patch_m8](https://x.com/Patch_m8) | [帖](https://x.com/Patch_m8/status/2133743047649436043) | 教學 |
+| 2026-12-18 09:56:23 | [@oksooocool](https://x.com/oksooocool) | [帖](https://x.com/oksooocool/status/2133743144533627217) | 觀點 |
+| 2026-12-18 09:56:23 | [@flali_world](https://x.com/flali_world) | [帖](https://x.com/flali_world/status/2133743145590698078) | 新聞 |
+| 2026-12-18 09:56:54 | [@Lisa_fantasies](https://x.com/Lisa_fantasies) | [帖](https://x.com/Lisa_fantasies/status/2133743276813685055) | 轉述他人實測 |
+| 2026-12-18 09:57:19 | [@sonuv_dev](https://x.com/sonuv_dev) | [帖](https://x.com/sonuv_dev/status/2133743379809022343) | 玩笑 |
+| 2026-12-18 09:58:00 | [@LolkasOcam27648](https://x.com/LolkasOcam27648) | [帖](https://x.com/LolkasOcam27648/status/2133743550781415485) | 玩笑 |
+| 2026-12-18 09:58:00 | [@George404No](https://x.com/George404No) | [帖](https://x.com/George404No/status/2133743550928187568) | 傳聞 |
+| 2026-12-18 10:06:52 | [@pEy69B9Aest8VRT](https://x.com/pEy69B9Aest8VRT) | [帖](https://x.com/pEy69B9Aest8VRT/status/2133745783082266897) | 轉述基準 |
+| 2026-12-18 10:07:47 | [@sonuv_dev](https://x.com/sonuv_dev) | [帖](https://x.com/sonuv_dev/status/2133746012804296962) | 觀點 |
+| 2026-12-18 10:08:05 | [@JoseCumba](https://x.com/JoseCumba) | [帖](https://x.com/JoseCumba/status/2133746089631027348) | 感想 |
+| 2026-12-18 10:08:21 | [@ebarroca](https://x.com/ebarroca) | [帖](https://x.com/ebarroca/status/2133746157616758996) | 無關 |
+| 2026-12-18 10:09:26 | [@onghostdev](https://x.com/onghostdev) | [帖](https://x.com/onghostdev/status/2133746431127085182) | 無關 |
+| 2026-12-18 10:11:00 | [@ZHhn0622](https://x.com/ZHhn0622) | [帖](https://x.com/ZHhn0622/status/2133746822422167819) | 轉述他人作品 |
+| 2026-12-18 10:11:03 | [@American_Sovern](https://x.com/American_Sovern) | [帖](https://x.com/American_Sovern/status/2133746837915902444) | 轉述他人作品 |
+| 2026-12-18 10:11:22 | [@changchuan888](https://x.com/changchuan888) | [帖](https://x.com/changchuan888/status/2133746914361503818) | 傳聞 |
+| 2026-12-18 10:11:49 | [@MaximLevoshin](https://x.com/MaximLevoshin) | [帖](https://x.com/MaximLevoshin/status/2133747029088047327) | 推廣 |
+| 2026-12-18 10:12:07 | [@GrooRouteAI](https://x.com/GrooRouteAI) | [帖](https://x.com/GrooRouteAI/status/2133747105386860568) | 推廣 |
+| 2026-12-18 10:12:11 | [@SAMALTCOIN_ETH](https://x.com/SAMALTCOIN_ETH) | [帖](https://x.com/SAMALTCOIN_ETH/status/2133747123309216189) | 無關 |
+| 2026-12-18 10:12:25 | [@duoyun_77](https://x.com/duoyun_77) | [帖](https://x.com/duoyun_77/status/2133747179458302236) | 轉述基準 |
+| 2026-12-18 10:13:02 | [@Pasakflx](https://x.com/Pasakflx) | [帖](https://x.com/Pasakflx/status/2133747336216240453) | 觀點 |
+| 2026-12-18 10:13:11 | [@Chippyz0](https://x.com/Chippyz0) | [帖](https://x.com/Chippyz0/status/2133747373562327435) | 剪輯 |
+| 2026-12-18 10:13:19 | [@mlmlje](https://x.com/mlmlje) | [帖](https://x.com/mlmlje/status/2133747405678064083) | 觀點 |
+| 2026-12-18 10:13:37 | [@follistatindev](https://x.com/follistatindev) | [帖](https://x.com/follistatindev/status/2133747482630709392) | 無關 |
+| 2026-12-18 10:23:00 | [@Yudian_Zero](https://x.com/Yudian_Zero) | [帖](https://x.com/Yudian_Zero/status/2133749842371547565) | 轉述他人實測 |
+| 2026-12-18 10:23:38 | [@Dragonhau66](https://x.com/Dragonhau66) | [帖](https://x.com/Dragonhau66/status/2133750001687724499) | 新聞 |
+| 2026-12-18 10:23:39 | [@luojia1124](https://x.com/luojia1124) | [帖](https://x.com/luojia1124/status/2133750005769109718) | 轉述基準 |
+| 2026-12-18 10:23:59 | [@drahirt](https://x.com/drahirt) | [帖](https://x.com/drahirt/status/2133750090976067999) | 剪輯 |
+| 2026-12-18 10:24:15 | [@lamoqu](https://x.com/lamoqu) | [帖](https://x.com/lamoqu/status/2133750160106942802) | 感想 |
+| 2026-12-18 10:25:24 | [@BarrellTitor44](https://x.com/BarrellTitor44) | [帖](https://x.com/BarrellTitor44/status/2133750445759955007) | 感想 |
+| 2026-12-18 10:26:13 | [@batue334616](https://x.com/batue334616) | [帖](https://x.com/batue334616/status/2133750653407436910) | 轉述他人實測 |
+| 2026-12-18 10:28:00 | [@star_flow_ai](https://x.com/star_flow_ai) | [帖](https://x.com/star_flow_ai/status/2133751100524122195) | 轉述他人實測 |
+| 2026-12-18 10:28:15 | [@AICookedcom](https://x.com/AICookedcom) | [帖](https://x.com/AICookedcom/status/2133751165372280942) | 合集 |
+| 2026-12-18 10:30:00 | [@JamesMalsawm](https://x.com/JamesMalsawm) | [帖](https://x.com/JamesMalsawm/status/2133751603840569815) | 轉述基準 |
+| 2026-12-18 10:30:00 | [@ahuangchat](https://x.com/ahuangchat) | [帖](https://x.com/ahuangchat/status/2133751603878592589) | 觀點 |
+| 2026-12-18 10:39:12 | [@Mr_Havot](https://x.com/Mr_Havot) | [帖](https://x.com/Mr_Havot/status/2133753919972983265) | 轉述基準 |
+| 2026-12-18 10:39:14 | [@ryoheiikeda](https://x.com/ryoheiikeda) | [帖](https://x.com/ryoheiikeda/status/2133753927380435284) | 感想 |
+| 2026-12-18 10:39:14 | [@Tenten_Peng](https://x.com/Tenten_Peng) | [帖](https://x.com/Tenten_Peng/status/2133753929049710809) | 轉述他人實測 |
+| 2026-12-18 10:39:22 | [@SagarBharadwaj_](https://x.com/SagarBharadwaj_) | [帖](https://x.com/SagarBharadwaj_/status/2133753962998468997) | 轉述基準 |
+| 2026-12-18 10:40:00 | [@rufo_ai](https://x.com/rufo_ai) | [帖](https://x.com/rufo_ai/status/2133754120481992945) | 轉述他人實測 |
+| 2026-12-18 10:40:00 | [@HushCompound](https://x.com/HushCompound) | [帖](https://x.com/HushCompound/status/2133754120851120210) | 轉述他人實測 |
+| 2026-12-18 10:40:17 | [@KRISLOPERJAMES](https://x.com/KRISLOPERJAMES) | [帖](https://x.com/KRISLOPERJAMES/status/2133754193903243425) | 轉述他人實測 |
+| 2026-12-18 10:40:17 | [@GoGoalWang](https://x.com/GoGoalWang) | [帖](https://x.com/GoGoalWang/status/2133754194888929531) | 合集 |
+| 2026-12-18 10:40:24 | [@NITISHK22069083](https://x.com/NITISHK22069083) | [帖](https://x.com/NITISHK22069083/status/2133754224131575982) | 轉述他人實測 |
+| 2026-12-18 10:40:40 | [@HgiSELYIMsBS0Mj](https://x.com/HgiSELYIMsBS0Mj) | [帖](https://x.com/HgiSELYIMsBS0Mj/status/2133754290560962960) | 轉述基準 |
+| 2026-12-18 10:41:08 | [@0xAI42exe](https://x.com/0xAI42exe) | [帖](https://x.com/0xAI42exe/status/2133754406453846199) | 轉述他人實測 |
+| 2026-12-18 10:41:32 | [@VickeyH10788](https://x.com/VickeyH10788) | [帖](https://x.com/VickeyH10788/status/2133754505476841649) | 新聞 |
+| 2026-12-18 10:41:33 | [@poseloss](https://x.com/poseloss) | [帖](https://x.com/poseloss/status/2133754509939683675) | 轉述他人作品 |
+| 2026-12-18 10:41:45 | [@BTC100000015252](https://x.com/BTC100000015252) | [帖](https://x.com/BTC100000015252/status/2133754562217664571) | 無關 |
+| 2026-12-18 10:42:03 | [@sonuv_dev](https://x.com/sonuv_dev) | [帖](https://x.com/sonuv_dev/status/2133754636012237230) | 觀點 |
+| 2026-12-18 10:42:12 | [@VickeyH10788](https://x.com/VickeyH10788) | [帖](https://x.com/VickeyH10788/status/2133754675052601793) | 同一作品重複 |
+| 2026-12-18 10:42:28 | [@chenchunli447l](https://x.com/chenchunli447l) | [帖](https://x.com/chenchunli447l/status/2133754741620625761) | 推廣 |
+| 2026-12-18 10:42:43 | [@MaximLevoshin](https://x.com/MaximLevoshin) | [帖](https://x.com/MaximLevoshin/status/2133754803595432352) | 同一作品重複 |
+| 2026-12-18 10:43:18 | [@BrokePonyal](https://x.com/BrokePonyal) | [帖](https://x.com/BrokePonyal/status/2133754950870311340) | 轉述他人作品 |
+| 2026-12-18 10:43:19 | [@lnbnghng1827351](https://x.com/lnbnghng1827351) | [帖](https://x.com/lnbnghng1827351/status/2133754956557779151) | 轉述基準 |
+| 2026-12-18 10:48:55 | [@xiehengheng](https://x.com/xiehengheng) | [帖](https://x.com/xiehengheng/status/2133756365126684901) | 新聞 |
+| 2026-12-18 10:53:16 | [@isamahalsk41493](https://x.com/isamahalsk41493) | [帖](https://x.com/isamahalsk41493/status/2133757458971517085) | 新聞 |
+| 2026-12-18 10:53:16 | [@GeokoUa](https://x.com/GeokoUa) | [帖](https://x.com/GeokoUa/status/2133757462209765405) | 教學 |
+| 2026-12-18 10:53:27 | [@HouJohn0629](https://x.com/HouJohn0629) | [帖](https://x.com/HouJohn0629/status/2133757505406960087) | 轉述他人實測 |
+| 2026-12-18 10:53:30 | [@isamahalsk41493](https://x.com/isamahalsk41493) | [帖](https://x.com/isamahalsk41493/status/2133757517951869133) | 新聞 |
+| 2026-12-18 10:53:31 | [@devinliu663347](https://x.com/devinliu663347) | [帖](https://x.com/devinliu663347/status/2133757525128249633) | 感想 |
+| 2026-12-18 10:53:38 | [@yonghao131419](https://x.com/yonghao131419) | [帖](https://x.com/yonghao131419/status/2133757552315998668) | 新聞 |
+| 2026-12-18 10:54:10 | [@kenebeii](https://x.com/kenebeii) | [帖](https://x.com/kenebeii/status/2133757688844812333) | 新聞 |
+| 2026-12-18 10:54:16 | [@AumadiTech](https://x.com/AumadiTech) | [帖](https://x.com/AumadiTech/status/2133757712517464175) | 推廣 |
+| 2026-12-18 10:54:28 | [@tferris](https://x.com/tferris) | [帖](https://x.com/tferris/status/2133757761712431297) | 感想 |
+| 2026-12-18 10:54:42 | [@Odaversy](https://x.com/Odaversy) | [帖](https://x.com/Odaversy/status/2133757821879832745) | 剪輯 |
+| 2026-12-18 10:55:10 | [@GlobalNewsHQI](https://x.com/GlobalNewsHQI) | [帖](https://x.com/GlobalNewsHQI/status/2133757938686984250) | 轉述他人作品 |
+| 2026-12-18 10:55:21 | [@jomasun](https://x.com/jomasun) | [帖](https://x.com/jomasun/status/2133757983733559713) | 觀點 |
+| 2026-12-18 10:55:26 | [@zhngly165618](https://x.com/zhngly165618) | [帖](https://x.com/zhngly165618/status/2133758007301537820) | 感想 |
+| 2026-12-18 10:55:40 | [@Stargridcompass](https://x.com/Stargridcompass) | [帖](https://x.com/Stargridcompass/status/2133758064050295105) | 轉述他人實測 |
+| 2026-12-18 10:57:26 | [@maximum_Q](https://x.com/maximum_Q) | [帖](https://x.com/maximum_Q/status/2133758510030618791) | 感想 |
+| 2026-12-18 10:57:45 | [@buildwithashik](https://x.com/buildwithashik) | [帖](https://x.com/buildwithashik/status/2133758588049031200) | 感想 |
+| 2026-12-18 10:57:48 | [@XuanTech](https://x.com/XuanTech) | [帖](https://x.com/XuanTech/status/2133758602909548960) | 轉述他人作品 |
+| 2026-12-18 10:58:06 | [@xuanyuanzhifeng](https://x.com/xuanyuanzhifeng) | [帖](https://x.com/xuanyuanzhifeng/status/2133758677832364446) | 感想 |
+| 2026-12-18 11:00:06 | [@AdrianPunk115](https://x.com/AdrianPunk115) | [帖](https://x.com/AdrianPunk115/status/2133759179424981063) | 轉述他人實測 |
+| 2026-12-18 11:01:54 | [@masataka414desu](https://x.com/masataka414desu) | [帖](https://x.com/masataka414desu/status/2133759631382151230) | 感想 |
+| 2026-12-18 11:06:46 | [@xiaoxiaoying15](https://x.com/xiaoxiaoying15) | [帖](https://x.com/xiaoxiaoying15/status/2133760859344388486) | 新聞 |
+| 2026-12-18 11:07:41 | [@RahulRajak7987](https://x.com/RahulRajak7987) | [帖](https://x.com/RahulRajak7987/status/2133761087862718855) | 提示詞 |
+| 2026-12-18 11:08:45 | [@_zylaks_](https://x.com/_zylaks_) | [帖](https://x.com/_zylaks_/status/2133761355622600740) | 感想 |
+| 2026-12-18 11:08:52 | [@chukwuebuka7914](https://x.com/chukwuebuka7914) | [帖](https://x.com/chukwuebuka7914/status/2133761387297898989) | 轉述他人作品 |
+| 2026-12-18 11:09:05 | [@huynhlaogia](https://x.com/huynhlaogia) | [帖](https://x.com/huynhlaogia/status/2133761439601213501) | 新聞 |
+| 2026-12-18 11:09:55 | [@probowlgano](https://x.com/probowlgano) | [帖](https://x.com/probowlgano/status/2133761649798746156) | 轉述他人實測 |
+| 2026-12-18 11:10:06 | [@Klaudnin3](https://x.com/Klaudnin3) | [帖](https://x.com/Klaudnin3/status/2133761696233619530) | 無關 |
+| 2026-12-18 11:10:08 | [@JustFreshAI](https://x.com/JustFreshAI) | [帖](https://x.com/JustFreshAI/status/2133761704236343522) | 轉述他人作品 |
+| 2026-12-18 11:10:34 | [@FinanceYF5](https://x.com/FinanceYF5) | [帖](https://x.com/FinanceYF5/status/2133761813540139109) | 轉述他人作品 |
+| 2026-12-18 11:11:40 | [@xmglab](https://x.com/xmglab) | [帖](https://x.com/xmglab/status/2133762092683633106) | 推廣 |
+| 2026-12-18 11:11:59 | [@xmglab](https://x.com/xmglab) | [帖](https://x.com/xmglab/status/2133762168915153185) | 推廣 |
+| 2026-12-18 11:12:04 | [@xQc_dailyy](https://x.com/xQc_dailyy) | [帖](https://x.com/xQc_dailyy/status/2133762193317302439) | 剪輯 |
+| 2026-12-18 11:12:05 | [@UttarExplains](https://x.com/UttarExplains) | [帖](https://x.com/UttarExplains/status/2133762194429083867) | 剪輯 |
+| 2026-12-18 11:12:39 | [@0xLogicrw](https://x.com/0xLogicrw) | [帖](https://x.com/0xLogicrw/status/2133762337018609837) | 轉述他人實測 |
+| 2026-12-18 11:12:39 | [@TheTruthapy](https://x.com/TheTruthapy) | [帖](https://x.com/TheTruthapy/status/2133762337589035237) | 無關 |
+| 2026-12-18 11:12:40 | [@xmglab](https://x.com/xmglab) | [帖](https://x.com/xmglab/status/2133762341175197770) | 推廣 |
+| 2026-12-18 11:13:05 | [@dielanoRdinG](https://x.com/dielanoRdinG) | [帖](https://x.com/dielanoRdinG/status/2133762446812737593) | 轉述他人作品 |
+| 2026-12-18 11:13:11 | [@doyun_dev_kor](https://x.com/doyun_dev_kor) | [帖](https://x.com/doyun_dev_kor/status/2133762470917595338) | 轉述他人作品 |
+| 2026-12-18 11:13:21 | [@_YHASHIN1](https://x.com/_YHASHIN1) | [帖](https://x.com/_YHASHIN1/status/2133762515427545103) | 感想 |
+| 2026-12-18 11:21:29 | [@Sandra09377667](https://x.com/Sandra09377667) | [帖](https://x.com/Sandra09377667/status/2133764561618747689) | 感想 |
+| 2026-12-18 11:22:18 | [@MarioNawfal](https://x.com/MarioNawfal) | [帖](https://x.com/MarioNawfal/status/2133764768334823485) | 轉述他人實測 |
+| 2026-12-18 11:22:46 | [@PandaUpgrade](https://x.com/PandaUpgrade) | [帖](https://x.com/PandaUpgrade/status/2133764882646671428) | 玩笑 |
+| 2026-12-18 11:23:04 | [@Sushilprjapti](https://x.com/Sushilprjapti) | [帖](https://x.com/Sushilprjapti/status/2133764957691126254) | 轉述他人實測 |
+| 2026-12-18 11:23:22 | [@zhushen12580](https://x.com/zhushen12580) | [帖](https://x.com/zhushen12580/status/2133765035310936282) | 轉述基準 |
+| 2026-12-18 11:23:22 | [@plenty888](https://x.com/plenty888) | [帖](https://x.com/plenty888/status/2133765036661485686) | 轉述他人實測 |
+| 2026-12-18 11:24:35 | [@themianoo](https://x.com/themianoo) | [帖](https://x.com/themianoo/status/2133765340395880939) | 轉述他人實測 |
+| 2026-12-18 11:24:45 | [@Mar_ttiiinnnn](https://x.com/Mar_ttiiinnnn) | [帖](https://x.com/Mar_ttiiinnnn/status/2133765381441667400) | 轉述他人作品 |
+| 2026-12-18 11:25:00 | [@Lahilapagi](https://x.com/Lahilapagi) | [帖](https://x.com/Lahilapagi/status/2133765445262135472) | 轉述他人實測 |
+| 2026-12-18 11:25:08 | [@topgamerely](https://x.com/topgamerely) | [帖](https://x.com/topgamerely/status/2133765480766743004) | 剪輯 |
+| 2026-12-18 11:25:21 | [@jkjkjk3821889](https://x.com/jkjkjk3821889) | [帖](https://x.com/jkjkjk3821889/status/2133765533715878248) | 傳聞 |
+| 2026-12-18 11:25:29 | [@zsy041025](https://x.com/zsy041025) | [帖](https://x.com/zsy041025/status/2133765569426182453) | 新聞 |
+| 2026-12-18 11:26:28 | [@MuralistRNow](https://x.com/MuralistRNow) | [帖](https://x.com/MuralistRNow/status/2133765815610818746) | 轉述他人實測 |
+| 2026-12-18 11:26:39 | [@FinanceYF5](https://x.com/FinanceYF5) | [帖](https://x.com/FinanceYF5/status/2133765861051920510) | 轉述他人實測 |
+| 2026-12-18 11:26:56 | [@MadhavNambo](https://x.com/MadhavNambo) | [帖](https://x.com/MadhavNambo/status/2133765932145348680) | 轉述他人實測 |
+| 2026-12-18 11:27:40 | [@TheGodspeaker](https://x.com/TheGodspeaker) | [帖](https://x.com/TheGodspeaker/status/2133766119152554348) | 推廣 |
+| 2026-12-18 11:27:52 | [@0xzhng](https://x.com/0xzhng) | [帖](https://x.com/0xzhng/status/2133766167349379404) | 感想 |
+| 2026-12-18 11:36:56 | [@ROKA_Racing](https://x.com/ROKA_Racing) | [帖](https://x.com/ROKA_Racing/status/2133768450678128832) | 推廣 |
+| 2026-12-18 11:37:13 | [@LoriNelson95681](https://x.com/LoriNelson95681) | [帖](https://x.com/LoriNelson95681/status/2133768520580337985) | 推廣 |
+| 2026-12-18 11:37:22 | [@cymomg82518687](https://x.com/cymomg82518687) | [帖](https://x.com/cymomg82518687/status/2133768556454019310) | 轉述他人實測 |
+| 2026-12-18 11:37:27 | [@kemityoung](https://x.com/kemityoung) | [帖](https://x.com/kemityoung/status/2133768579451605353) | 同一作品重複 |
+| 2026-12-18 11:37:43 | [@TobinCavanaugh](https://x.com/TobinCavanaugh) | [帖](https://x.com/TobinCavanaugh/status/2133768646736462095) | 感想 |
+| 2026-12-18 11:38:13 | [@fulaiflo](https://x.com/fulaiflo) | [帖](https://x.com/fulaiflo/status/2133768773962514799) | 轉述他人實測 |
+| 2026-12-18 11:38:35 | [@joyun999](https://x.com/joyun999) | [帖](https://x.com/joyun999/status/2133768864135823490) | 轉述他人實測 |
+| 2026-12-18 11:38:43 | [@rcyxie11](https://x.com/rcyxie11) | [帖](https://x.com/rcyxie11/status/2133768896637514125) | 轉述他人實測 |
+| 2026-12-18 11:39:09 | [@TheVeVeZombie](https://x.com/TheVeVeZombie) | [帖](https://x.com/TheVeVeZombie/status/2133769007270592990) | 剪輯 |
+| 2026-12-18 11:39:33 | [@GlobalFeedAI](https://x.com/GlobalFeedAI) | [帖](https://x.com/GlobalFeedAI/status/2133769108739002487) | 轉述基準 |
+| 2026-12-18 11:39:46 | [@FinanceYF5](https://x.com/FinanceYF5) | [帖](https://x.com/FinanceYF5/status/2133769163743322184) | 轉述他人作品 |
+| 2026-12-18 11:39:58 | [@PulseOfDesi](https://x.com/PulseOfDesi) | [帖](https://x.com/PulseOfDesi/status/2133769214649606654) | 轉述他人作品 |
+| 2026-12-18 11:40:00 | [@NewsNationTV](https://x.com/NewsNationTV) | [帖](https://x.com/NewsNationTV/status/2133769220018020833) | 新聞 |
+| 2026-12-18 11:40:02 | [@USAnt_IDEA](https://x.com/USAnt_IDEA) | [帖](https://x.com/USAnt_IDEA/status/2133769228134273502) | 轉述他人實測 |
+| 2026-12-18 11:40:07 | [@geekaigc](https://x.com/geekaigc) | [帖](https://x.com/geekaigc/status/2133769251429486666) | 無關 |
+| 2026-12-18 11:41:17 | [@sonuv_dev](https://x.com/sonuv_dev) | [帖](https://x.com/sonuv_dev/status/2133769542849732967) | 教學 |
+| 2026-12-18 11:42:13 | [@aishdesign](https://x.com/aishdesign) | [帖](https://x.com/aishdesign/status/2133769777328042363) | 轉述他人作品 |
+| 2026-12-18 11:51:45 | [@AlexKennedmeas](https://x.com/AlexKennedmeas) | [帖](https://x.com/AlexKennedmeas/status/2133772178516496889) | 轉述他人作品 |
+| 2026-12-18 11:52:47 | [@SevenVerity](https://x.com/SevenVerity) | [帖](https://x.com/SevenVerity/status/2133772437955178579) | 感想 |
+| 2026-12-18 11:53:03 | [@michaelaolaya](https://x.com/michaelaolaya) | [帖](https://x.com/michaelaolaya/status/2133772503910584419) | 感想 |
+| 2026-12-18 11:53:07 | [@kevintao1024](https://x.com/kevintao1024) | [帖](https://x.com/kevintao1024/status/2133772520419729591) | 感想 |
+| 2026-12-18 11:53:53 | [@sonuv_dev](https://x.com/sonuv_dev) | [帖](https://x.com/sonuv_dev/status/2133772715937181824) | 無關 |
+| 2026-12-18 11:54:37 | [@VaultMode_X](https://x.com/VaultMode_X) | [帖](https://x.com/VaultMode_X/status/2133772897768603797) | 轉述他人作品 |
+| 2026-12-18 11:54:56 | [@SINERD16](https://x.com/SINERD16) | [帖](https://x.com/SINERD16/status/2133772980182503789) | 新聞 |
+| 2026-12-18 11:55:10 | [@YusakuNishikaw1](https://x.com/YusakuNishikaw1) | [帖](https://x.com/YusakuNishikaw1/status/2133773037757722848) | 感想 |
+| 2026-12-18 11:55:34 | [@vivigft5](https://x.com/vivigft5) | [帖](https://x.com/vivigft5/status/2133773138148385074) | 新聞 |
+| 2026-12-18 11:56:54 | [@Reportify_Xu](https://x.com/Reportify_Xu) | [帖](https://x.com/Reportify_Xu/status/2133773475932246095) | 新聞 |
+| 2026-12-18 11:57:10 | [@Kelly88Eth](https://x.com/Kelly88Eth) | [帖](https://x.com/Kelly88Eth/status/2133773540700958883) | 轉述他人實測 |
+| 2026-12-18 11:57:29 | [@FinanceYF5](https://x.com/FinanceYF5) | [帖](https://x.com/FinanceYF5/status/2133773618937045294) | 轉述他人實測 |
+| 2026-12-18 11:58:00 | [@2363yzzy](https://x.com/2363yzzy) | [帖](https://x.com/2363yzzy/status/2133773749736673477) | 轉述他人作品 |
+| 2026-12-18 11:58:03 | [@gakushiai](https://x.com/gakushiai) | [帖](https://x.com/gakushiai/status/2133773764240232647) | 觀點 |
+| 2026-12-18 12:06:38 | [@wngxiochun41015](https://x.com/wngxiochun41015) | [帖](https://x.com/wngxiochun41015/status/2133775925523460591) | 轉述基準 |
+| 2026-12-18 12:06:40 | [@iRaja21](https://x.com/iRaja21) | [帖](https://x.com/iRaja21/status/2133775930481058163) | 轉述他人實測 |
+| 2026-12-18 12:07:04 | [@konoha_peace](https://x.com/konoha_peace) | [帖](https://x.com/konoha_peace/status/2133776032935350576) | 轉述他人實測 |
+| 2026-12-18 12:09:02 | [@sonuv_dev](https://x.com/sonuv_dev) | [帖](https://x.com/sonuv_dev/status/2133776529566154817) | 無關 |
+| 2026-12-18 12:09:17 | [@haechan_gim](https://x.com/haechan_gim) | [帖](https://x.com/haechan_gim/status/2133776589162951125) | 感想 |
+| 2026-12-18 12:09:22 | [@Xingge888668](https://x.com/Xingge888668) | [帖](https://x.com/Xingge888668/status/2133776612151669170) | 轉述基準 |
+| 2026-12-18 12:09:34 | [@greenjoebr83713](https://x.com/greenjoebr83713) | [帖](https://x.com/greenjoebr83713/status/2133776660705280311) | 無關 |
+| 2026-12-18 12:09:42 | [@klaybrowning_](https://x.com/klaybrowning_) | [帖](https://x.com/klaybrowning_/status/2133776694251000107) | 轉述他人作品 |
+| 2026-12-18 12:09:58 | [@gobed99k](https://x.com/gobed99k) | [帖](https://x.com/gobed99k/status/2133776763830554904) | 剪輯 |
+| 2026-12-18 12:10:03 | [@AIExplorerTim](https://x.com/AIExplorerTim) | [帖](https://x.com/AIExplorerTim/status/2133776782830739766) | 教學 |
+| 2026-12-18 12:10:04 | [@GregB_TX](https://x.com/GregB_TX) | [帖](https://x.com/GregB_TX/status/2133776788815839298) | 轉述他人實測 |
+| 2026-12-18 12:11:02 | [@RealJuanLozano](https://x.com/RealJuanLozano) | [帖](https://x.com/RealJuanLozano/status/2133777029594284302) | 轉述他人實測 |
+| 2026-12-18 12:11:35 | [@KRISLOPERJAMES](https://x.com/KRISLOPERJAMES) | [帖](https://x.com/KRISLOPERJAMES/status/2133777170590011433) | 轉述他人實測 |
+| 2026-12-18 12:12:43 | [@Cryptoguru64](https://x.com/Cryptoguru64) | [帖](https://x.com/Cryptoguru64/status/2133777454250475808) | 推廣 |
+| 2026-12-18 12:12:50 | [@traderseinvermx](https://x.com/traderseinvermx) | [帖](https://x.com/traderseinvermx/status/2133777484894351526) | 轉述他人實測 |
+| 2026-12-18 12:12:54 | [@shiparena](https://x.com/shiparena) | [帖](https://x.com/shiparena/status/2133777499582808355) | 轉述他人實測 |
+| 2026-12-18 12:18:00 | [@meng_shengyu](https://x.com/meng_shengyu) | [帖](https://x.com/meng_shengyu/status/2133778783144419389) | 轉述他人作品 |
+| 2026-12-18 12:22:13 | [@BirSinyal](https://x.com/BirSinyal) | [帖](https://x.com/BirSinyal/status/2133779844173279249) | 轉述他人實測 |
+| 2026-12-18 12:22:26 | [@thetect0nic](https://x.com/thetect0nic) | [帖](https://x.com/thetect0nic/status/2133779899747828132) | 轉述他人實測 |
+| 2026-12-18 12:22:33 | [@foxnet2000](https://x.com/foxnet2000) | [帖](https://x.com/foxnet2000/status/2133779928873312335) | 轉述他人實測 |
+| 2026-12-18 12:23:24 | [@drahirt](https://x.com/drahirt) | [帖](https://x.com/drahirt/status/2133780144389251247) | 剪輯 |
+| 2026-12-18 12:23:40 | [@qiufengci171684](https://x.com/qiufengci171684) | [帖](https://x.com/qiufengci171684/status/2133780209040253041) | 新聞 |
+| 2026-12-18 12:24:29 | [@Shieldmetax](https://x.com/Shieldmetax) | [帖](https://x.com/Shieldmetax/status/2133780417476010262) | 轉述他人實測 |
+| 2026-12-18 12:24:31 | [@TBJorry](https://x.com/TBJorry) | [帖](https://x.com/TBJorry/status/2133780424900087884) | 推廣 |
+| 2026-12-18 12:24:43 | [@HenryY54001](https://x.com/HenryY54001) | [帖](https://x.com/HenryY54001/status/2133780474602610945) | 新聞 |
+| 2026-12-18 12:25:17 | [@xding777](https://x.com/xding777) | [帖](https://x.com/xding777/status/2133780617552900220) | 轉述基準 |
+| 2026-12-18 12:25:18 | [@tgd_duu](https://x.com/tgd_duu) | [帖](https://x.com/tgd_duu/status/2133780619582992726) | 轉述他人實測 |
+| 2026-12-18 12:25:41 | [@HindutvaCaptain](https://x.com/HindutvaCaptain) | [帖](https://x.com/HindutvaCaptain/status/2133780715737096639) | 轉述他人作品 |
+| 2026-12-18 12:26:22 | [@AI_Screening](https://x.com/AI_Screening) | [帖](https://x.com/AI_Screening/status/2133780891344527616) | 轉述基準 |
+| 2026-12-18 12:26:56 | [@ArtificialDopa](https://x.com/ArtificialDopa) | [帖](https://x.com/ArtificialDopa/status/2133781033321451901) | 轉述他人實測 |
+| 2026-12-18 12:26:58 | [@glitch_catAI](https://x.com/glitch_catAI) | [帖](https://x.com/glitch_catAI/status/2133781040162632128) | 轉述他人作品 |
+| 2026-12-18 12:27:00 | [@guochen622](https://x.com/guochen622) | [帖](https://x.com/guochen622/status/2133781048680915051) | 轉述他人實測 |
+| 2026-12-18 12:27:45 | [@ruofeng_x](https://x.com/ruofeng_x) | [帖](https://x.com/ruofeng_x/status/2133781239782092960) | 觀點 |
+| 2026-12-18 12:27:52 | [@jvubwjjj77269](https://x.com/jvubwjjj77269) | [帖](https://x.com/jvubwjjj77269/status/2133781266483044444) | 轉述他人實測 |
+| 2026-12-18 12:28:00 | [@cfenghub](https://x.com/cfenghub) | [帖](https://x.com/cfenghub/status/2133781299844575258) | 轉述他人作品 |
+| 2026-12-18 12:33:54 | [@aiwithhasan7](https://x.com/aiwithhasan7) | [帖](https://x.com/aiwithhasan7/status/2133782785135444373) | 轉述他人實測 |
+| 2026-12-18 12:34:08 | [@stichtechnology](https://x.com/stichtechnology) | [帖](https://x.com/stichtechnology/status/2133782842664480771) | 轉述他人實測 |
+| 2026-12-18 12:34:37 | [@Dani97aza](https://x.com/Dani97aza) | [帖](https://x.com/Dani97aza/status/2133782965062864935) | 轉述他人實測 |
+| 2026-12-18 12:35:00 | [@Hyknuyoah](https://x.com/Hyknuyoah) | [帖](https://x.com/Hyknuyoah/status/2133783061301199097) | 觀點 |
+| 2026-12-18 12:35:00 | [@ccodyy69](https://x.com/ccodyy69) | [帖](https://x.com/ccodyy69/status/2133783061548642784) | 轉述他人實測 |
+| 2026-12-18 12:35:07 | [@0xtobiet_](https://x.com/0xtobiet_) | [帖](https://x.com/0xtobiet_/status/2133783091978121377) | 轉述他人作品 |
+| 2026-12-18 12:35:38 | [@shettytushar309](https://x.com/shettytushar309) | [帖](https://x.com/shettytushar309/status/2133783221083291737) | 玩笑 |
+| 2026-12-18 12:35:58 | [@TrianaKurtetti](https://x.com/TrianaKurtetti) | [帖](https://x.com/TrianaKurtetti/status/2133783306756112781) | 轉述他人實測 |
+| 2026-12-18 12:36:00 | [@AKirtesh](https://x.com/AKirtesh) | [帖](https://x.com/AKirtesh/status/2133783312800068065) | 感想 |
+| 2026-12-18 12:36:09 | [@loki60542](https://x.com/loki60542) | [帖](https://x.com/loki60542/status/2133783351899082853) | 無關 |
+| 2026-12-18 12:36:54 | [@aixuxuba](https://x.com/aixuxuba) | [帖](https://x.com/aixuxuba/status/2133783540475064822) | 轉述他人作品 |
+| 2026-12-18 12:37:18 | [@SM_313_MM](https://x.com/SM_313_MM) | [帖](https://x.com/SM_313_MM/status/2133783640559538201) | 轉述他人作品 |
+| 2026-12-18 12:40:16 | [@stichtechnology](https://x.com/stichtechnology) | [帖](https://x.com/stichtechnology/status/2133784389318242719) | 同一作品重複 |
+| 2026-12-18 12:40:33 | [@marc_dominus](https://x.com/marc_dominus) | [帖](https://x.com/marc_dominus/status/2133784458465861747) | 感想 |
+| 2026-12-18 12:40:47 | [@tosorakim](https://x.com/tosorakim) | [帖](https://x.com/tosorakim/status/2133784518071058551) | 無畫面 |
+| 2026-12-18 12:41:11 | [@uncensored__S](https://x.com/uncensored__S) | [帖](https://x.com/uncensored__S/status/2133784617945903484) | 轉述他人實測 |
+| 2026-12-18 12:42:39 | [@alejandrodcb81](https://x.com/alejandrodcb81) | [帖](https://x.com/alejandrodcb81/status/2133784986788528576) | 感想 |
+| 2026-12-18 12:42:54 | [@planetoftechs](https://x.com/planetoftechs) | [帖](https://x.com/planetoftechs/status/2133785049396838858) | 轉述他人實測 |
+| 2026-12-18 12:42:58 | [@airplanestar_](https://x.com/airplanestar_) | [帖](https://x.com/airplanestar_/status/2133785069164822855) | 推廣 |
+| 2026-12-18 12:44:54 | [@ner0__chan](https://x.com/ner0__chan) | [帖](https://x.com/ner0__chan/status/2133785552457511154) | 轉述他人作品 |
+| 2026-12-18 12:50:32 | [@bestreeltoday](https://x.com/bestreeltoday) | [帖](https://x.com/bestreeltoday/status/2133786971315278014) | 轉述他人作品 |
+| 2026-12-18 12:51:36 | [@linlin454136](https://x.com/linlin454136) | [帖](https://x.com/linlin454136/status/2133787241361351043) | 教學 |
+| 2026-12-18 12:51:39 | [@shaurya7999](https://x.com/shaurya7999) | [帖](https://x.com/shaurya7999/status/2133787252652486894) | 觀點 |
+| 2026-12-18 12:51:53 | [@thepunningman](https://x.com/thepunningman) | [帖](https://x.com/thepunningman/status/2133787310307324194) | 轉述他人作品 |
+| 2026-12-18 12:51:54 | [@Quadeflux](https://x.com/Quadeflux) | [帖](https://x.com/Quadeflux/status/2133787315432526031) | 同一作品重複 |
+| 2026-12-18 12:51:59 | [@politicspool](https://x.com/politicspool) | [帖](https://x.com/politicspool/status/2133787334449803683) | 感想 |
+| 2026-12-18 12:52:01 | [@RajaPatnaik](https://x.com/RajaPatnaik) | [帖](https://x.com/RajaPatnaik/status/2133787344033759408) | 新聞 |
+| 2026-12-18 12:52:09 | [@aiwithzaka](https://x.com/aiwithzaka) | [帖](https://x.com/aiwithzaka/status/2133787378758320514) | 轉述他人實測 |
+| 2026-12-18 12:53:26 | [@kinnacheung](https://x.com/kinnacheung) | [帖](https://x.com/kinnacheung/status/2133787703301054913) | 轉述他人作品 |
+| 2026-12-18 12:53:42 | [@sonuv_dev](https://x.com/sonuv_dev) | [帖](https://x.com/sonuv_dev/status/2133787766945353985) | 新聞 |
+| 2026-12-18 12:53:58 | [@jinhuaachen](https://x.com/jinhuaachen) | [帖](https://x.com/jinhuaachen/status/2133787834129756521) | 轉述他人作品 |
+| 2026-12-18 12:55:33 | [@yishayraziel](https://x.com/yishayraziel) | [帖](https://x.com/yishayraziel/status/2133788233976684782) | 玩笑 |
+| 2026-12-18 12:56:06 | [@UncleJohnnyMe](https://x.com/UncleJohnnyMe) | [帖](https://x.com/UncleJohnnyMe/status/2133788373852860824) | 同一作品重複 |
+| 2026-12-18 12:56:34 | [@kinnacheung](https://x.com/kinnacheung) | [帖](https://x.com/kinnacheung/status/2133788490588635481) | 轉述他人作品 |
+| 2026-12-18 12:56:51 | [@Jacob43817149](https://x.com/Jacob43817149) | [帖](https://x.com/Jacob43817149/status/2133788559769272452) | 轉述他人實測 |
+| 2026-12-18 12:57:06 | [@DongJia68835](https://x.com/DongJia68835) | [帖](https://x.com/DongJia68835/status/2133788623783043208) | 教學 |
+| 2026-12-18 12:57:16 | [@twbenl](https://x.com/twbenl) | [帖](https://x.com/twbenl/status/2133788665600147899) | 轉述他人實測 |
+| 2026-12-18 13:07:14 | [@sweexx9](https://x.com/sweexx9) | [帖](https://x.com/sweexx9/status/2133791173097722221) | 轉述他人實測 |
+| 2026-12-18 13:07:19 | [@tQuietEngineer](https://x.com/tQuietEngineer) | [帖](https://x.com/tQuietEngineer/status/2133791193565966516) | 觀點 |
+| 2026-12-18 13:07:38 | [@laozhangcm](https://x.com/laozhangcm) | [帖](https://x.com/laozhangcm/status/2133791275434582488) | 轉述他人作品 |
+| 2026-12-18 13:07:52 | [@11pmdev](https://x.com/11pmdev) | [帖](https://x.com/11pmdev/status/2133791334528098564) | 轉述基準 |
+| 2026-12-18 13:08:58 | [@JFKJR011](https://x.com/JFKJR011) | [帖](https://x.com/JFKJR011/status/2133791609258992038) | 轉述他人作品 |
+| 2026-12-18 13:09:06 | [@topgamerely](https://x.com/topgamerely) | [帖](https://x.com/topgamerely/status/2133791642012315659) | 剪輯 |
+| 2026-12-18 13:09:54 | [@linlin454136](https://x.com/linlin454136) | [帖](https://x.com/linlin454136/status/2133791845599629506) | 轉述基準 |
+| 2026-12-18 13:10:46 | [@KRISLOPERJAMES](https://x.com/KRISLOPERJAMES) | [帖](https://x.com/KRISLOPERJAMES/status/2133792063552733534) | 轉述他人實測 |
+| 2026-12-18 13:11:10 | [@TaraBull](https://x.com/TaraBull) | [帖](https://x.com/TaraBull/status/2133792164475777206) | 轉述他人實測 |
+| 2026-12-18 13:11:10 | [@ItsAIAndy](https://x.com/ItsAIAndy) | [帖](https://x.com/ItsAIAndy/status/2133792164916441137) | 玩笑 |
+| 2026-12-18 13:11:18 | [@Liyuecuihbe](https://x.com/Liyuecuihbe) | [帖](https://x.com/Liyuecuihbe/status/2133792198311453051) | 新聞 |
+| 2026-12-18 13:11:26 | [@almosthumanAIX](https://x.com/almosthumanAIX) | [帖](https://x.com/almosthumanAIX/status/2133792233195291082) | 新聞 |
+| 2026-12-18 13:11:34 | [@ruutaq](https://x.com/ruutaq) | [帖](https://x.com/ruutaq/status/2133792263381869010) | 同一作品重複 |
+| 2026-12-18 13:11:56 | [@daxie_E](https://x.com/daxie_E) | [帖](https://x.com/daxie_E/status/2133792355618832635) | 轉述他人實測 |
+| 2026-12-18 13:12:01 | [@iamraventw](https://x.com/iamraventw) | [帖](https://x.com/iamraventw/status/2133792377487942114) | 轉述他人作品 |
+| 2026-12-18 13:12:29 | [@_I_M_POSSIBLE](https://x.com/_I_M_POSSIBLE) | [帖](https://x.com/_I_M_POSSIBLE/status/2133792495410839660) | 新聞 |
+| 2026-12-18 13:12:32 | [@ruutaq](https://x.com/ruutaq) | [帖](https://x.com/ruutaq/status/2133792507314188609) | 同一作品重複 |
+| 2026-12-18 13:12:48 | [@momo_peggy](https://x.com/momo_peggy) | [帖](https://x.com/momo_peggy/status/2133792577128415566) | 教學 |
+| 2026-12-18 13:19:17 | [@Judesz](https://x.com/Judesz) | [帖](https://x.com/Judesz/status/2133794206548471932) | 玩笑 |
+| 2026-12-18 13:20:33 | [@sonuv_dev](https://x.com/sonuv_dev) | [帖](https://x.com/sonuv_dev/status/2133794524820636127) | 觀點 |
+| 2026-12-18 13:20:48 | [@LoveMachineMega](https://x.com/LoveMachineMega) | [帖](https://x.com/LoveMachineMega/status/2133794586858582474) | 感想 |
+| 2026-12-18 13:22:12 | [@ibigbigbang](https://x.com/ibigbigbang) | [帖](https://x.com/ibigbigbang/status/2133794938559291477) | 轉述他人作品 |
+| 2026-12-18 13:22:19 | [@TheMystiNova](https://x.com/TheMystiNova) | [帖](https://x.com/TheMystiNova/status/2133794971555864724) | 轉述他人實測 |
+| 2026-12-18 13:22:41 | [@lobanovskiy](https://x.com/lobanovskiy) | [帖](https://x.com/lobanovskiy/status/2133795060600713591) | 轉述他人作品 |
+| 2026-12-18 13:23:42 | [@SanwalZia_](https://x.com/SanwalZia_) | [帖](https://x.com/SanwalZia_/status/2133795317107814691) | 觀點 |
+| 2026-12-18 13:24:02 | [@TheMystiNova](https://x.com/TheMystiNova) | [帖](https://x.com/TheMystiNova/status/2133795400767471624) | 合集 |
+| 2026-12-18 13:24:27 | [@Jeff3Olsen](https://x.com/Jeff3Olsen) | [帖](https://x.com/Jeff3Olsen/status/2133795507235398143) | 觀點 |
+| 2026-12-18 13:24:50 | [@RT_on_X](https://x.com/RT_on_X) | [帖](https://x.com/RT_on_X/status/2133795601510994192) | 轉述他人實測 |
+| 2026-12-18 13:24:57 | [@vipxpf](https://x.com/vipxpf) | [帖](https://x.com/vipxpf/status/2133795632632721605) | 轉述基準 |
+| 2026-12-18 13:25:05 | [@Yangtianpro](https://x.com/Yangtianpro) | [帖](https://x.com/Yangtianpro/status/2133795664257810685) | 轉述他人實測 |
+| 2026-12-18 13:25:22 | [@HappyStarRei](https://x.com/HappyStarRei) | [帖](https://x.com/HappyStarRei/status/2133795736840266143) | 感想 |
+| 2026-12-18 13:25:25 | [@longjielongjiek](https://x.com/longjielongjiek) | [帖](https://x.com/longjielongjiek/status/2133795750282977520) | 轉述他人作品 |
+| 2026-12-18 13:25:58 | [@AGI_Pulse](https://x.com/AGI_Pulse) | [帖](https://x.com/AGI_Pulse/status/2133795887805796540) | 新聞 |
+| 2026-12-18 13:26:58 | [@toris_kr](https://x.com/toris_kr) | [帖](https://x.com/toris_kr/status/2133796138348343804) | 教學 |
+| 2026-12-18 13:27:21 | [@Sra_az](https://x.com/Sra_az) | [帖](https://x.com/Sra_az/status/2133796236440526904) | 轉述他人實測 |
+| 2026-12-18 13:37:02 | [@haro_semi](https://x.com/haro_semi) | [帖](https://x.com/haro_semi/status/2133798672152580261) | 新聞 |
+| 2026-12-18 13:38:00 | [@DaYang_AI](https://x.com/DaYang_AI) | [帖](https://x.com/DaYang_AI/status/2133798915975843840) | 觀點 |
+| 2026-12-18 13:38:05 | [@LastMinuteofInd](https://x.com/LastMinuteofInd) | [帖](https://x.com/LastMinuteofInd/status/2133798939262636252) | 新聞 |
+| 2026-12-18 13:38:36 | [@Bengal7Bengal](https://x.com/Bengal7Bengal) | [帖](https://x.com/Bengal7Bengal/status/2133799068841177264) | 感想 |
+| 2026-12-18 13:39:18 | [@22ai_app](https://x.com/22ai_app) | [帖](https://x.com/22ai_app/status/2133799245048135827) | 推廣 |
+| 2026-12-18 13:39:23 | [@lingo24](https://x.com/lingo24) | [帖](https://x.com/lingo24/status/2133799263528259861) | 轉述基準 |
+| 2026-12-18 13:40:16 | [@hsprafrique](https://x.com/hsprafrique) | [帖](https://x.com/hsprafrique/status/2133799486661239233) | 轉述他人作品 |
+| 2026-12-18 13:41:12 | [@mirek_szczerba](https://x.com/mirek_szczerba) | [帖](https://x.com/mirek_szczerba/status/2133799724180234746) | 轉述他人實測 |
+| 2026-12-18 13:41:21 | [@bei351009016](https://x.com/bei351009016) | [帖](https://x.com/bei351009016/status/2133799759278158262) | 新聞 |
+| 2026-12-18 13:41:32 | [@zsy041025](https://x.com/zsy041025) | [帖](https://x.com/zsy041025/status/2133799806808277095) | 傳聞 |
+| 2026-12-18 13:41:48 | [@Drixan24](https://x.com/Drixan24) | [帖](https://x.com/Drixan24/status/2133799874441175122) | 觀點 |
+| 2026-12-18 13:41:56 | [@dataquestindia](https://x.com/dataquestindia) | [帖](https://x.com/dataquestindia/status/2133799905550549106) | 新聞 |
+| 2026-12-18 13:42:04 | [@bitcoinduke](https://x.com/bitcoinduke) | [帖](https://x.com/bitcoinduke/status/2133799938198810848) | 轉述基準 |
+| 2026-12-18 13:42:08 | [@FreeBubble40637](https://x.com/FreeBubble40637) | [帖](https://x.com/FreeBubble40637/status/2133799956549140722) | 轉述他人作品 |
+| 2026-12-18 13:42:12 | [@yyyole](https://x.com/yyyole) | [帖](https://x.com/yyyole/status/2133799973414400478) | 轉述他人實測 |
+| 2026-12-18 13:42:12 | [@Shahjees](https://x.com/Shahjees) | [帖](https://x.com/Shahjees/status/2133799974555058568) | 轉述基準 |
+| 2026-12-18 13:42:30 | [@aiwithzaka](https://x.com/aiwithzaka) | [帖](https://x.com/aiwithzaka/status/2133800050014699689) | 教學 |
+| 2026-12-18 13:51:56 | [@TengFeiWei0212](https://x.com/TengFeiWei0212) | [帖](https://x.com/TengFeiWei0212/status/2133802421742903624) | 提示詞 |
+| 2026-12-18 13:52:13 | [@coinbureau](https://x.com/coinbureau) | [帖](https://x.com/coinbureau/status/2133802496632234379) | 轉述他人實測 |
+| 2026-12-18 13:52:26 | [@CryptoJPTrans](https://x.com/CryptoJPTrans) | [帖](https://x.com/CryptoJPTrans/status/2133802547144007749) | 轉述他人實測 |
+| 2026-12-18 13:52:44 | [@eilriengoh33](https://x.com/eilriengoh33) | [帖](https://x.com/eilriengoh33/status/2133802625870991839) | 轉述他人實測 |
+| 2026-12-18 13:52:53 | [@KC_GMI](https://x.com/KC_GMI) | [帖](https://x.com/KC_GMI/status/2133802661002568186) | 推廣 |
+| 2026-12-18 13:54:09 | [@sonuv_dev](https://x.com/sonuv_dev) | [帖](https://x.com/sonuv_dev/status/2133802979224588395) | 觀點 |
+| 2026-12-18 13:54:12 | [@sreenandhanpp](https://x.com/sreenandhanpp) | [帖](https://x.com/sreenandhanpp/status/2133802994563236248) | 轉述他人作品 |
+| 2026-12-18 13:54:20 | [@akashp1712](https://x.com/akashp1712) | [帖](https://x.com/akashp1712/status/2133803025596633573) | 教學 |
+| 2026-12-18 13:54:20 | [@MineVsYours_MY](https://x.com/MineVsYours_MY) | [帖](https://x.com/MineVsYours_MY/status/2133803026129514709) | 轉述他人實測 |
+| 2026-12-18 13:55:52 | [@Lilyyangx](https://x.com/Lilyyangx) | [帖](https://x.com/Lilyyangx/status/2133803414115250406) | 轉述他人作品 |
+| 2026-12-18 13:56:20 | [@jkjkjk3821889](https://x.com/jkjkjk3821889) | [帖](https://x.com/jkjkjk3821889/status/2133803530276446249) | 轉述他人作品 |
+| 2026-12-18 13:56:25 | [@LXiangchen71169](https://x.com/LXiangchen71169) | [帖](https://x.com/LXiangchen71169/status/2133803553466782017) | 傳聞 |
+| 2026-12-18 13:57:14 | [@itspranshugupta](https://x.com/itspranshugupta) | [帖](https://x.com/itspranshugupta/status/2133803756303339990) | 轉述他人作品 |
+| 2026-12-18 13:57:23 | [@badaralmahroqi1](https://x.com/badaralmahroqi1) | [帖](https://x.com/badaralmahroqi1/status/2133803796027388138) | 轉述他人作品 |
+| 2026-12-18 13:57:27 | [@CodeYuSheng](https://x.com/CodeYuSheng) | [帖](https://x.com/CodeYuSheng/status/2133803813421367412) | 新聞 |
+| 2026-12-18 13:57:33 | [@FreeBubble40637](https://x.com/FreeBubble40637) | [帖](https://x.com/FreeBubble40637/status/2133803834749399246) | 轉述他人實測 |
+| 2026-12-18 14:06:07 | [@EuroFootballRu](https://x.com/EuroFootballRu) | [帖](https://x.com/EuroFootballRu/status/2133805994492764653) | 轉述他人實測 |
+| 2026-12-18 14:06:25 | [@libertafree](https://x.com/libertafree) | [帖](https://x.com/libertafree/status/2133806067779797351) | 新聞 |
+| 2026-12-18 14:06:28 | [@ZartonkMedia](https://x.com/ZartonkMedia) | [帖](https://x.com/ZartonkMedia/status/2133806081616785616) | 轉述他人實測 |
+| 2026-12-18 14:07:30 | [@gogo_gpt](https://x.com/gogo_gpt) | [帖](https://x.com/gogo_gpt/status/2133806339407368331) | 轉述他人實測 |
+| 2026-12-18 14:08:01 | [@sonuv_dev](https://x.com/sonuv_dev) | [帖](https://x.com/sonuv_dev/status/2133806470634627166) | 觀點 |
+| 2026-12-18 14:08:08 | [@brandon_bai](https://x.com/brandon_bai) | [帖](https://x.com/brandon_bai/status/2133806501152383218) | 轉述他人作品 |
+| 2026-12-18 14:08:17 | [@LiveResultRu](https://x.com/LiveResultRu) | [帖](https://x.com/LiveResultRu/status/2133806539605782976) | 轉述他人實測 |
+| 2026-12-18 14:09:29 | [@henry58290](https://x.com/henry58290) | [帖](https://x.com/henry58290/status/2133806838756049027) | 轉述他人作品 |
+| 2026-12-18 14:09:31 | [@Phavorism](https://x.com/Phavorism) | [帖](https://x.com/Phavorism/status/2133806847601877472) | 轉述他人作品 |
+| 2026-12-18 14:10:06 | [@fadouce](https://x.com/fadouce) | [帖](https://x.com/fadouce/status/2133806995366899842) | 轉述他人實測 |
+| 2026-12-18 14:11:03 | [@ai_impyojeong](https://x.com/ai_impyojeong) | [帖](https://x.com/ai_impyojeong/status/2133807233796542970) | 轉述他人實測 |
+| 2026-12-18 14:11:04 | [@MomoYeeee](https://x.com/MomoYeeee) | [帖](https://x.com/MomoYeeee/status/2133807237206589919) | 教學 |
+| 2026-12-18 14:11:26 | [@goan999999](https://x.com/goan999999) | [帖](https://x.com/goan999999/status/2133807329120547215) | 轉述他人作品 |
+| 2026-12-18 14:11:29 | [@liuyuanbaobao](https://x.com/liuyuanbaobao) | [帖](https://x.com/liuyuanbaobao/status/2133807345155350913) | 新聞 |
+| 2026-12-18 14:12:08 | [@QORSmx](https://x.com/QORSmx) | [帖](https://x.com/QORSmx/status/2133807505918607626) | 新聞 |
+| 2026-12-18 14:21:50 | [@gweistreet](https://x.com/gweistreet) | [帖](https://x.com/gweistreet/status/2133809946244608382) | 新聞 |
+| 2026-12-18 14:21:59 | [@kittenhello99](https://x.com/kittenhello99) | [帖](https://x.com/kittenhello99/status/2133809984886415667) | 同一作品重複 |
+| 2026-12-18 14:22:13 | [@4DDiG_Japan](https://x.com/4DDiG_Japan) | [帖](https://x.com/4DDiG_Japan/status/2133810046220054758) | 教學 |
+| 2026-12-18 14:22:20 | [@A_Damn_Love_520](https://x.com/A_Damn_Love_520) | [帖](https://x.com/A_Damn_Love_520/status/2133810074816487658) | 玩笑 |
+| 2026-12-18 14:22:30 | [@mingyueyekong](https://x.com/mingyueyekong) | [帖](https://x.com/mingyueyekong/status/2133810116084507119) | 轉述他人實測 |
+| 2026-12-18 14:22:55 | [@wen394428142129](https://x.com/wen394428142129) | [帖](https://x.com/wen394428142129/status/2133810219738349577) | 轉述他人實測 |
+| 2026-12-18 14:22:59 | [@BreakingWire_X](https://x.com/BreakingWire_X) | [帖](https://x.com/BreakingWire_X/status/2133810235500372238) | 轉述他人實測 |
+| 2026-12-18 14:23:00 | [@vjohniqv](https://x.com/vjohniqv) | [帖](https://x.com/vjohniqv/status/2133810240298885291) | 新聞 |
+| 2026-12-18 14:23:07 | [@NaturalSki24191](https://x.com/NaturalSki24191) | [帖](https://x.com/NaturalSki24191/status/2133810269143142440) | 轉述他人實測 |
+| 2026-12-18 14:25:00 | [@Xuyus28](https://x.com/Xuyus28) | [帖](https://x.com/Xuyus28/status/2133810743724376297) | 轉述他人實測 |
+| 2026-12-18 14:25:05 | [@American_voice0](https://x.com/American_voice0) | [帖](https://x.com/American_voice0/status/2133810766650204167) | 轉述他人作品 |
+| 2026-12-18 14:25:29 | [@TqMiracle18260](https://x.com/TqMiracle18260) | [帖](https://x.com/TqMiracle18260/status/2133810864600105288) | 教學 |
+| 2026-12-18 14:26:42 | [@gomaple_world](https://x.com/gomaple_world) | [帖](https://x.com/gomaple_world/status/2133811172248101088) | 轉述他人實測 |
+| 2026-12-18 14:27:06 | [@tan_cang52229](https://x.com/tan_cang52229) | [帖](https://x.com/tan_cang52229/status/2133811273364345246) | 推廣 |
+| 2026-12-18 14:27:25 | [@TheGodspeaker](https://x.com/TheGodspeaker) | [帖](https://x.com/TheGodspeaker/status/2133811353538466173) | 教學 |
+| 2026-12-18 14:27:31 | [@Hyginus_02](https://x.com/Hyginus_02) | [帖](https://x.com/Hyginus_02/status/2133811378439778366) | 教學 |
+| 2026-12-18 14:28:03 | [@MuralistRNow](https://x.com/MuralistRNow) | [帖](https://x.com/MuralistRNow/status/2133811511953068119) | 轉述他人實測 |
+| 2026-12-18 14:36:35 | [@JamesCook140738](https://x.com/JamesCook140738) | [帖](https://x.com/JamesCook140738/status/2133813660959019011) | 推廣 |
+| 2026-12-18 14:36:59 | [@FuzzyKoncrete](https://x.com/FuzzyKoncrete) | [帖](https://x.com/FuzzyKoncrete/status/2133813758560444495) | 轉述他人實測 |
+| 2026-12-18 14:37:06 | [@topgamerely](https://x.com/topgamerely) | [帖](https://x.com/topgamerely/status/2133813791406051360) | 剪輯 |
+| 2026-12-18 14:37:43 | [@NavidRad9](https://x.com/NavidRad9) | [帖](https://x.com/NavidRad9/status/2133813945433575921) | 轉述他人實測 |
+| 2026-12-18 14:37:51 | [@kanvis_chen](https://x.com/kanvis_chen) | [帖](https://x.com/kanvis_chen/status/2133813977780281534) | 觀點 |
+| 2026-12-18 14:37:53 | [@PradzynskiJakub](https://x.com/PradzynskiJakub) | [帖](https://x.com/PradzynskiJakub/status/2133813987640799509) | 新聞 |
+| 2026-12-18 14:38:36 | [@mingliang6f0](https://x.com/mingliang6f0) | [帖](https://x.com/mingliang6f0/status/2133814167521964254) | 合集 |
+| 2026-12-18 14:38:53 | [@money0206](https://x.com/money0206) | [帖](https://x.com/money0206/status/2133814236577235343) | 轉述他人實測 |
+| 2026-12-18 14:39:16 | [@Germaarig](https://x.com/Germaarig) | [帖](https://x.com/Germaarig/status/2133814336388837853) | 轉述他人實測 |
+| 2026-12-18 14:39:31 | [@sadiakhanzadi](https://x.com/sadiakhanzadi) | [帖](https://x.com/sadiakhanzadi/status/2133814396002472140) | 轉述他人作品 |
+| 2026-12-18 14:40:03 | [@qinmeng827](https://x.com/qinmeng827) | [帖](https://x.com/qinmeng827/status/2133814530958360626) | 轉述基準 |
+| 2026-12-18 14:40:18 | [@DeepTechTR](https://x.com/DeepTechTR) | [帖](https://x.com/DeepTechTR/status/2133814596632789418) | 轉述他人作品 |
+| 2026-12-18 14:40:42 | [@jeecango](https://x.com/jeecango) | [帖](https://x.com/jeecango/status/2133814695140392973) | 新聞 |
+| 2026-12-18 14:40:48 | [@RossBing](https://x.com/RossBing) | [帖](https://x.com/RossBing/status/2133814722197922271) | 無畫面 |
+| 2026-12-18 14:40:53 | [@ManniASF](https://x.com/ManniASF) | [帖](https://x.com/ManniASF/status/2133814740627435966) | 轉述基準 |
+| 2026-12-18 14:41:25 | [@cliffscalez](https://x.com/cliffscalez) | [帖](https://x.com/cliffscalez/status/2133814874710909327) | 轉述他人實測 |
+| 2026-12-18 14:41:46 | [@jpchordiya_5](https://x.com/jpchordiya_5) | [帖](https://x.com/jpchordiya_5/status/2133814963206816063) | 轉述他人作品 |
+| 2026-12-18 14:43:50 | [@0xtobiet_](https://x.com/0xtobiet_) | [帖](https://x.com/0xtobiet_/status/2133815486353735764) | 教學 |
+| 2026-12-18 14:51:25 | [@jkprkr](https://x.com/jkprkr) | [帖](https://x.com/jkprkr/status/2133817392556134607) | 感想 |
+| 2026-12-18 14:51:29 | [@ZHhn0622](https://x.com/ZHhn0622) | [帖](https://x.com/ZHhn0622/status/2133817410381644005) | 轉述他人作品 |
+| 2026-12-18 14:52:50 | [@OnlyCS01](https://x.com/OnlyCS01) | [帖](https://x.com/OnlyCS01/status/2133817750862823798) | 推廣 |
+| 2026-12-18 14:52:53 | [@caicai692818501](https://x.com/caicai692818501) | [帖](https://x.com/caicai692818501/status/2133817761126355283) | 轉述他人實測 |
+| 2026-12-18 14:53:04 | [@BeHappy9x](https://x.com/BeHappy9x) | [帖](https://x.com/BeHappy9x/status/2133817808861409724) | 轉述他人實測 |
+| 2026-12-18 14:53:26 | [@Q17_Guardian](https://x.com/Q17_Guardian) | [帖](https://x.com/Q17_Guardian/status/2133817900813189201) | 轉述他人實測 |
+| 2026-12-18 14:53:44 | [@IBadirli21592](https://x.com/IBadirli21592) | [帖](https://x.com/IBadirli21592/status/2133817974352142696) | 轉述他人作品 |
+| 2026-12-18 14:54:01 | [@liulis](https://x.com/liulis) | [帖](https://x.com/liulis/status/2133818045491708196) | 推廣 |
+| 2026-12-18 14:54:28 | [@PowerNaShary](https://x.com/PowerNaShary) | [帖](https://x.com/PowerNaShary/status/2133818160214315215) | 合集 |
+| 2026-12-18 14:54:59 | [@muhdabm](https://x.com/muhdabm) | [帖](https://x.com/muhdabm/status/2133818290430456173) | 轉述他人作品 |
+| 2026-12-18 14:55:28 | [@Aidandan77300](https://x.com/Aidandan77300) | [帖](https://x.com/Aidandan77300/status/2133818411050516640) | 轉述基準 |
+| 2026-12-18 14:55:41 | [@ConduiteFantome](https://x.com/ConduiteFantome) | [帖](https://x.com/ConduiteFantome/status/2133818466939654218) | 觀點 |
+| 2026-12-18 14:56:15 | [@sonuv_dev](https://x.com/sonuv_dev) | [帖](https://x.com/sonuv_dev/status/2133818608220622921) | 新聞 |
+| 2026-12-18 14:56:18 | [@zondaxx](https://x.com/zondaxx) | [帖](https://x.com/zondaxx/status/2133818621683962141) | 教學 |
+| 2026-12-18 14:56:28 | [@nabendu82](https://x.com/nabendu82) | [帖](https://x.com/nabendu82/status/2133818661832171781) | 轉述他人作品 |
+| 2026-12-18 14:56:54 | [@Jiao669](https://x.com/Jiao669) | [帖](https://x.com/Jiao669/status/2133818773731963087) | 轉述他人實測 |
+| 2026-12-18 15:04:57 | [@Jerry_HXC](https://x.com/Jerry_HXC) | [帖](https://x.com/Jerry_HXC/status/2133820799626641693) | 無關 |
+| 2026-12-18 15:05:32 | [@Nexuessy](https://x.com/Nexuessy) | [帖](https://x.com/Nexuessy/status/2133820946385600603) | 新聞 |
+| 2026-12-18 15:06:00 | [@codexneo4](https://x.com/codexneo4) | [帖](https://x.com/codexneo4/status/2133821061733224467) | 提示詞 |
+| 2026-12-18 15:06:06 | [@Jerry_HXC](https://x.com/Jerry_HXC) | [帖](https://x.com/Jerry_HXC/status/2133821086668030030) | 無關 |
+| 2026-12-18 15:06:41 | [@AskYoshik](https://x.com/AskYoshik) | [帖](https://x.com/AskYoshik/status/2133821235226394808) | 轉述基準 |
+| 2026-12-18 15:07:00 | [@LXiangchen71169](https://x.com/LXiangchen71169) | [帖](https://x.com/LXiangchen71169/status/2133821313529655463) | 觀點 |
+| 2026-12-18 15:08:03 | [@Goldenlady5k2](https://x.com/Goldenlady5k2) | [帖](https://x.com/Goldenlady5k2/status/2133821576911163661) | 轉述他人作品 |
+| 2026-12-18 15:09:36 | [@qumarl_hoda](https://x.com/qumarl_hoda) | [帖](https://x.com/qumarl_hoda/status/2133821969447694839) | 玩笑 |
+| 2026-12-18 15:09:58 | [@sunfend](https://x.com/sunfend) | [帖](https://x.com/sunfend/status/2133822062808736138) | 感想 |
+| 2026-12-18 15:10:00 | [@qi9098](https://x.com/qi9098) | [帖](https://x.com/qi9098/status/2133822068395290961) | 轉述他人實測 |
+| 2026-12-18 15:10:32 | [@leftonseen_](https://x.com/leftonseen_) | [帖](https://x.com/leftonseen_/status/2133822203779285371) | 轉述他人作品 |
+| 2026-12-18 15:11:00 | [@Kepalalupa](https://x.com/Kepalalupa) | [帖](https://x.com/Kepalalupa/status/2133822319852126384) | 轉述他人實測 |
+| 2026-12-18 15:11:00 | [@aChow_hz](https://x.com/aChow_hz) | [帖](https://x.com/aChow_hz/status/2133822320041160769) | 觀點 |
+| 2026-12-18 15:11:05 | [@siyahsancakx](https://x.com/siyahsancakx) | [帖](https://x.com/siyahsancakx/status/2133822342786605119) | 轉述他人實測 |
+| 2026-12-18 15:11:18 | [@XTEM2026](https://x.com/XTEM2026) | [帖](https://x.com/XTEM2026/status/2133822396285296643) | 新聞 |
+| 2026-12-18 15:11:50 | [@clear__az](https://x.com/clear__az) | [帖](https://x.com/clear__az/status/2133822531060527190) | 轉述他人作品 |
+| 2026-12-18 15:19:48 | [@Aish2004Gupta](https://x.com/Aish2004Gupta) | [帖](https://x.com/Aish2004Gupta/status/2133824533832560786) | 推廣 |
+| 2026-12-18 15:20:05 | [@0xGr1mm](https://x.com/0xGr1mm) | [帖](https://x.com/0xGr1mm/status/2133824606993895810) | 轉述他人實測 |
+| 2026-12-18 15:20:24 | [@richeycartel](https://x.com/richeycartel) | [帖](https://x.com/richeycartel/status/2133824687578775926) | 感想 |
+| 2026-12-18 15:20:25 | [@BIANHAI123](https://x.com/BIANHAI123) | [帖](https://x.com/BIANHAI123/status/2133824689684324702) | 教學 |
+| 2026-12-18 15:20:57 | [@sudoraohacker](https://x.com/sudoraohacker) | [帖](https://x.com/sudoraohacker/status/2133824826037207083) | 觀點 |
+| 2026-12-18 15:22:07 | [@camperaigg](https://x.com/camperaigg) | [帖](https://x.com/camperaigg/status/2133825116639498604) | 觀點 |
+| 2026-12-18 15:22:09 | [@ThinkAgainforus](https://x.com/ThinkAgainforus) | [帖](https://x.com/ThinkAgainforus/status/2133825129016664445) | 新聞 |
+| 2026-12-18 15:22:36 | [@CampbellsCode](https://x.com/CampbellsCode) | [帖](https://x.com/CampbellsCode/status/2133825238601503069) | 新聞 |
+| 2026-12-18 15:24:02 | [@ring_hyacinth](https://x.com/ring_hyacinth) | [帖](https://x.com/ring_hyacinth/status/2133825599965909496) | 同一作品重複 |
+| 2026-12-18 15:24:03 | [@Stargridcompass](https://x.com/Stargridcompass) | [帖](https://x.com/Stargridcompass/status/2133825605590462568) | 新聞 |
+| 2026-12-18 15:24:18 | [@Felixlmjz](https://x.com/Felixlmjz) | [帖](https://x.com/Felixlmjz/status/2133825667729121722) | 轉述他人作品 |
+| 2026-12-18 15:24:22 | [@eseedo](https://x.com/eseedo) | [帖](https://x.com/eseedo/status/2133825683109388344) | 感想 |
+| 2026-12-18 15:24:46 | [@Siegfri41835106](https://x.com/Siegfri41835106) | [帖](https://x.com/Siegfri41835106/status/2133825786507305308) | 無關 |
+| 2026-12-18 15:25:35 | [@janta_ki_aawaj8](https://x.com/janta_ki_aawaj8) | [帖](https://x.com/janta_ki_aawaj8/status/2133825990459867150) | 轉述他人實測 |
+| 2026-12-18 15:27:20 | [@TheGodspeaker](https://x.com/TheGodspeaker) | [帖](https://x.com/TheGodspeaker/status/2133826430782067082) | 推廣 |
+| 2026-12-18 15:36:41 | [@BreakingWire_X](https://x.com/BreakingWire_X) | [帖](https://x.com/BreakingWire_X/status/2133828784717484183) | 轉述他人實測 |
+| 2026-12-18 15:37:05 | [@Strawbewy_Angel](https://x.com/Strawbewy_Angel) | [帖](https://x.com/Strawbewy_Angel/status/2133828886819438819) | 感想 |
+| 2026-12-18 15:37:20 | [@ATurk27](https://x.com/ATurk27) | [帖](https://x.com/ATurk27/status/2133828948131778942) | 轉述他人實測 |
+| 2026-12-18 15:38:02 | [@miguelrdiaz27](https://x.com/miguelrdiaz27) | [帖](https://x.com/miguelrdiaz27/status/2133829123575513201) | 新聞 |
+| 2026-12-18 15:38:04 | [@ArtificialAnlys](https://x.com/ArtificialAnlys) | [帖](https://x.com/ArtificialAnlys/status/2133829133989773463) | 轉述基準 |
+| 2026-12-18 15:38:13 | [@TimingNetwork](https://x.com/TimingNetwork) | [帖](https://x.com/TimingNetwork/status/2133829168811106395) | 推廣 |
+| 2026-12-18 15:38:33 | [@StackZing](https://x.com/StackZing) | [帖](https://x.com/StackZing/status/2133829252751724852) | 新聞 |
+| 2026-12-18 15:38:41 | [@liuxq9109](https://x.com/liuxq9109) | [帖](https://x.com/liuxq9109/status/2133829288768266406) | 轉述他人實測 |
+| 2026-12-18 15:39:34 | [@CnDataSeed](https://x.com/CnDataSeed) | [帖](https://x.com/CnDataSeed/status/2133829510768337363) | 新聞 |
+| 2026-12-18 15:40:00 | [@naiba_ai](https://x.com/naiba_ai) | [帖](https://x.com/naiba_ai/status/2133829618352206127) | 轉述他人實測 |
+| 2026-12-18 15:40:39 | [@gusholderhaber](https://x.com/gusholderhaber) | [帖](https://x.com/gusholderhaber/status/2133829783502872971) | 轉述他人實測 |
+| 2026-12-18 15:40:43 | [@0xjackkk](https://x.com/0xjackkk) | [帖](https://x.com/0xjackkk/status/2133829800678859231) | 轉述他人作品 |
+| 2026-12-18 15:41:18 | [@aacryptoverse](https://x.com/aacryptoverse) | [帖](https://x.com/aacryptoverse/status/2133829944967090249) | 轉述他人實測 |
+| 2026-12-18 15:41:20 | [@GabbyArtboy](https://x.com/GabbyArtboy) | [帖](https://x.com/GabbyArtboy/status/2133829955372921106) | 新聞 |
+| 2026-12-18 15:41:28 | [@PROJECTX7bsm](https://x.com/PROJECTX7bsm) | [帖](https://x.com/PROJECTX7bsm/status/2133829987317010639) | 轉述他人實測 |
+| 2026-12-18 15:41:44 | [@0xpjvalor](https://x.com/0xpjvalor) | [帖](https://x.com/0xpjvalor/status/2133830055168188920) | 轉述他人實測 |
+| 2026-12-18 15:42:43 | [@Nsk93200fr](https://x.com/Nsk93200fr) | [帖](https://x.com/Nsk93200fr/status/2133830302124376392) | 轉述他人實測 |
+| 2026-12-18 15:50:52 | [@m4lkxx](https://x.com/m4lkxx) | [帖](https://x.com/m4lkxx/status/2133832355160772949) | 教學 |
+| 2026-12-18 15:50:58 | [@alfonsxh](https://x.com/alfonsxh) | [帖](https://x.com/alfonsxh/status/2133832377873092816) | 無關 |
+| 2026-12-18 15:51:01 | [@GreenerGooner](https://x.com/GreenerGooner) | [帖](https://x.com/GreenerGooner/status/2133832392221843938) | 無關 |
+| 2026-12-18 15:51:37 | [@fishzhang404](https://x.com/fishzhang404) | [帖](https://x.com/fishzhang404/status/2133832544579654000) | 轉述基準 |
+| 2026-12-18 15:51:57 | [@MuralistRNow](https://x.com/MuralistRNow) | [帖](https://x.com/MuralistRNow/status/2133832628558270948) | 轉述他人實測 |
+| 2026-12-18 15:52:27 | [@Huntercoach_MJ](https://x.com/Huntercoach_MJ) | [帖](https://x.com/Huntercoach_MJ/status/2133832750847098899) | 感想 |
+| 2026-12-18 15:52:34 | [@genclikgastesi](https://x.com/genclikgastesi) | [帖](https://x.com/genclikgastesi/status/2133832783587876884) | 轉述他人實測 |
+| 2026-12-18 15:52:43 | [@walkinglint](https://x.com/walkinglint) | [帖](https://x.com/walkinglint/status/2133832820728700989) | 轉述他人實測 |
+| 2026-12-18 15:53:00 | [@bitcoinduke](https://x.com/bitcoinduke) | [帖](https://x.com/bitcoinduke/status/2133832889674441109) | 轉述基準 |
+| 2026-12-18 15:53:02 | [@DailyCrowdss](https://x.com/DailyCrowdss) | [帖](https://x.com/DailyCrowdss/status/2133832898746692060) | 觀點 |
+| 2026-12-18 15:53:11 | [@atshrey](https://x.com/atshrey) | [帖](https://x.com/atshrey/status/2133832934776004649) | 感想 |
+| 2026-12-18 15:53:21 | [@mapte_fireball](https://x.com/mapte_fireball) | [帖](https://x.com/mapte_fireball/status/2133832979852169378) | 新聞 |
+| 2026-12-18 15:53:30 | [@genclikgastesi](https://x.com/genclikgastesi) | [帖](https://x.com/genclikgastesi/status/2133833018527580455) | 轉述他人實測 |
+| 2026-12-18 15:53:36 | [@EthanWanderss](https://x.com/EthanWanderss) | [帖](https://x.com/EthanWanderss/status/2133833041298792630) | 觀點 |
+| 2026-12-18 15:54:12 | [@sesameofdefi](https://x.com/sesameofdefi) | [帖](https://x.com/sesameofdefi/status/2133833191215755362) | 教學 |
+| 2026-12-18 15:55:04 | [@MadhavNambo](https://x.com/MadhavNambo) | [帖](https://x.com/MadhavNambo/status/2133833412591149214) | 轉述他人實測 |
+| 2026-12-18 15:55:08 | [@topgamerely](https://x.com/topgamerely) | [帖](https://x.com/topgamerely/status/2133833427002532277) | 剪輯 |
+| 2026-12-18 15:55:24 | [@kale243222](https://x.com/kale243222) | [帖](https://x.com/kale243222/status/2133833494748926341) | 轉述基準 |
+| 2026-12-18 16:07:00 | [@Drhan_fans](https://x.com/Drhan_fans) | [帖](https://x.com/Drhan_fans/status/2133836414357995847) | 觀點 |
+| 2026-12-18 16:07:11 | [@aso_744](https://x.com/aso_744) | [帖](https://x.com/aso_744/status/2133836460759691484) | 轉述他人實測 |
+| 2026-12-18 16:08:02 | [@AiWithBDN](https://x.com/AiWithBDN) | [帖](https://x.com/AiWithBDN/status/2133836672454521192) | 轉述他人作品 |
+| 2026-12-18 16:08:16 | [@kiyashaber600](https://x.com/kiyashaber600) | [帖](https://x.com/kiyashaber600/status/2133836732789375338) | 轉述他人實測 |
+| 2026-12-18 16:08:40 | [@InnocentSu73937](https://x.com/InnocentSu73937) | [帖](https://x.com/InnocentSu73937/status/2133836833947574675) | 轉述他人作品 |
+| 2026-12-18 16:09:16 | [@ai_pro_oscar](https://x.com/ai_pro_oscar) | [帖](https://x.com/ai_pro_oscar/status/2133836984774971399) | 轉述基準 |
+| 2026-12-18 16:09:32 | [@ayushtweetshere](https://x.com/ayushtweetshere) | [帖](https://x.com/ayushtweetshere/status/2133837052668260560) | 推廣 |
+| 2026-12-18 16:09:35 | [@gadi_neelesh](https://x.com/gadi_neelesh) | [帖](https://x.com/gadi_neelesh/status/2133837064168763895) | 新聞 |
+| 2026-12-18 16:09:37 | [@StanislavN17033](https://x.com/StanislavN17033) | [帖](https://x.com/StanislavN17033/status/2133837074314744159) | 新聞 |
+| 2026-12-18 16:09:39 | [@MRxGGGG](https://x.com/MRxGGGG) | [帖](https://x.com/MRxGGGG/status/2133837082741358603) | 無畫面 |
+| 2026-12-18 16:09:59 | [@designtodeploy](https://x.com/designtodeploy) | [帖](https://x.com/designtodeploy/status/2133837166308663597) | 推廣 |
+| 2026-12-18 16:10:00 | [@animiotics](https://x.com/animiotics) | [帖](https://x.com/animiotics/status/2133837167667597345) | 推廣 |
+| 2026-12-18 16:10:00 | [@FarryQ0922](https://x.com/FarryQ0922) | [帖](https://x.com/FarryQ0922/status/2133837167718027375) | 推廣 |
+| 2026-12-18 16:10:14 | [@aiwithzaka](https://x.com/aiwithzaka) | [帖](https://x.com/aiwithzaka/status/2133837227457470760) | 教學 |
+| 2026-12-18 16:10:24 | [@jeopolitikhaber](https://x.com/jeopolitikhaber) | [帖](https://x.com/jeopolitikhaber/status/2133837270612385906) | 轉述他人實測 |
+| 2026-12-18 16:11:16 | [@since1795](https://x.com/since1795) | [帖](https://x.com/since1795/status/2133837488355442712) | 轉述他人實測 |
+| 2026-12-18 16:11:24 | [@CheikhMed36206](https://x.com/CheikhMed36206) | [帖](https://x.com/CheikhMed36206/status/2133837522736394662) | 轉述他人作品 |
+| 2026-12-18 16:12:00 | [@Fshasabia](https://x.com/Fshasabia) | [帖](https://x.com/Fshasabia/status/2133837673161011211) | 無關 |
+| 2026-12-18 16:20:21 | [@LunaX_Web3](https://x.com/LunaX_Web3) | [帖](https://x.com/LunaX_Web3/status/2133839773815197800) | 新聞 |
+| 2026-12-18 16:20:30 | [@PG1354M](https://x.com/PG1354M) | [帖](https://x.com/PG1354M/status/2133839812985835723) | 感想 |
+| 2026-12-18 16:20:43 | [@xiangL06](https://x.com/xiangL06) | [帖](https://x.com/xiangL06/status/2133839866941354167) | 轉述基準 |
+| 2026-12-18 16:21:37 | [@long133203](https://x.com/long133203) | [帖](https://x.com/long133203/status/2133840093471461568) | 新聞 |
+| 2026-12-18 16:21:47 | [@MacArray](https://x.com/MacArray) | [帖](https://x.com/MacArray/status/2133840135251021901) | 轉述他人作品 |
+| 2026-12-18 16:21:54 | [@ConflictTR](https://x.com/ConflictTR) | [帖](https://x.com/ConflictTR/status/2133840162501100006) | 轉述他人作品 |
+| 2026-12-18 16:22:03 | [@gufan911](https://x.com/gufan911) | [帖](https://x.com/gufan911/status/2133840200510104024) | 轉述他人作品 |
+| 2026-12-18 16:23:31 | [@Klasteriks](https://x.com/Klasteriks) | [帖](https://x.com/Klasteriks/status/2133840568656564610) | 轉述他人實測 |
+| 2026-12-18 16:23:54 | [@daveydefi](https://x.com/daveydefi) | [帖](https://x.com/daveydefi/status/2133840668896235644) | 轉述他人作品 |
+| 2026-12-18 16:24:00 | [@NkaNkOMG](https://x.com/NkaNkOMG) | [帖](https://x.com/NkaNkOMG/status/2133840691159499061) | 教學 |
+| 2026-12-18 16:24:38 | [@BurpeesEvery](https://x.com/BurpeesEvery) | [帖](https://x.com/BurpeesEvery/status/2133840852564750434) | 感想 |
+| 2026-12-18 16:25:05 | [@ChineseXAI](https://x.com/ChineseXAI) | [帖](https://x.com/ChineseXAI/status/2133840964754321674) | 轉述基準 |
+| 2026-12-18 16:25:16 | [@ai_amit001](https://x.com/ai_amit001) | [帖](https://x.com/ai_amit001/status/2133841009994092934) | 轉述他人實測 |
+| 2026-12-18 16:27:05 | [@RomanGenAI](https://x.com/RomanGenAI) | [帖](https://x.com/RomanGenAI/status/2133841467378458875) | 轉述他人實測 |
+| 2026-12-18 16:36:19 | [@greybtc](https://x.com/greybtc) | [帖](https://x.com/greybtc/status/2133843790766997844) | 觀點 |
+| 2026-12-18 16:36:21 | [@Minsi_AI](https://x.com/Minsi_AI) | [帖](https://x.com/Minsi_AI/status/2133843801600909439) | 轉述他人實測 |
+| 2026-12-18 16:36:45 | [@penzlyk_s](https://x.com/penzlyk_s) | [帖](https://x.com/penzlyk_s/status/2133843901220032525) | 轉述他人實測 |
+| 2026-12-18 16:36:51 | [@FreeBubble40637](https://x.com/FreeBubble40637) | [帖](https://x.com/FreeBubble40637/status/2133843926104911888) | 轉述他人實測 |
+| 2026-12-18 16:37:43 | [@ZhagaramNews](https://x.com/ZhagaramNews) | [帖](https://x.com/ZhagaramNews/status/2133844142195351984) | 新聞 |
+| 2026-12-18 16:38:09 | [@Stargridcompass](https://x.com/Stargridcompass) | [帖](https://x.com/Stargridcompass/status/2133844252262363266) | 轉述他人作品 |
+| 2026-12-18 16:38:41 | [@jacobmparis](https://x.com/jacobmparis) | [帖](https://x.com/jacobmparis/status/2133844389155983722) | 感想 |
+| 2026-12-18 16:39:00 | [@Lucky_Lee1](https://x.com/Lucky_Lee1) | [帖](https://x.com/Lucky_Lee1/status/2133844466435821905) | 剪輯 |
+| 2026-12-18 16:39:01 | [@qingzhoubtc100m](https://x.com/qingzhoubtc100m) | [帖](https://x.com/qingzhoubtc100m/status/2133844473172119925) | 觀點 |
+| 2026-12-18 16:39:05 | [@GeekCatX](https://x.com/GeekCatX) | [帖](https://x.com/GeekCatX/status/2133844488783372737) | 轉述他人實測 |
+| 2026-12-18 16:39:06 | [@Germaarig](https://x.com/Germaarig) | [帖](https://x.com/Germaarig/status/2133844492960596220) | 轉述他人實測 |
+| 2026-12-18 16:39:17 | [@FreeBubble40637](https://x.com/FreeBubble40637) | [帖](https://x.com/FreeBubble40637/status/2133844536912994566) | 轉述他人實測 |
+| 2026-12-18 16:39:29 | [@A1bdallah](https://x.com/A1bdallah) | [帖](https://x.com/A1bdallah/status/2133844586959176012) | 轉述他人實測 |
+| 2026-12-18 16:39:56 | [@RovertoID](https://x.com/RovertoID) | [帖](https://x.com/RovertoID/status/2133844701333574103) | 轉述他人實測 |
+| 2026-12-18 16:41:06 | [@B2Bytes](https://x.com/B2Bytes) | [帖](https://x.com/B2Bytes/status/2133844994851238335) | 推廣 |
+| 2026-12-18 16:41:32 | [@TheDoraaaaaaaa](https://x.com/TheDoraaaaaaaa) | [帖](https://x.com/TheDoraaaaaaaa/status/2133845103797993908) | 轉述基準 |
+| 2026-12-18 16:52:33 | [@zabracloud](https://x.com/zabracloud) | [帖](https://x.com/zabracloud/status/2133847879051800693) | 轉述他人實測 |
+| 2026-12-18 16:53:13 | [@liyue_ai](https://x.com/liyue_ai) | [帖](https://x.com/liyue_ai/status/2133848044898799634) | 轉述他人實測 |
+| 2026-12-18 16:53:19 | [@techynyxa](https://x.com/techynyxa) | [帖](https://x.com/techynyxa/status/2133848070823780833) | 觀點 |
+| 2026-12-18 16:53:38 | [@Andr1ycp](https://x.com/Andr1ycp) | [帖](https://x.com/Andr1ycp/status/2133848147893924151) | 轉述他人作品 |
+| 2026-12-18 16:53:39 | [@TechCos_AI](https://x.com/TechCos_AI) | [帖](https://x.com/TechCos_AI/status/2133848153254477849) | 轉述他人實測 |
+| 2026-12-18 16:53:39 | [@Warren_Wu1](https://x.com/Warren_Wu1) | [帖](https://x.com/Warren_Wu1/status/2133848155687182560) | 感想 |
+| 2026-12-18 16:53:45 | [@komavideo](https://x.com/komavideo) | [帖](https://x.com/komavideo/status/2133848178986451010) | 感想 |
+| 2026-12-18 16:54:08 | [@komavideo](https://x.com/komavideo) | [帖](https://x.com/komavideo/status/2133848275996549155) | 同一作品重複 |
+| 2026-12-18 16:54:09 | [@BreezeOg1](https://x.com/BreezeOg1) | [帖](https://x.com/BreezeOg1/status/2133848280979140857) | 新聞 |
+| 2026-12-18 16:54:10 | [@kenebeii](https://x.com/kenebeii) | [帖](https://x.com/kenebeii/status/2133848285668630839) | 新聞 |
+| 2026-12-18 16:54:14 | [@ElitePakistanEP](https://x.com/ElitePakistanEP) | [帖](https://x.com/ElitePakistanEP/status/2133848299132297596) | 轉述他人作品 |
+| 2026-12-18 16:54:46 | [@nolan_log](https://x.com/nolan_log) | [帖](https://x.com/nolan_log/status/2133848435065487684) | 轉述他人實測 |
+| 2026-12-18 16:54:51 | [@YurtPusulasi](https://x.com/YurtPusulasi) | [帖](https://x.com/YurtPusulasi/status/2133848455332151482) | 轉述他人實測 |
+| 2026-12-18 16:55:01 | [@lesliedqbb](https://x.com/lesliedqbb) | [帖](https://x.com/lesliedqbb/status/2133848498407973255) | 教學 |
+| 2026-12-18 16:55:34 | [@TzoooosT](https://x.com/TzoooosT) | [帖](https://x.com/TzoooosT/status/2133848637289492842) | 轉述他人實測 |
+| 2026-12-18 16:55:53 | [@emptiset](https://x.com/emptiset) | [帖](https://x.com/emptiset/status/2133848713974210805) | 感想 |
+| 2026-12-18 16:56:14 | [@yayajj666](https://x.com/yayajj666) | [帖](https://x.com/yayajj666/status/2133848803061186763) | 轉述基準 |
+| 2026-12-18 16:56:23 | [@gptproto](https://x.com/gptproto) | [帖](https://x.com/gptproto/status/2133848839706878165) | 推廣 |
+| 2026-12-18 16:56:23 | [@YurtPusulasi](https://x.com/YurtPusulasi) | [帖](https://x.com/YurtPusulasi/status/2133848842332225959) | 轉述他人實測 |
+| 2026-12-18 16:56:29 | [@hegemonnotes](https://x.com/hegemonnotes) | [帖](https://x.com/hegemonnotes/status/2133848865489207735) | 新聞 |
+| 2026-12-18 16:56:33 | [@JimmyNG1103](https://x.com/JimmyNG1103) | [帖](https://x.com/JimmyNG1103/status/2133848884074201173) | 感想 |
+| 2026-12-18 16:56:50 | [@NobuYokochi](https://x.com/NobuYokochi) | [帖](https://x.com/NobuYokochi/status/2133848956279123974) | 觀點 |
+| 2026-12-18 17:07:12 | [@caatcarer2](https://x.com/caatcarer2) | [帖](https://x.com/caatcarer2/status/2133851564037280228) | 轉述他人實測 |
+| 2026-12-18 17:07:22 | [@TimJayas](https://x.com/TimJayas) | [帖](https://x.com/TimJayas/status/2133851605665718518) | 轉述他人實測 |
+| 2026-12-18 17:07:25 | [@Mudo9453](https://x.com/Mudo9453) | [帖](https://x.com/Mudo9453/status/2133851618865295869) | 無關 |
+| 2026-12-18 17:07:42 | [@CtrlAltDwayne](https://x.com/CtrlAltDwayne) | [帖](https://x.com/CtrlAltDwayne/status/2133851688499019967) | 感想 |
+| 2026-12-18 17:07:59 | [@iafeedfr](https://x.com/iafeedfr) | [帖](https://x.com/iafeedfr/status/2133851761957908557) | 感想 |
+| 2026-12-18 17:09:05 | [@sonuv_dev](https://x.com/sonuv_dev) | [帖](https://x.com/sonuv_dev/status/2133852037393875353) | 新聞 |
+| 2026-12-18 17:09:20 | [@CodeTogola](https://x.com/CodeTogola) | [帖](https://x.com/CodeTogola/status/2133852102417862697) | 轉述他人實測 |
+| 2026-12-18 17:09:48 | [@The_Tradesman1](https://x.com/The_Tradesman1) | [帖](https://x.com/The_Tradesman1/status/2133852219527299427) | 轉述他人實測 |
+| 2026-12-18 17:09:49 | [@siyahsancakx](https://x.com/siyahsancakx) | [帖](https://x.com/siyahsancakx/status/2133852221481615548) | 轉述他人實測 |
+| 2026-12-18 17:09:57 | [@LiSvasod](https://x.com/LiSvasod) | [帖](https://x.com/LiSvasod/status/2133852256139370615) | 新聞 |
+| 2026-12-18 17:09:57 | [@phantom_h25](https://x.com/phantom_h25) | [帖](https://x.com/phantom_h25/status/2133852257439318126) | 轉述他人實測 |
+| 2026-12-18 17:10:00 | [@saber_kurama](https://x.com/saber_kurama) | [帖](https://x.com/saber_kurama/status/2133852267442762220) | 轉述他人作品 |
+| 2026-12-18 17:10:32 | [@Hajimj8848](https://x.com/Hajimj8848) | [帖](https://x.com/Hajimj8848/status/2133852401887228016) | 同一作品重複 |
+| 2026-12-18 17:10:35 | [@0xPainmon404](https://x.com/0xPainmon404) | [帖](https://x.com/0xPainmon404/status/2133852413425815571) | 感想 |
+| 2026-12-18 17:10:46 | [@jumpdaily_EN](https://x.com/jumpdaily_EN) | [帖](https://x.com/jumpdaily_EN/status/2133852460947038711) | 新聞 |
+| 2026-12-18 17:10:56 | [@sande70447](https://x.com/sande70447) | [帖](https://x.com/sande70447/status/2133852505071292430) | 無關 |
+| 2026-12-18 17:11:45 | [@pupu200830](https://x.com/pupu200830) | [帖](https://x.com/pupu200830/status/2133852707253604366) | 新聞 |
+| 2026-12-18 17:21:16 | [@sonuv_dev](https://x.com/sonuv_dev) | [帖](https://x.com/sonuv_dev/status/2133855104319291589) | 觀點 |
+| 2026-12-18 17:21:40 | [@ishowmiku](https://x.com/ishowmiku) | [帖](https://x.com/ishowmiku/status/2133855203308736705) | 轉述他人作品 |
+| 2026-12-18 17:21:51 | [@aybuilds](https://x.com/aybuilds) | [帖](https://x.com/aybuilds/status/2133855249786151338) | 轉述他人實測 |
+| 2026-12-18 17:22:00 | [@WEEXAILabs](https://x.com/WEEXAILabs) | [帖](https://x.com/WEEXAILabs/status/2133855287652037033) | 新聞 |
+| 2026-12-18 17:22:08 | [@slnxy45898168](https://x.com/slnxy45898168) | [帖](https://x.com/slnxy45898168/status/2133855323056124085) | 推廣 |
+| 2026-12-18 17:22:12 | [@danikkk_wqs](https://x.com/danikkk_wqs) | [帖](https://x.com/danikkk_wqs/status/2133855340047253925) | 教學 |
+| 2026-12-18 17:22:30 | [@SeekHustle](https://x.com/SeekHustle) | [帖](https://x.com/SeekHustle/status/2133855412722204682) | 轉述他人實測 |
+| 2026-12-18 17:22:31 | [@Alvin0617](https://x.com/Alvin0617) | [帖](https://x.com/Alvin0617/status/2133855419072446550) | 觀點 |
+| 2026-12-18 17:22:32 | [@HBX_hbx](https://x.com/HBX_hbx) | [帖](https://x.com/HBX_hbx/status/2133855422125892030) | 轉述基準 |
+| 2026-12-18 17:22:40 | [@Odaversy](https://x.com/Odaversy) | [帖](https://x.com/Odaversy/status/2133855455198040074) | 剪輯 |
+| 2026-12-18 17:22:55 | [@zeembry](https://x.com/zeembry) | [帖](https://x.com/zeembry/status/2133855517709668577) | 觀點 |
+| 2026-12-18 17:23:02 | [@SHAyesbullshi](https://x.com/SHAyesbullshi) | [帖](https://x.com/SHAyesbullshi/status/2133855548131139920) | 轉述他人實測 |
+| 2026-12-18 17:23:50 | [@Scottz_Gate](https://x.com/Scottz_Gate) | [帖](https://x.com/Scottz_Gate/status/2133855751169016283) | 推廣 |
+| 2026-12-18 17:24:57 | [@horrorhasbegun](https://x.com/horrorhasbegun) | [帖](https://x.com/horrorhasbegun/status/2133856030429937886) | 轉述他人作品 |
+| 2026-12-18 17:26:01 | [@presamiga](https://x.com/presamiga) | [帖](https://x.com/presamiga/status/2133856301088489741) | 轉述他人實測 |
+| 2026-12-18 17:26:18 | [@zzzjooi](https://x.com/zzzjooi) | [帖](https://x.com/zzzjooi/status/2133856369510138234) | 感想 |
+| 2026-12-18 17:26:43 | [@qhov3k](https://x.com/qhov3k) | [帖](https://x.com/qhov3k/status/2133856476074828050) | 新聞 |
+| 2026-12-18 17:31:56 | [@GoModelHubAI](https://x.com/GoModelHubAI) | [帖](https://x.com/GoModelHubAI/status/2133857789621735820) | 合集 |
+| 2026-12-18 17:36:42 | [@VolcanicQT](https://x.com/VolcanicQT) | [帖](https://x.com/VolcanicQT/status/2133858986277617697) | 剪輯 |
+| 2026-12-18 17:36:52 | [@Naveenabhi96](https://x.com/Naveenabhi96) | [帖](https://x.com/Naveenabhi96/status/2133859027767660622) | 感想 |
+| 2026-12-18 17:37:57 | [@darkwebhaber](https://x.com/darkwebhaber) | [帖](https://x.com/darkwebhaber/status/2133859301538079203) | 轉述他人實測 |
+| 2026-12-18 17:38:00 | [@Timojoy713](https://x.com/Timojoy713) | [帖](https://x.com/Timojoy713/status/2133859316897616034) | 提示詞 |
+| 2026-12-18 17:39:32 | [@Untethered_X](https://x.com/Untethered_X) | [帖](https://x.com/Untethered_X/status/2133859698642387356) | 轉述他人作品 |
+| 2026-12-18 17:39:39 | [@SerhatSoruklu](https://x.com/SerhatSoruklu) | [帖](https://x.com/SerhatSoruklu/status/2133859731466793368) | 感想 |
+| 2026-12-18 17:39:47 | [@thefusioncube](https://x.com/thefusioncube) | [帖](https://x.com/thefusioncube/status/2133859761536000460) | 新聞 |
+| 2026-12-18 17:39:53 | [@Phavorism](https://x.com/Phavorism) | [帖](https://x.com/Phavorism/status/2133859788345983151) | 轉述他人作品 |
+| 2026-12-18 17:40:02 | [@ConflictTR](https://x.com/ConflictTR) | [帖](https://x.com/ConflictTR/status/2133859825041723680) | 轉述他人實測 |
+| 2026-12-18 17:40:06 | [@thrshinfuku](https://x.com/thrshinfuku) | [帖](https://x.com/thrshinfuku/status/2133859842704159145) | 新聞 |
+| 2026-12-18 17:40:21 | [@Teddy689472](https://x.com/Teddy689472) | [帖](https://x.com/Teddy689472/status/2133859907917251033) | 轉述他人實測 |
+| 2026-12-18 17:40:38 | [@miyayu_jp](https://x.com/miyayu_jp) | [帖](https://x.com/miyayu_jp/status/2133859978356383806) | 推廣 |
+| 2026-12-18 17:40:57 | [@MetaGPT_](https://x.com/MetaGPT_) | [帖](https://x.com/MetaGPT_/status/2133860057875894777) | 轉述他人作品 |
+| 2026-12-18 17:41:09 | [@fourweekmba](https://x.com/fourweekmba) | [帖](https://x.com/fourweekmba/status/2133860109210038776) | 轉述他人實測 |
+| 2026-12-18 17:41:25 | [@yeniguncell](https://x.com/yeniguncell) | [帖](https://x.com/yeniguncell/status/2133860174557302950) | 轉述他人實測 |
+| 2026-12-18 17:41:41 | [@ikhansol](https://x.com/ikhansol) | [帖](https://x.com/ikhansol/status/2133860240978510059) | 感想 |
+| 2026-12-18 17:51:34 | [@CultCabbage](https://x.com/CultCabbage) | [帖](https://x.com/CultCabbage/status/2133862727588184135) | 轉述他人實測 |
+| 2026-12-18 17:51:36 | [@Curtury0207](https://x.com/Curtury0207) | [帖](https://x.com/Curtury0207/status/2133862739466654051) | 感想 |
+| 2026-12-18 17:52:00 | [@FatFishAIWorld](https://x.com/FatFishAIWorld) | [帖](https://x.com/FatFishAIWorld/status/2133862836946260202) | 轉述他人實測 |
+| 2026-12-18 17:52:01 | [@MPMZA_](https://x.com/MPMZA_) | [帖](https://x.com/MPMZA_/status/2133862843023839447) | 轉述他人實測 |
+| 2026-12-18 17:52:15 | [@LiquidEdge25](https://x.com/LiquidEdge25) | [帖](https://x.com/LiquidEdge25/status/2133862900477432089) | 合集 |
+| 2026-12-18 17:52:25 | [@dianbaobao](https://x.com/dianbaobao) | [帖](https://x.com/dianbaobao/status/2133862941112095062) | 轉述他人作品 |
+| 2026-12-18 17:52:51 | [@tcf_updates](https://x.com/tcf_updates) | [帖](https://x.com/tcf_updates/status/2133863052487672002) | 轉述基準 |
+| 2026-12-18 17:53:07 | [@leotechstack](https://x.com/leotechstack) | [帖](https://x.com/leotechstack/status/2133863118329807332) | 推廣 |
+| 2026-12-18 17:53:14 | [@Yuha594462](https://x.com/Yuha594462) | [帖](https://x.com/Yuha594462/status/2133863147924488685) | 轉述他人作品 |
+| 2026-12-18 17:53:50 | [@Copula_Lab](https://x.com/Copula_Lab) | [帖](https://x.com/Copula_Lab/status/2133863298273804517) | 轉述基準 |
+| 2026-12-18 17:54:12 | [@sonuv_dev](https://x.com/sonuv_dev) | [帖](https://x.com/sonuv_dev/status/2133863390238183922) | 新聞 |
+| 2026-12-18 17:55:18 | [@Civ_House](https://x.com/Civ_House) | [帖](https://x.com/Civ_House/status/2133863666822902187) | 新聞 |
+| 2026-12-18 17:55:31 | [@Zohaibbukhari44](https://x.com/Zohaibbukhari44) | [帖](https://x.com/Zohaibbukhari44/status/2133863723240394902) | 轉述他人作品 |
+| 2026-12-18 17:55:47 | [@0xkurt](https://x.com/0xkurt) | [帖](https://x.com/0xkurt/status/2133863790395396532) | 提示詞 |
+| 2026-12-18 17:56:15 | [@EagleVisions](https://x.com/EagleVisions) | [帖](https://x.com/EagleVisions/status/2133863906993123554) | 轉述他人實測 |
+| 2026-12-18 18:01:29 | [@skamkiller420](https://x.com/skamkiller420) | [帖](https://x.com/skamkiller420/status/2133865223903924557) | 教學 |
+| 2026-12-18 18:01:42 | [@skamkiller420](https://x.com/skamkiller420) | [帖](https://x.com/skamkiller420/status/2133865279423991945) | 同一作品重複 |
+| 2026-12-18 18:06:27 | [@tamon_huiyong](https://x.com/tamon_huiyong) | [帖](https://x.com/tamon_huiyong/status/2133866473672310882) | 觀點 |
+| 2026-12-18 18:06:35 | [@SNTZUNWork](https://x.com/SNTZUNWork) | [帖](https://x.com/SNTZUNWork/status/2133866506849313153) | 無畫面 |
+| 2026-12-18 18:06:45 | [@CryptoCamel](https://x.com/CryptoCamel) | [帖](https://x.com/CryptoCamel/status/2133866550956568825) | 觀點 |
+| 2026-12-18 18:07:09 | [@MickaelV79228](https://x.com/MickaelV79228) | [帖](https://x.com/MickaelV79228/status/2133866650315411825) | 教學 |
+| 2026-12-18 18:07:31 | [@Ibrahim_3878](https://x.com/Ibrahim_3878) | [帖](https://x.com/Ibrahim_3878/status/2133866742338474221) | 無關 |
+| 2026-12-18 18:07:49 | [@lashIndustries](https://x.com/lashIndustries) | [帖](https://x.com/lashIndustries/status/2133866820436381798) | 觀點 |
+| 2026-12-18 18:07:56 | [@Aigoodbro](https://x.com/Aigoodbro) | [帖](https://x.com/Aigoodbro/status/2133866846507929776) | 新聞 |
+| 2026-12-18 18:08:00 | [@MarkWentao1076](https://x.com/MarkWentao1076) | [帖](https://x.com/MarkWentao1076/status/2133866863474233856) | 觀點 |
+| 2026-12-18 18:08:00 | [@jpshrodinger](https://x.com/jpshrodinger) | [帖](https://x.com/jpshrodinger/status/2133866863696171342) | 觀點 |
+| 2026-12-18 18:08:06 | [@aryacame](https://x.com/aryacame) | [帖](https://x.com/aryacame/status/2133866891194007840) | 觀點 |
+| 2026-12-18 18:08:24 | [@xiaokan777](https://x.com/xiaokan777) | [帖](https://x.com/xiaokan777/status/2133866963281842201) | 感想 |
+| 2026-12-18 18:08:35 | [@Myonne_Mizuha](https://x.com/Myonne_Mizuha) | [帖](https://x.com/Myonne_Mizuha/status/2133867011654713848) | 感想 |
+| 2026-12-18 18:08:40 | [@Bolaplastik_x](https://x.com/Bolaplastik_x) | [帖](https://x.com/Bolaplastik_x/status/2133867030654927049) | 轉述他人實測 |
+| 2026-12-18 18:08:42 | [@emma_imediegwu](https://x.com/emma_imediegwu) | [帖](https://x.com/emma_imediegwu/status/2133867040125432164) | 無關 |
+| 2026-12-18 18:08:44 | [@BuzzHaber](https://x.com/BuzzHaber) | [帖](https://x.com/BuzzHaber/status/2133867048799494199) | 轉述他人實測 |
+| 2026-12-18 18:08:44 | [@Aigoodbro](https://x.com/Aigoodbro) | [帖](https://x.com/Aigoodbro/status/2133867049655153074) | 新聞 |
+| 2026-12-18 18:08:44 | [@Devoid_5](https://x.com/Devoid_5) | [帖](https://x.com/Devoid_5/status/2133867049977778667) | 感想 |
+| 2026-12-18 18:08:46 | [@DFazouro](https://x.com/DFazouro) | [帖](https://x.com/DFazouro/status/2133867057825382423) | 感想 |
+| 2026-12-18 18:08:48 | [@routerbase_com](https://x.com/routerbase_com) | [帖](https://x.com/routerbase_com/status/2133867066298085870) | 推廣 |
+| 2026-12-18 18:08:52 | [@cfenghub](https://x.com/cfenghub) | [帖](https://x.com/cfenghub/status/2133867081590616177) | 轉述他人作品 |
+| 2026-12-18 18:08:58 | [@JoshUnsdorfer](https://x.com/JoshUnsdorfer) | [帖](https://x.com/JoshUnsdorfer/status/2133867105808244856) | 觀點 |
+| 2026-12-18 18:09:00 | [@MegaRouterAI](https://x.com/MegaRouterAI) | [帖](https://x.com/MegaRouterAI/status/2133867115031797928) | 轉述基準 |
+| 2026-12-18 18:09:00 | [@mintzdev](https://x.com/mintzdev) | [帖](https://x.com/mintzdev/status/2133867117292159429) | 推廣 |
+| 2026-12-18 18:09:38 | [@deepakkutniyal](https://x.com/deepakkutniyal) | [帖](https://x.com/deepakkutniyal/status/2133867276399194368) | 觀點 |
+| 2026-12-18 18:09:45 | [@maciejb](https://x.com/maciejb) | [帖](https://x.com/maciejb/status/2133867304739848257) | 感想 |
+| 2026-12-18 18:09:54 | [@ci_chen13230](https://x.com/ci_chen13230) | [帖](https://x.com/ci_chen13230/status/2133867342270697833) | 觀點 |
+| 2026-12-18 18:10:00 | [@ipflyproxies](https://x.com/ipflyproxies) | [帖](https://x.com/ipflyproxies/status/2133867367751148003) | 推廣 |
+| 2026-12-18 18:10:11 | [@anshumanjazz](https://x.com/anshumanjazz) | [帖](https://x.com/anshumanjazz/status/2133867412340797788) | 推廣 |
+| 2026-12-18 18:10:11 | [@AIqianzhan](https://x.com/AIqianzhan) | [帖](https://x.com/AIqianzhan/status/2133867416069276023) | 轉述他人作品 |
+| 2026-12-18 18:10:13 | [@siyahsancakx](https://x.com/siyahsancakx) | [帖](https://x.com/siyahsancakx/status/2133867420481618427) | 轉述他人作品 |
+| 2026-12-18 18:10:22 | [@Aizxsss](https://x.com/Aizxsss) | [帖](https://x.com/Aizxsss/status/2133867459409276931) | 轉述他人實測 |
+| 2026-12-18 18:10:49 | [@geethachandrik1](https://x.com/geethachandrik1) | [帖](https://x.com/geethachandrik1/status/2133867573662061045) | 新聞 |
+| 2026-12-18 18:11:01 | [@ClippediNUK](https://x.com/ClippediNUK) | [帖](https://x.com/ClippediNUK/status/2133867623846928435) | 剪輯 |
+| 2026-12-18 18:11:08 | [@geethachandrik1](https://x.com/geethachandrik1) | [帖](https://x.com/geethachandrik1/status/2133867651684548658) | 新聞 |
+| 2026-12-18 18:11:13 | [@pixincreate](https://x.com/pixincreate) | [帖](https://x.com/pixincreate/status/2133867674426056832) | 感想 |
+| 2026-12-18 18:11:19 | [@Jiao669](https://x.com/Jiao669) | [帖](https://x.com/Jiao669/status/2133867697960280097) | 轉述他人實測 |
+| 2026-12-18 18:11:28 | [@Xi_Xih6](https://x.com/Xi_Xih6) | [帖](https://x.com/Xi_Xih6/status/2133867738086949226) | 無關 |
+| 2026-12-18 18:11:34 | [@6NSVa5EdZsmdP0l](https://x.com/6NSVa5EdZsmdP0l) | [帖](https://x.com/6NSVa5EdZsmdP0l/status/2133867763735388190) | 感想 |
 
 </details>
 
@@ -17609,4 +19848,4 @@ OpenAI 已在 2026-12-12 03:11:38（香港時間，Asia/Hong_Kong，UTC+8）宣�
 
 要改一條或撤下自己的作品，請看 [CONTRIBUTING.md](CONTRIBUTING.md) 並開 issue。
 
-核對方式：這一版 22366 篇都留了原帖連結。畫廊 7336 則、脈絡 2961 則、已排除 12069 則，與 `data/videos.json` 的條數一致。沒有下載完整影片。互動數字是 2026-12-17 18:38:41 香港時間 的快照。清單仍在整理中，之後還會補上尚未確認的案例。
+核對方式：這一版 24973 篇都留了原帖連結。畫廊 7888 則、脈絡 3326 則、已排除 13759 則，與 `data/videos.json` 的條數一致。沒有下載完整影片。互動數字是 2026-12-18 18:29:58 香港時間 的快照。清單仍在整理中，之後還會補上尚未確認的案例。

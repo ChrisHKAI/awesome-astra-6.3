@@ -90,7 +90,9 @@ def load() -> dict:
 
 
 def save(data: dict) -> None:
-    DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    text = json.dumps(data, ensure_ascii=False, indent=2)
+    text = text.replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
+    DATA.write_text(text + "\n", encoding="utf-8")
 
 
 def prompt_body(path: Path) -> str:
@@ -175,14 +177,14 @@ def check(data: dict) -> list[str]:
     if any(item["section"] != "official" for item in official_source):
         fail(errors, "an official partition row is not in section official")
 
-    # Eighth confirmed snapshot: gallery 7336, context 2937 + official 24, excluded 12069.
-    if len(gallery) != meta["gallery_count"] or meta["gallery_count"] != 7336:
+    # Ninth confirmed snapshot: gallery 7888, context 3302 + official 24, excluded 13759.
+    if len(gallery) != meta["gallery_count"] or meta["gallery_count"] != 7888:
         fail(errors, "gallery_count mismatch")
-    if len(context) != meta["context_count"] or meta["context_count"] != 2961:
+    if len(context) != meta["context_count"] or meta["context_count"] != 3326:
         fail(errors, "context_count mismatch")
-    if len(excluded) != meta["excluded_count"] or meta["excluded_count"] != 12069:
+    if len(excluded) != meta["excluded_count"] or meta["excluded_count"] != 13759:
         fail(errors, "excluded_count mismatch")
-    if len(ids) != meta["seed_post_count"] or meta["seed_post_count"] != 22366:
+    if len(ids) != meta["seed_post_count"] or meta["seed_post_count"] != 24973:
         fail(errors, "seed_post_count mismatch")
     in_seed = [item for item in gallery if item["in_seed"]]
     resolved = [item for item in gallery if not item["in_seed"]]
@@ -315,6 +317,7 @@ def check(data: dict) -> list[str]:
         "第六批",
         "第七批",
         "第八批",
+        "第九批",
         f"畫廊：{meta['gallery_count']}",
         f"脈絡：{meta['context_count']}",
         f"已排除：{meta['excluded_count']}",
